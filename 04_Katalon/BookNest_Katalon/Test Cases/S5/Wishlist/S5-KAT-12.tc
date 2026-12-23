@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>BVA - Full wishlist (20 books, maximum) shows 20 / 20</description>
+   <name>S5-KAT-12</name>
+   <tag>S5, Wishlist, BVA</tag>
+   <comment>Expected: #wishlist-count shows &quot;20 / 20 books&quot;</comment>
+   <testCaseGuid>23a62eed-82f7-41a7-9808-820e10829b32</testCaseGuid>
+</TestCaseEntity>

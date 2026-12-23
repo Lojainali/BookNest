@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>BVA - Address of 99 characters (maximum - 1) is accepted</description>
+   <name>S4-KAT-12</name>
+   <tag>S4, Checkout, BVA</tag>
+   <comment>Expected: goes to pay.html; success message &quot;Order placed successfully&quot;</comment>
+   <testCaseGuid>6fa196c0-1980-4adb-a014-c8ca44b27951</testCaseGuid>
+</TestCaseEntity>

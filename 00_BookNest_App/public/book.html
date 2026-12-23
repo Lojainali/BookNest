@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book details - BookNest</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav id="navbar"></nav>
+  <main class="container">
+    <div id="message" class="message" hidden></div>
+
+    <div id="book-section" class="card" hidden>
+      <h1 id="book-title"></h1>
+      <p>by <strong id="book-author"></strong> &middot; <span id="book-category" class="tag"></span></p>
+      <p id="book-description"></p>
+      <p>Price: <strong id="book-price"></strong> &middot; <span id="book-stock"></span></p>
+
+      <div class="row">
+        <div>
+          <label for="cart-qty">Quantity</label>
+          <input id="cart-qty" type="text" inputmode="numeric" value="1">
+          <div class="hint">1-10 copies</div>
+        </div>
+      </div>
+      <button id="add-to-cart" type="button">Add to cart</button>
+      <button id="add-to-wishlist" type="button" class="secondary">Add to wishlist</button>
+    </div>
+
+    <div id="reviews-section" class="card" hidden>
+      <h2>Reviews</h2>
+      <p>Average rating: <strong id="avg-rating">0</strong> / 5 (<span id="review-count">0</span> reviews)</p>
+      <div id="reviews"></div>
+
+      <h2 id="review-form-title">Write a review</h2>
+      <form id="review-form" novalidate>
+        <label for="review-rating">Rating (1-5)</label>
+        <input id="review-rating" name="rating" type="text" inputmode="numeric">
+
+        <label for="review-comment">Comment</label>
+        <textarea id="review-comment" name="comment"></textarea>
+        <div class="hint">5-200 characters</div>
+
+        <button id="review-submit" type="submit">Post review</button>
+        <button id="review-cancel-edit" type="button" class="secondary" hidden>Cancel edit</button>
+      </form>
+    </div>
+  </main>
+  <script src="js/common.js"></script>
+  <script src="js/book.js"></script>
+</body>
+</html>

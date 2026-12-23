@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>BVA - CVV of 4 digits is rejected (just above 3)</description>
+   <name>S6-KAT-15</name>
+   <tag>S6, Payment, BVA</tag>
+   <comment>Expected: error message &quot;CVV must be exactly 3 digits&quot;</comment>
+   <testCaseGuid>1651d739-ebee-4350-ae89-5d986514d6d5</testCaseGuid>
+</TestCaseEntity>

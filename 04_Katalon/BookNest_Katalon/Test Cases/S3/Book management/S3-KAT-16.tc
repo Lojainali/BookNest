@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>BVA - Title of 101 characters is rejected (maximum + 1)</description>
+   <name>S3-KAT-16</name>
+   <tag>S3, Book management (admin), BVA</tag>
+   <comment>Expected: error message &quot;Title must be 3-100 characters&quot;</comment>
+   <testCaseGuid>2e4ab54c-3b40-49da-b3c2-6ac5a83d41f8</testCaseGuid>
+</TestCaseEntity>

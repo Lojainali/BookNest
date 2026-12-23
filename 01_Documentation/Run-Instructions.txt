@@ -1,0 +1,56 @@
+BookNest - Run instructions (website, API and every student's tests)
+======================================================================
+
+0) START THE SYSTEM (needed by every test)
+----------------------------------------------------------------------
+  cd 00_BookNest_App
+  npm install
+  copy .env.example .env      (MONGODB_URI empty = built-in temporary MongoDB, no install needed;
+                               or set an Atlas/local MongoDB string. Keep ENABLE_TEST_ROUTES=true)
+  npm start
+  Check: http://localhost:3000/api/health  ->  {"status":"ok","database":"connected"}
+
+  Every automated case first calls POST /api/test/reset, so the data is
+  always the same seeded data and the tests can run in any order.
+
+1) KATALON STUDIO (Part B) - 04_Katalon/BookNest_Katalon
+----------------------------------------------------------------------
+  1. Open Katalon Studio -> File -> Open Project -> select the folder
+     04_Katalon/BookNest_Katalon
+  2. The tests use http://localhost:3000 (environment variable BOOKNEST_URL changes it).
+  3. Test Suites -> "S1 - All cases" (or S2 ... S6) -> Run with Chrome.
+  4. The execution report is saved in Reports/<date>/S1 - All cases/...
+     Our runs are copied to 04_Katalon/Execution_Reports/S1 ... S6 (HTML, CSV, JUnit).
+  Each test case is in Test Cases/Sn/<module>/Sn-KAT-nn; shared steps are the
+  custom keywords in Keywords/booknest/BN.groovy; locators are in Object Repository.
+
+2) SELENIUM JAVASCRIPT (Part C) - 05_Selenium
+----------------------------------------------------------------------
+  cd 05_Selenium
+  npm install
+  npm run test:S1        (S2 ... S6, or "npm test" for everyone)
+  Report:      reports/S1/S1-selenium-report.html (screenshot per case inside)
+  Screenshots: evidence/S1/S1-SEL-01.png ...
+  Options:  set HEADLESS=1            run without opening the browser window
+            set CHROME_BINARY=...     use another Chromium browser (for example Brave)
+            set CHROMEDRIVER=...      use a chromedriver.exe of your own
+  Layout: package.json, helpers.js, tests/S1 ... tests/S6
+          (<module>.cases.js = test design, <module>.test.js = steps)
+
+3) API TESTS (Part D) - 06_API_Testing
+----------------------------------------------------------------------
+  cd 06_API_Testing
+  npm install
+  Jest:     npm run test:S1   (S2 ... S6, or "npm test")
+            Report: reports/S1/S1-api-report.html
+  Postman:  Import postman/BookNest.postman_collection.json in Postman,
+            run the folder of the student with the Collection Runner.
+            (The collection pre-request script resets the data and logs in.)
+  Newman:   npm run postman   -> reports/postman/postman-report.html
+
+4) RE-BUILD THE WORKBOOK AND DOCUMENTS AFTER A NEW RUN (optional)
+----------------------------------------------------------------------
+  cd tools && npm install
+  node build-workbook.js   (reads Selenium, Jest and Katalon JUnit reports)
+  node build-design.js
+  node build-docs.js

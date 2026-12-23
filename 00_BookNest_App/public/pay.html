@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Payment - BookNest</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav id="navbar"></nav>
+  <main class="container narrow">
+    <div class="card">
+      <h1>Payment</h1>
+      <div id="message" class="message" hidden></div>
+      <p>
+        Order <strong id="pay-order-number">-</strong><br>
+        Total: <strong id="pay-order-total">-</strong><br>
+        Status: <span id="pay-order-status" class="status">-</span>
+      </p>
+
+      <form id="pay-form" novalidate>
+        <label for="pay-name">Name on card</label>
+        <input id="pay-name" name="cardName" type="text">
+        <div class="hint">3-40 characters</div>
+
+        <label for="pay-card">Card number</label>
+        <input id="pay-card" name="cardNumber" type="text" inputmode="numeric">
+        <div class="hint">16 digits. Test cards: 4111 1111 1111 1111 (approved), 4000 0000 0000 0002 (declined)</div>
+
+        <div class="row">
+          <div>
+            <label for="pay-month">Expiry month</label>
+            <input id="pay-month" name="expMonth" type="text" inputmode="numeric" placeholder="MM">
+          </div>
+          <div>
+            <label for="pay-year">Expiry year</label>
+            <input id="pay-year" name="expYear" type="text" inputmode="numeric" placeholder="YYYY">
+          </div>
+          <div>
+            <label for="pay-cvv">CVV</label>
+            <input id="pay-cvv" name="cvv" type="password" inputmode="numeric">
+          </div>
+        </div>
+
+        <button id="pay-submit" type="submit">Pay now</button>
+      </form>
+      <p class="muted"><a id="link-orders" href="orders.html">Back to my orders</a></p>
+    </div>
+  </main>
+  <script src="js/common.js"></script>
+  <script src="js/pay.js"></script>
+</body>
+</html>

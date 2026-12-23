@@ -1,0 +1,1592 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="S6 - All cases" time="153.38" tests="20" passed="20" failures="0" errors="0" incompleted="0" skipped="0">
+   <testsuite name="S6 - All cases" tests="20" passed="20" failures="0" errors="0" incompleted="0" skipped="0" time="153.38" timestamp="2026-12-04T15:20:26.873Z" hostname="Khaled - DESKTOP-61MCMK3" id="Test Suites/S6 - All cases" status="PASSED">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="D:\\UserFolders\\Documents\\BookNest_Katalon\\Reports\\20261204_172023\\S6 - All cases\\20261204_172023"/>
+         <property name="logFiles" value="D:\\UserFolders\\Documents\\BookNest_Katalon\\Reports\\20261204_172023\\S6 - All cases\\20261204_172023\\console0.log, D:\\UserFolders\\Documents\\BookNest_Katalon\\Reports\\20261204_172023\\S6 - All cases\\20261204_172023\\execution0.log"/>
+         <property name="attachments" value=""/>
+         <property name="executionBindingVariables" value="[]"/>
+         <property name="hostName" value="Khaled - DESKTOP-61MCMK3"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="11.7.0"/>
+         <property name="browser" value="Chrome 158.0.8127.107"/>
+         <property name="userFullName" value="Eslam Mohamed Mahmoud Abdelghany Mohamed"/>
+         <property name="hostAddress" value="10.138.204.25"/>
+         <property name="sessionId" value="3a6cdf54d98a49270b28f8f2223ecaa2"/>
+         <property name="projectName" value="BookNest_Katalon"/>
+         <property name="seleniumVersion" value="4.46.0"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 11"/>
+      </properties>
+      <testcase name="Test Cases/S6/Password reset/S6-KAT-01" time="7.11" classname="Test Cases/S6/Password reset/S6-KAT-01" status="PASSED" tag="S6, Password reset, BVA">
+         <system-out><![CDATA[04-12-2026T17:20:26 - [TEST_CASE][PASSED] - Test Cases/S6/Password reset/S6-KAT-01: Test Cases/S6/Password reset/S6-KAT-01
+
+04-12-2026T17:20:27 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T17:20:27 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T17:20:27 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T17:20:27 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T17:20:27 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T17:20:27 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T17:20:27 - [MESSAGE][WARNING] - The "Wait for network requests to finish" option is deprecated and can slow down execution. Smart Wait already waits for the target element to be ready.
+
+04-12-2026T17:20:27 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T17:20:29 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T17:20:29 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T17:20:29 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T17:20:29 - [TEST_STEP][PASSED] - BN.openPage("forgot.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:20:29 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/forgot.html' successfully
+
+04-12-2026T17:20:30 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:20:30 - [TEST_STEP][PASSED] - setText(findTestObject("PasswordReset/reset-email"), "reset@booknest.test"): Text 'reset@booknest.test' is set on object 'Object Repository/PasswordReset/reset-email'
+
+04-12-2026T17:20:30 - [MESSAGE][PASSED] - Text 'reset@booknest.test' is set on object 'Object Repository/PasswordReset/reset-email'
+
+04-12-2026T17:20:30 - [TEST_STEP][PASSED] - setText(findTestObject("PasswordReset/reset-code"), "246810"): Text '246810' is set on object 'Object Repository/PasswordReset/reset-code'
+
+04-12-2026T17:20:31 - [MESSAGE][PASSED] - Text '246810' is set on object 'Object Repository/PasswordReset/reset-code'
+
+04-12-2026T17:20:31 - [TEST_STEP][PASSED] - setText(findTestObject("PasswordReset/reset-password"), "Newpass1"): Text 'Newpass1' is set on object 'Object Repository/PasswordReset/reset-password'
+
+04-12-2026T17:20:31 - [MESSAGE][PASSED] - Text 'Newpass1' is set on object 'Object Repository/PasswordReset/reset-password'
+
+04-12-2026T17:20:31 - [TEST_STEP][PASSED] - setText(findTestObject("PasswordReset/reset-confirm"), "Newpass1"): Text 'Newpass1' is set on object 'Object Repository/PasswordReset/reset-confirm'
+
+04-12-2026T17:20:32 - [MESSAGE][PASSED] - Text 'Newpass1' is set on object 'Object Repository/PasswordReset/reset-confirm'
+
+04-12-2026T17:20:32 - [TEST_STEP][PASSED] - click(findTestObject("PasswordReset/reset-submit")): Object: 'Object Repository/PasswordReset/reset-submit' is clicked on
+
+04-12-2026T17:20:32 - [MESSAGE][PASSED] - Object: 'Object Repository/PasswordReset/reset-submit' is clicked on
+
+04-12-2026T17:20:32 - [TEST_STEP][PASSED] - BN.verifyUrlContains("login.html"): Page is correct: http://localhost:3000/login.html
+
+04-12-2026T17:20:32 - [MESSAGE][PASSED] - Current window's url is: 'http://localhost:3000/forgot.html'
+
+04-12-2026T17:20:33 - [MESSAGE][PASSED] - Current window's url is: 'http://localhost:3000/forgot.html'
+
+04-12-2026T17:20:33 - [MESSAGE][PASSED] - Current window's url is: 'http://localhost:3000/login.html'
+
+04-12-2026T17:20:33 - [MESSAGE][PASSED] - Current window's url is: 'http://localhost:3000/login.html'
+
+04-12-2026T17:20:33 - [MESSAGE][PASSED] - Page is correct: http://localhost:3000/login.html
+
+04-12-2026T17:20:33 - [TEST_STEP][PASSED] - BN.verifyMessage("success", "Password has been reset"): Message is correct: Password has been reset. Please log in with your new password.
+
+04-12-2026T17:20:33 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'success'
+
+04-12-2026T17:20:33 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Password has been reset. Please log in with your new password.'
+
+04-12-2026T17:20:33 - [MESSAGE][PASSED] - Message is correct: Password has been reset. Please log in with your new password.
+
+04-12-2026T17:20:33 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T17:20:34 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S6/Password reset/S6-KAT-02" time="5.653" classname="Test Cases/S6/Password reset/S6-KAT-02" status="PASSED" tag="S6, Password reset, BVA">
+         <system-out><![CDATA[04-12-2026T17:20:34 - [TEST_CASE][PASSED] - Test Cases/S6/Password reset/S6-KAT-02: Test Cases/S6/Password reset/S6-KAT-02
+
+04-12-2026T17:20:34 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T17:20:34 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T17:20:34 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T17:20:34 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T17:20:34 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T17:20:34 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T17:20:34 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T17:20:35 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T17:20:35 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T17:20:35 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T17:20:35 - [TEST_STEP][PASSED] - BN.openPage("forgot.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:20:35 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/forgot.html' successfully
+
+04-12-2026T17:20:35 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:20:35 - [TEST_STEP][PASSED] - setText(findTestObject("PasswordReset/reset-email"), "reset@booknest.test"): Text 'reset@booknest.test' is set on object 'Object Repository/PasswordReset/reset-email'
+
+04-12-2026T17:20:36 - [MESSAGE][PASSED] - Text 'reset@booknest.test' is set on object 'Object Repository/PasswordReset/reset-email'
+
+04-12-2026T17:20:36 - [TEST_STEP][PASSED] - setText(findTestObject("PasswordReset/reset-code"), "246810"): Text '246810' is set on object 'Object Repository/PasswordReset/reset-code'
+
+04-12-2026T17:20:36 - [MESSAGE][PASSED] - Text '246810' is set on object 'Object Repository/PasswordReset/reset-code'
+
+04-12-2026T17:20:36 - [TEST_STEP][PASSED] - setText(findTestObject("PasswordReset/reset-password"), "Newpassword123456789"): Text 'Newpassword123456789' is set on object 'Object Repository/PasswordReset/reset-password'
+
+04-12-2026T17:20:37 - [MESSAGE][PASSED] - Text 'Newpassword123456789' is set on object 'Object Repository/PasswordReset/reset-password'
+
+04-12-2026T17:20:37 - [TEST_STEP][PASSED] - setText(findTestObject("PasswordReset/reset-confirm"), "Newpassword123456789"): Text 'Newpassword123456789' is set on object 'Object Repository/PasswordReset/reset-confirm'
+
+04-12-2026T17:20:38 - [MESSAGE][PASSED] - Text 'Newpassword123456789' is set on object 'Object Repository/PasswordReset/reset-confirm'
+
+04-12-2026T17:20:38 - [TEST_STEP][PASSED] - click(findTestObject("PasswordReset/reset-submit")): Object: 'Object Repository/PasswordReset/reset-submit' is clicked on
+
+04-12-2026T17:20:38 - [MESSAGE][PASSED] - Object: 'Object Repository/PasswordReset/reset-submit' is clicked on
+
+04-12-2026T17:20:38 - [TEST_STEP][PASSED] - BN.verifyUrlContains("login.html"): Page is correct: http://localhost:3000/login.html
+
+04-12-2026T17:20:38 - [MESSAGE][PASSED] - Current window's url is: 'http://localhost:3000/forgot.html'
+
+04-12-2026T17:20:38 - [MESSAGE][PASSED] - Current window's url is: 'http://localhost:3000/forgot.html'
+
+04-12-2026T17:20:38 - [MESSAGE][PASSED] - Current window's url is: 'http://localhost:3000/login.html'
+
+04-12-2026T17:20:38 - [MESSAGE][PASSED] - Current window's url is: 'http://localhost:3000/login.html'
+
+04-12-2026T17:20:38 - [MESSAGE][PASSED] - Page is correct: http://localhost:3000/login.html
+
+04-12-2026T17:20:38 - [TEST_STEP][PASSED] - BN.verifyMessage("success", "Password has been reset"): Message is correct: Password has been reset. Please log in with your new password.
+
+04-12-2026T17:20:39 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'success'
+
+04-12-2026T17:20:39 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Password has been reset. Please log in with your new password.'
+
+04-12-2026T17:20:39 - [MESSAGE][PASSED] - Message is correct: Password has been reset. Please log in with your new password.
+
+04-12-2026T17:20:39 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T17:20:39 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S6/Password reset/S6-KAT-03" time="5.171" classname="Test Cases/S6/Password reset/S6-KAT-03" status="PASSED" tag="S6, Password reset, BVA">
+         <system-out><![CDATA[04-12-2026T17:20:39 - [TEST_CASE][PASSED] - Test Cases/S6/Password reset/S6-KAT-03: Test Cases/S6/Password reset/S6-KAT-03
+
+04-12-2026T17:20:39 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T17:20:39 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T17:20:39 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T17:20:39 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T17:20:39 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T17:20:39 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T17:20:39 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T17:20:40 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T17:20:40 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T17:20:40 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T17:20:40 - [TEST_STEP][PASSED] - BN.openPage("forgot.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:20:40 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/forgot.html' successfully
+
+04-12-2026T17:20:41 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:20:41 - [TEST_STEP][PASSED] - setText(findTestObject("PasswordReset/reset-email"), "reset@booknest.test"): Text 'reset@booknest.test' is set on object 'Object Repository/PasswordReset/reset-email'
+
+04-12-2026T17:20:41 - [MESSAGE][PASSED] - Text 'reset@booknest.test' is set on object 'Object Repository/PasswordReset/reset-email'
+
+04-12-2026T17:20:41 - [TEST_STEP][PASSED] - setText(findTestObject("PasswordReset/reset-code"), "246810"): Text '246810' is set on object 'Object Repository/PasswordReset/reset-code'
+
+04-12-2026T17:20:42 - [MESSAGE][PASSED] - Text '246810' is set on object 'Object Repository/PasswordReset/reset-code'
+
+04-12-2026T17:20:42 - [TEST_STEP][PASSED] - setText(findTestObject("PasswordReset/reset-password"), "Newpassword1234567890"): Text 'Newpassword1234567890' is set on object 'Object Repository/PasswordReset/reset-password'
+
+04-12-2026T17:20:43 - [MESSAGE][PASSED] - Text 'Newpassword1234567890' is set on object 'Object Repository/PasswordReset/reset-password'
+
+04-12-2026T17:20:43 - [TEST_STEP][PASSED] - setText(findTestObject("PasswordReset/reset-confirm"), "Newpassword1234567890"): Text 'Newpassword1234567890' is set on object 'Object Repository/PasswordReset/reset-confirm'
+
+04-12-2026T17:20:43 - [MESSAGE][PASSED] - Text 'Newpassword1234567890' is set on object 'Object Repository/PasswordReset/reset-confirm'
+
+04-12-2026T17:20:43 - [TEST_STEP][PASSED] - click(findTestObject("PasswordReset/reset-submit")): Object: 'Object Repository/PasswordReset/reset-submit' is clicked on
+
+04-12-2026T17:20:44 - [MESSAGE][PASSED] - Object: 'Object Repository/PasswordReset/reset-submit' is clicked on
+
+04-12-2026T17:20:44 - [TEST_STEP][PASSED] - BN.verifyMessage("error", "Password must be 8-20 characters"): Message is correct: Password must be 8-20 characters
+
+04-12-2026T17:20:44 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'error'
+
+04-12-2026T17:20:44 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Password must be 8-20 characters'
+
+04-12-2026T17:20:44 - [MESSAGE][PASSED] - Message is correct: Password must be 8-20 characters
+
+04-12-2026T17:20:44 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T17:20:44 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S6/Password reset/S6-KAT-04" time="5.243" classname="Test Cases/S6/Password reset/S6-KAT-04" status="PASSED" tag="S6, Password reset, EP">
+         <system-out><![CDATA[04-12-2026T17:20:44 - [TEST_CASE][PASSED] - Test Cases/S6/Password reset/S6-KAT-04: Test Cases/S6/Password reset/S6-KAT-04
+
+04-12-2026T17:20:44 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T17:20:45 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T17:20:45 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T17:20:45 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T17:20:45 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T17:20:45 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T17:20:45 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T17:20:45 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T17:20:45 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T17:20:46 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T17:20:46 - [TEST_STEP][PASSED] - BN.openPage("forgot.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:20:46 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/forgot.html' successfully
+
+04-12-2026T17:20:46 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:20:46 - [TEST_STEP][PASSED] - setText(findTestObject("PasswordReset/reset-email"), "reset@booknest.test"): Text 'reset@booknest.test' is set on object 'Object Repository/PasswordReset/reset-email'
+
+04-12-2026T17:20:47 - [MESSAGE][PASSED] - Text 'reset@booknest.test' is set on object 'Object Repository/PasswordReset/reset-email'
+
+04-12-2026T17:20:47 - [TEST_STEP][PASSED] - setText(findTestObject("PasswordReset/reset-code"), "246810"): Text '246810' is set on object 'Object Repository/PasswordReset/reset-code'
+
+04-12-2026T17:20:47 - [MESSAGE][PASSED] - Text '246810' is set on object 'Object Repository/PasswordReset/reset-code'
+
+04-12-2026T17:20:47 - [TEST_STEP][PASSED] - setText(findTestObject("PasswordReset/reset-password"), "Reset1234"): Text 'Reset1234' is set on object 'Object Repository/PasswordReset/reset-password'
+
+04-12-2026T17:20:48 - [MESSAGE][PASSED] - Text 'Reset1234' is set on object 'Object Repository/PasswordReset/reset-password'
+
+04-12-2026T17:20:48 - [TEST_STEP][PASSED] - setText(findTestObject("PasswordReset/reset-confirm"), "Reset1234"): Text 'Reset1234' is set on object 'Object Repository/PasswordReset/reset-confirm'
+
+04-12-2026T17:20:48 - [MESSAGE][PASSED] - Text 'Reset1234' is set on object 'Object Repository/PasswordReset/reset-confirm'
+
+04-12-2026T17:20:48 - [TEST_STEP][PASSED] - click(findTestObject("PasswordReset/reset-submit")): Object: 'Object Repository/PasswordReset/reset-submit' is clicked on
+
+04-12-2026T17:20:49 - [MESSAGE][PASSED] - Object: 'Object Repository/PasswordReset/reset-submit' is clicked on
+
+04-12-2026T17:20:49 - [TEST_STEP][PASSED] - BN.verifyMessage("error", "New password must be different from the old password"): Message is correct: New password must be different from the old password
+
+04-12-2026T17:20:49 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'error'
+
+04-12-2026T17:20:49 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'New password must be different from the old password'
+
+04-12-2026T17:20:49 - [MESSAGE][PASSED] - Message is correct: New password must be different from the old password
+
+04-12-2026T17:20:49 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T17:20:50 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S6/Password reset/S6-KAT-05" time="5.082" classname="Test Cases/S6/Password reset/S6-KAT-05" status="PASSED" tag="S6, Password reset, EP">
+         <system-out><![CDATA[04-12-2026T17:20:50 - [TEST_CASE][PASSED] - Test Cases/S6/Password reset/S6-KAT-05: Test Cases/S6/Password reset/S6-KAT-05
+
+04-12-2026T17:20:50 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T17:20:50 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T17:20:50 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T17:20:50 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T17:20:50 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T17:20:50 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T17:20:50 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T17:20:51 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T17:20:51 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T17:20:51 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T17:20:51 - [TEST_STEP][PASSED] - BN.openPage("forgot.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:20:51 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/forgot.html' successfully
+
+04-12-2026T17:20:51 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:20:51 - [TEST_STEP][PASSED] - setText(findTestObject("PasswordReset/reset-email"), "reset@booknest.test"): Text 'reset@booknest.test' is set on object 'Object Repository/PasswordReset/reset-email'
+
+04-12-2026T17:20:52 - [MESSAGE][PASSED] - Text 'reset@booknest.test' is set on object 'Object Repository/PasswordReset/reset-email'
+
+04-12-2026T17:20:52 - [TEST_STEP][PASSED] - setText(findTestObject("PasswordReset/reset-code"), "24681a"): Text '24681a' is set on object 'Object Repository/PasswordReset/reset-code'
+
+04-12-2026T17:20:52 - [MESSAGE][PASSED] - Text '24681a' is set on object 'Object Repository/PasswordReset/reset-code'
+
+04-12-2026T17:20:52 - [TEST_STEP][PASSED] - setText(findTestObject("PasswordReset/reset-password"), "Fresh1234"): Text 'Fresh1234' is set on object 'Object Repository/PasswordReset/reset-password'
+
+04-12-2026T17:20:53 - [MESSAGE][PASSED] - Text 'Fresh1234' is set on object 'Object Repository/PasswordReset/reset-password'
+
+04-12-2026T17:20:53 - [TEST_STEP][PASSED] - setText(findTestObject("PasswordReset/reset-confirm"), "Fresh1234"): Text 'Fresh1234' is set on object 'Object Repository/PasswordReset/reset-confirm'
+
+04-12-2026T17:20:54 - [MESSAGE][PASSED] - Text 'Fresh1234' is set on object 'Object Repository/PasswordReset/reset-confirm'
+
+04-12-2026T17:20:54 - [TEST_STEP][PASSED] - click(findTestObject("PasswordReset/reset-submit")): Object: 'Object Repository/PasswordReset/reset-submit' is clicked on
+
+04-12-2026T17:20:54 - [MESSAGE][PASSED] - Object: 'Object Repository/PasswordReset/reset-submit' is clicked on
+
+04-12-2026T17:20:54 - [TEST_STEP][PASSED] - BN.verifyMessage("error", "Reset code must be exactly 6 digits"): Message is correct: Reset code must be exactly 6 digits
+
+04-12-2026T17:20:54 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'error'
+
+04-12-2026T17:20:55 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Reset code must be exactly 6 digits'
+
+04-12-2026T17:20:55 - [MESSAGE][PASSED] - Message is correct: Reset code must be exactly 6 digits
+
+04-12-2026T17:20:55 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T17:20:55 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S6/Password reset/S6-KAT-06" time="5.117" classname="Test Cases/S6/Password reset/S6-KAT-06" status="PASSED" tag="S6, Password reset, BVA">
+         <system-out><![CDATA[04-12-2026T17:20:55 - [TEST_CASE][PASSED] - Test Cases/S6/Password reset/S6-KAT-06: Test Cases/S6/Password reset/S6-KAT-06
+
+04-12-2026T17:20:55 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T17:20:55 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T17:20:55 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T17:20:55 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T17:20:55 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T17:20:55 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T17:20:55 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T17:20:56 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T17:20:56 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T17:20:56 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T17:20:56 - [TEST_STEP][PASSED] - BN.openPage("forgot.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:20:56 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/forgot.html' successfully
+
+04-12-2026T17:20:56 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:20:56 - [TEST_STEP][PASSED] - setText(findTestObject("PasswordReset/reset-email"), "reset@booknest.test"): Text 'reset@booknest.test' is set on object 'Object Repository/PasswordReset/reset-email'
+
+04-12-2026T17:20:57 - [MESSAGE][PASSED] - Text 'reset@booknest.test' is set on object 'Object Repository/PasswordReset/reset-email'
+
+04-12-2026T17:20:57 - [TEST_STEP][PASSED] - setText(findTestObject("PasswordReset/reset-code"), ""): Text '' is set on object 'Object Repository/PasswordReset/reset-code'
+
+04-12-2026T17:20:58 - [MESSAGE][PASSED] - Text '' is set on object 'Object Repository/PasswordReset/reset-code'
+
+04-12-2026T17:20:58 - [TEST_STEP][PASSED] - setText(findTestObject("PasswordReset/reset-password"), "Fresh1234"): Text 'Fresh1234' is set on object 'Object Repository/PasswordReset/reset-password'
+
+04-12-2026T17:20:58 - [MESSAGE][PASSED] - Text 'Fresh1234' is set on object 'Object Repository/PasswordReset/reset-password'
+
+04-12-2026T17:20:58 - [TEST_STEP][PASSED] - setText(findTestObject("PasswordReset/reset-confirm"), "Fresh1234"): Text 'Fresh1234' is set on object 'Object Repository/PasswordReset/reset-confirm'
+
+04-12-2026T17:20:59 - [MESSAGE][PASSED] - Text 'Fresh1234' is set on object 'Object Repository/PasswordReset/reset-confirm'
+
+04-12-2026T17:20:59 - [TEST_STEP][PASSED] - click(findTestObject("PasswordReset/reset-submit")): Object: 'Object Repository/PasswordReset/reset-submit' is clicked on
+
+04-12-2026T17:20:59 - [MESSAGE][PASSED] - Object: 'Object Repository/PasswordReset/reset-submit' is clicked on
+
+04-12-2026T17:20:59 - [TEST_STEP][PASSED] - BN.verifyMessage("error", "Reset code must be exactly 6 digits"): Message is correct: Reset code must be exactly 6 digits
+
+04-12-2026T17:20:59 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'error'
+
+04-12-2026T17:21:00 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Reset code must be exactly 6 digits'
+
+04-12-2026T17:21:00 - [MESSAGE][PASSED] - Message is correct: Reset code must be exactly 6 digits
+
+04-12-2026T17:21:00 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T17:21:00 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S6/Password reset/S6-KAT-07" time="3.355" classname="Test Cases/S6/Password reset/S6-KAT-07" status="PASSED" tag="S6, Password reset, EP">
+         <system-out><![CDATA[04-12-2026T17:21:00 - [TEST_CASE][PASSED] - Test Cases/S6/Password reset/S6-KAT-07: Test Cases/S6/Password reset/S6-KAT-07
+
+04-12-2026T17:21:00 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T17:21:00 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T17:21:00 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T17:21:00 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T17:21:00 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T17:21:00 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T17:21:00 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T17:21:01 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T17:21:01 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T17:21:01 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T17:21:01 - [TEST_STEP][PASSED] - BN.openPage("forgot.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:21:01 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/forgot.html' successfully
+
+04-12-2026T17:21:01 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:21:01 - [TEST_STEP][PASSED] - setText(findTestObject("PasswordReset/forgot-email"), "reset@booknest"): Text 'reset@booknest' is set on object 'Object Repository/PasswordReset/forgot-email'
+
+04-12-2026T17:21:02 - [MESSAGE][PASSED] - Text 'reset@booknest' is set on object 'Object Repository/PasswordReset/forgot-email'
+
+04-12-2026T17:21:02 - [TEST_STEP][PASSED] - click(findTestObject("PasswordReset/forgot-submit")): Object: 'Object Repository/PasswordReset/forgot-submit' is clicked on
+
+04-12-2026T17:21:02 - [MESSAGE][PASSED] - Object: 'Object Repository/PasswordReset/forgot-submit' is clicked on
+
+04-12-2026T17:21:02 - [TEST_STEP][PASSED] - BN.verifyMessage("error", "Please enter a valid email"): Message is correct: Please enter a valid email
+
+04-12-2026T17:21:03 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'error'
+
+04-12-2026T17:21:03 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Please enter a valid email'
+
+04-12-2026T17:21:03 - [MESSAGE][PASSED] - Message is correct: Please enter a valid email
+
+04-12-2026T17:21:03 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T17:21:03 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S6/Password reset/S6-KAT-08" time="8.341" classname="Test Cases/S6/Password reset/S6-KAT-08" status="PASSED" tag="S6, Password reset, EP">
+         <system-out><![CDATA[04-12-2026T17:21:03 - [TEST_CASE][PASSED] - Test Cases/S6/Password reset/S6-KAT-08: Test Cases/S6/Password reset/S6-KAT-08
+
+04-12-2026T17:21:03 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T17:21:03 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T17:21:03 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T17:21:03 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T17:21:03 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T17:21:03 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T17:21:03 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T17:21:04 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T17:21:04 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T17:21:04 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T17:21:04 - [TEST_STEP][PASSED] - BN.openPage("forgot.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:21:04 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/forgot.html' successfully
+
+04-12-2026T17:21:05 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:21:05 - [TEST_STEP][PASSED] - setText(findTestObject("PasswordReset/reset-email"), "reset@booknest.test"): Text 'reset@booknest.test' is set on object 'Object Repository/PasswordReset/reset-email'
+
+04-12-2026T17:21:05 - [MESSAGE][PASSED] - Text 'reset@booknest.test' is set on object 'Object Repository/PasswordReset/reset-email'
+
+04-12-2026T17:21:05 - [TEST_STEP][PASSED] - setText(findTestObject("PasswordReset/reset-code"), "246810"): Text '246810' is set on object 'Object Repository/PasswordReset/reset-code'
+
+04-12-2026T17:21:06 - [MESSAGE][PASSED] - Text '246810' is set on object 'Object Repository/PasswordReset/reset-code'
+
+04-12-2026T17:21:06 - [TEST_STEP][PASSED] - setText(findTestObject("PasswordReset/reset-password"), "Fresh5678"): Text 'Fresh5678' is set on object 'Object Repository/PasswordReset/reset-password'
+
+04-12-2026T17:21:07 - [MESSAGE][PASSED] - Text 'Fresh5678' is set on object 'Object Repository/PasswordReset/reset-password'
+
+04-12-2026T17:21:07 - [TEST_STEP][PASSED] - setText(findTestObject("PasswordReset/reset-confirm"), "Fresh5678"): Text 'Fresh5678' is set on object 'Object Repository/PasswordReset/reset-confirm'
+
+04-12-2026T17:21:07 - [MESSAGE][PASSED] - Text 'Fresh5678' is set on object 'Object Repository/PasswordReset/reset-confirm'
+
+04-12-2026T17:21:07 - [TEST_STEP][PASSED] - click(findTestObject("PasswordReset/reset-submit")): Object: 'Object Repository/PasswordReset/reset-submit' is clicked on
+
+04-12-2026T17:21:07 - [MESSAGE][PASSED] - Object: 'Object Repository/PasswordReset/reset-submit' is clicked on
+
+04-12-2026T17:21:07 - [TEST_STEP][PASSED] - BN.verifyUrlContains("login.html"): Page is correct: http://localhost:3000/login.html
+
+04-12-2026T17:21:07 - [MESSAGE][PASSED] - Current window's url is: 'http://localhost:3000/forgot.html'
+
+04-12-2026T17:21:08 - [MESSAGE][PASSED] - Current window's url is: 'http://localhost:3000/forgot.html'
+
+04-12-2026T17:21:08 - [MESSAGE][PASSED] - Current window's url is: 'http://localhost:3000/login.html'
+
+04-12-2026T17:21:08 - [MESSAGE][PASSED] - Current window's url is: 'http://localhost:3000/login.html'
+
+04-12-2026T17:21:08 - [MESSAGE][PASSED] - Page is correct: http://localhost:3000/login.html
+
+04-12-2026T17:21:08 - [TEST_STEP][PASSED] - BN.waitForMessage(): Object 'Object Repository/Common/message-shown' is present
+
+04-12-2026T17:21:08 - [MESSAGE][PASSED] - Object 'Object Repository/Common/message-shown' is present
+
+04-12-2026T17:21:08 - [TEST_STEP][PASSED] - BN.openPage("login.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:21:08 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T17:21:09 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:21:09 - [TEST_STEP][PASSED] - setText(findTestObject("Login/login-email"), "reset@booknest.test"): Text 'reset@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T17:21:09 - [MESSAGE][PASSED] - Text 'reset@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T17:21:09 - [TEST_STEP][PASSED] - setText(findTestObject("Login/login-password"), "Fresh5678"): Text 'Fresh5678' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T17:21:10 - [MESSAGE][PASSED] - Text 'Fresh5678' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T17:21:10 - [TEST_STEP][PASSED] - click(findTestObject("Login/login-submit")): Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T17:21:10 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T17:21:10 - [TEST_STEP][PASSED] - BN.verifyUrlContains("index.html"): Page is correct: http://localhost:3000/index.html
+
+04-12-2026T17:21:10 - [MESSAGE][PASSED] - Current window's url is: 'http://localhost:3000/login.html'
+
+04-12-2026T17:21:10 - [MESSAGE][PASSED] - Current window's url is: 'http://localhost:3000/index.html'
+
+04-12-2026T17:21:10 - [MESSAGE][PASSED] - Current window's url is: 'http://localhost:3000/index.html'
+
+04-12-2026T17:21:10 - [MESSAGE][PASSED] - Page is correct: http://localhost:3000/index.html
+
+04-12-2026T17:21:10 - [TEST_STEP][PASSED] - BN.verifyMessage("success", "Login successful"): Message is correct: Login successful. Welcome, Reset User!
+
+04-12-2026T17:21:11 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'success'
+
+04-12-2026T17:21:11 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Login successful. Welcome, Reset User!'
+
+04-12-2026T17:21:11 - [MESSAGE][PASSED] - Message is correct: Login successful. Welcome, Reset User!
+
+04-12-2026T17:21:11 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T17:21:12 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S6/Password reset/S6-KAT-09" time="10.355" classname="Test Cases/S6/Password reset/S6-KAT-09" status="PASSED" tag="S6, Password reset, EP">
+         <system-out><![CDATA[04-12-2026T17:21:12 - [TEST_CASE][PASSED] - Test Cases/S6/Password reset/S6-KAT-09: Test Cases/S6/Password reset/S6-KAT-09
+
+04-12-2026T17:21:12 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T17:21:12 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T17:21:12 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T17:21:12 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T17:21:12 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T17:21:12 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T17:21:12 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T17:21:13 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T17:21:13 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T17:21:13 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T17:21:13 - [TEST_STEP][PASSED] - BN.openPage("forgot.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:21:13 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/forgot.html' successfully
+
+04-12-2026T17:21:13 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:21:13 - [TEST_STEP][PASSED] - setText(findTestObject("PasswordReset/forgot-email"), "locked@booknest.test"): Text 'locked@booknest.test' is set on object 'Object Repository/PasswordReset/forgot-email'
+
+04-12-2026T17:21:14 - [MESSAGE][PASSED] - Text 'locked@booknest.test' is set on object 'Object Repository/PasswordReset/forgot-email'
+
+04-12-2026T17:21:14 - [TEST_STEP][PASSED] - click(findTestObject("PasswordReset/forgot-submit")): Object: 'Object Repository/PasswordReset/forgot-submit' is clicked on
+
+04-12-2026T17:21:14 - [MESSAGE][PASSED] - Object: 'Object Repository/PasswordReset/forgot-submit' is clicked on
+
+04-12-2026T17:21:14 - [TEST_STEP][PASSED] - BN.waitForMessage(): Object 'Object Repository/Common/message-shown' is present
+
+04-12-2026T17:21:15 - [MESSAGE][PASSED] - Object 'Object Repository/Common/message-shown' is present
+
+04-12-2026T17:21:15 - [TEST_STEP][PASSED] - setText(findTestObject("PasswordReset/reset-email"), "locked@booknest.test"): Text 'locked@booknest.test' is set on object 'Object Repository/PasswordReset/reset-email'
+
+04-12-2026T17:21:15 - [MESSAGE][PASSED] - Text 'locked@booknest.test' is set on object 'Object Repository/PasswordReset/reset-email'
+
+04-12-2026T17:21:15 - [TEST_STEP][PASSED] - BN.copyDemoCode(): Text '608325' is set on object 'Object Repository/PasswordReset/reset-code'
+
+04-12-2026T17:21:16 - [MESSAGE][PASSED] - Object 'Object Repository/PasswordReset/demo-code' is visible
+
+04-12-2026T17:21:16 - [MESSAGE][PASSED] - Attribute 'data-code' of object 'Object Repository/PasswordReset/demo-code' is: '608325'
+
+04-12-2026T17:21:16 - [MESSAGE][PASSED] - Text '608325' is set on object 'Object Repository/PasswordReset/reset-code'
+
+04-12-2026T17:21:16 - [TEST_STEP][PASSED] - setText(findTestObject("PasswordReset/reset-password"), "Unlock123"): Text 'Unlock123' is set on object 'Object Repository/PasswordReset/reset-password'
+
+04-12-2026T17:21:17 - [MESSAGE][PASSED] - Text 'Unlock123' is set on object 'Object Repository/PasswordReset/reset-password'
+
+04-12-2026T17:21:17 - [TEST_STEP][PASSED] - setText(findTestObject("PasswordReset/reset-confirm"), "Unlock123"): Text 'Unlock123' is set on object 'Object Repository/PasswordReset/reset-confirm'
+
+04-12-2026T17:21:18 - [MESSAGE][PASSED] - Text 'Unlock123' is set on object 'Object Repository/PasswordReset/reset-confirm'
+
+04-12-2026T17:21:18 - [TEST_STEP][PASSED] - click(findTestObject("PasswordReset/reset-submit")): Object: 'Object Repository/PasswordReset/reset-submit' is clicked on
+
+04-12-2026T17:21:18 - [MESSAGE][PASSED] - Object: 'Object Repository/PasswordReset/reset-submit' is clicked on
+
+04-12-2026T17:21:18 - [TEST_STEP][PASSED] - BN.verifyUrlContains("login.html"): Page is correct: http://localhost:3000/login.html
+
+04-12-2026T17:21:18 - [MESSAGE][PASSED] - Current window's url is: 'http://localhost:3000/forgot.html'
+
+04-12-2026T17:21:18 - [MESSAGE][PASSED] - Current window's url is: 'http://localhost:3000/forgot.html'
+
+04-12-2026T17:21:18 - [MESSAGE][PASSED] - Current window's url is: 'http://localhost:3000/login.html'
+
+04-12-2026T17:21:18 - [MESSAGE][PASSED] - Current window's url is: 'http://localhost:3000/login.html'
+
+04-12-2026T17:21:18 - [MESSAGE][PASSED] - Page is correct: http://localhost:3000/login.html
+
+04-12-2026T17:21:18 - [TEST_STEP][PASSED] - BN.waitForMessage(): Object 'Object Repository/Common/message-shown' is present
+
+04-12-2026T17:21:19 - [MESSAGE][PASSED] - Object 'Object Repository/Common/message-shown' is present
+
+04-12-2026T17:21:19 - [TEST_STEP][PASSED] - BN.openPage("login.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:21:19 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T17:21:19 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:21:19 - [TEST_STEP][PASSED] - setText(findTestObject("Login/login-email"), "locked@booknest.test"): Text 'locked@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T17:21:20 - [MESSAGE][PASSED] - Text 'locked@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T17:21:20 - [TEST_STEP][PASSED] - setText(findTestObject("Login/login-password"), "Unlock123"): Text 'Unlock123' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T17:21:20 - [MESSAGE][PASSED] - Text 'Unlock123' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T17:21:20 - [TEST_STEP][PASSED] - click(findTestObject("Login/login-submit")): Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T17:21:20 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T17:21:20 - [TEST_STEP][PASSED] - BN.verifyUrlContains("index.html"): Page is correct: http://localhost:3000/index.html
+
+04-12-2026T17:21:20 - [MESSAGE][PASSED] - Current window's url is: 'http://localhost:3000/login.html'
+
+04-12-2026T17:21:21 - [MESSAGE][PASSED] - Current window's url is: 'http://localhost:3000/index.html'
+
+04-12-2026T17:21:21 - [MESSAGE][PASSED] - Current window's url is: 'http://localhost:3000/index.html'
+
+04-12-2026T17:21:21 - [MESSAGE][PASSED] - Page is correct: http://localhost:3000/index.html
+
+04-12-2026T17:21:21 - [TEST_STEP][PASSED] - BN.verifyMessage("success", "Login successful"): Message is correct: Login successful. Welcome, Locked User!
+
+04-12-2026T17:21:21 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'success'
+
+04-12-2026T17:21:22 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Login successful. Welcome, Locked User!'
+
+04-12-2026T17:21:22 - [MESSAGE][PASSED] - Message is correct: Login successful. Welcome, Locked User!
+
+04-12-2026T17:21:22 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T17:21:22 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S6/Password reset/S6-KAT-10" time="5.056" classname="Test Cases/S6/Password reset/S6-KAT-10" status="PASSED" tag="S6, Password reset, EP">
+         <system-out><![CDATA[04-12-2026T17:21:22 - [TEST_CASE][PASSED] - Test Cases/S6/Password reset/S6-KAT-10: Test Cases/S6/Password reset/S6-KAT-10
+
+04-12-2026T17:21:22 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T17:21:22 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T17:21:22 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T17:21:22 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T17:21:22 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T17:21:22 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T17:21:22 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T17:21:23 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T17:21:23 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T17:21:23 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T17:21:23 - [TEST_STEP][PASSED] - BN.openPage("forgot.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:21:23 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/forgot.html' successfully
+
+04-12-2026T17:21:24 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:21:24 - [TEST_STEP][PASSED] - setText(findTestObject("PasswordReset/reset-email"), "reset@booknest.test"): Text 'reset@booknest.test' is set on object 'Object Repository/PasswordReset/reset-email'
+
+04-12-2026T17:21:24 - [MESSAGE][PASSED] - Text 'reset@booknest.test' is set on object 'Object Repository/PasswordReset/reset-email'
+
+04-12-2026T17:21:24 - [TEST_STEP][PASSED] - setText(findTestObject("PasswordReset/reset-code"), "246810"): Text '246810' is set on object 'Object Repository/PasswordReset/reset-code'
+
+04-12-2026T17:21:25 - [MESSAGE][PASSED] - Text '246810' is set on object 'Object Repository/PasswordReset/reset-code'
+
+04-12-2026T17:21:25 - [TEST_STEP][PASSED] - setText(findTestObject("PasswordReset/reset-password"), "12345678"): Text '12345678' is set on object 'Object Repository/PasswordReset/reset-password'
+
+04-12-2026T17:21:25 - [MESSAGE][PASSED] - Text '12345678' is set on object 'Object Repository/PasswordReset/reset-password'
+
+04-12-2026T17:21:25 - [TEST_STEP][PASSED] - setText(findTestObject("PasswordReset/reset-confirm"), "12345678"): Text '12345678' is set on object 'Object Repository/PasswordReset/reset-confirm'
+
+04-12-2026T17:21:26 - [MESSAGE][PASSED] - Text '12345678' is set on object 'Object Repository/PasswordReset/reset-confirm'
+
+04-12-2026T17:21:26 - [TEST_STEP][PASSED] - click(findTestObject("PasswordReset/reset-submit")): Object: 'Object Repository/PasswordReset/reset-submit' is clicked on
+
+04-12-2026T17:21:26 - [MESSAGE][PASSED] - Object: 'Object Repository/PasswordReset/reset-submit' is clicked on
+
+04-12-2026T17:21:26 - [TEST_STEP][PASSED] - BN.verifyMessage("error", "Password must contain letters and numbers"): Message is correct: Password must contain letters and numbers
+
+04-12-2026T17:21:27 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'error'
+
+04-12-2026T17:21:27 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Password must contain letters and numbers'
+
+04-12-2026T17:21:27 - [MESSAGE][PASSED] - Message is correct: Password must contain letters and numbers
+
+04-12-2026T17:21:27 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T17:21:27 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S6/Payment/S6-KAT-11" time="9.651" classname="Test Cases/S6/Payment/S6-KAT-11" status="PASSED" tag="S6, Payment, BVA">
+         <system-out><![CDATA[04-12-2026T17:21:27 - [TEST_CASE][PASSED] - Test Cases/S6/Payment/S6-KAT-11: Test Cases/S6/Payment/S6-KAT-11
+
+04-12-2026T17:21:27 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T17:21:27 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T17:21:27 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T17:21:27 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T17:21:27 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T17:21:27 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T17:21:27 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T17:21:28 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T17:21:28 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T17:21:28 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T17:21:28 - [TEST_STEP][PASSED] - BN.loginAs("sara@booknest.test", "Sara1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T17:21:28 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T17:21:29 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:21:29 - [MESSAGE][PASSED] - Text 'sara@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T17:21:30 - [MESSAGE][PASSED] - Text 'Sara1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T17:21:30 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T17:21:31 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T17:21:31 - [TEST_STEP][PASSED] - BN.openPage("pay.html?order=c00000000000000000000001"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:21:31 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/pay.html?order=c00000000000000000000001' successfully
+
+04-12-2026T17:21:32 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:21:32 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-name"), "Sara Ahmed"): Text 'Sara Ahmed' is set on object 'Object Repository/Payment/pay-name'
+
+04-12-2026T17:21:32 - [MESSAGE][PASSED] - Text 'Sara Ahmed' is set on object 'Object Repository/Payment/pay-name'
+
+04-12-2026T17:21:32 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-card"), "4111111111111111"): Text '4111111111111111' is set on object 'Object Repository/Payment/pay-card'
+
+04-12-2026T17:21:33 - [MESSAGE][PASSED] - Text '4111111111111111' is set on object 'Object Repository/Payment/pay-card'
+
+04-12-2026T17:21:33 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-month"), "1"): Text '1' is set on object 'Object Repository/Payment/pay-month'
+
+04-12-2026T17:21:33 - [MESSAGE][PASSED] - Text '1' is set on object 'Object Repository/Payment/pay-month'
+
+04-12-2026T17:21:33 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-year"), BN.year(2)): Text '2028' is set on object 'Object Repository/Payment/pay-year'
+
+04-12-2026T17:21:34 - [MESSAGE][PASSED] - Text '2028' is set on object 'Object Repository/Payment/pay-year'
+
+04-12-2026T17:21:34 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-cvv"), "789"): Text '789' is set on object 'Object Repository/Payment/pay-cvv'
+
+04-12-2026T17:21:34 - [MESSAGE][PASSED] - Text '789' is set on object 'Object Repository/Payment/pay-cvv'
+
+04-12-2026T17:21:34 - [TEST_STEP][PASSED] - click(findTestObject("Payment/pay-submit")): Object: 'Object Repository/Payment/pay-submit' is clicked on
+
+04-12-2026T17:21:35 - [MESSAGE][PASSED] - Object: 'Object Repository/Payment/pay-submit' is clicked on
+
+04-12-2026T17:21:35 - [TEST_STEP][PASSED] - BN.verifyMessage("success", "Payment successful"): Message is correct: Payment successful. Reference: PAY-C478CD9D
+
+04-12-2026T17:21:35 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: ''
+
+04-12-2026T17:21:36 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Payment successful. Reference: PAY-C478CD9D'
+
+04-12-2026T17:21:36 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'success'
+
+04-12-2026T17:21:36 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Payment successful. Reference: PAY-C478CD9D'
+
+04-12-2026T17:21:36 - [MESSAGE][PASSED] - Message is correct: Payment successful. Reference: PAY-C478CD9D
+
+04-12-2026T17:21:36 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T17:21:37 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S6/Payment/S6-KAT-12" time="9.767" classname="Test Cases/S6/Payment/S6-KAT-12" status="PASSED" tag="S6, Payment, BVA">
+         <system-out><![CDATA[04-12-2026T17:21:37 - [TEST_CASE][PASSED] - Test Cases/S6/Payment/S6-KAT-12: Test Cases/S6/Payment/S6-KAT-12
+
+04-12-2026T17:21:37 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T17:21:37 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T17:21:37 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T17:21:37 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T17:21:37 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T17:21:37 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T17:21:37 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T17:21:38 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T17:21:38 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T17:21:38 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T17:21:38 - [TEST_STEP][PASSED] - BN.loginAs("sara@booknest.test", "Sara1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T17:21:38 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T17:21:38 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:21:39 - [MESSAGE][PASSED] - Text 'sara@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T17:21:39 - [MESSAGE][PASSED] - Text 'Sara1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T17:21:40 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T17:21:41 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T17:21:41 - [TEST_STEP][PASSED] - BN.openPage("pay.html?order=c00000000000000000000001"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:21:41 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/pay.html?order=c00000000000000000000001' successfully
+
+04-12-2026T17:21:41 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:21:41 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-name"), "Sara Ahmed"): Text 'Sara Ahmed' is set on object 'Object Repository/Payment/pay-name'
+
+04-12-2026T17:21:42 - [MESSAGE][PASSED] - Text 'Sara Ahmed' is set on object 'Object Repository/Payment/pay-name'
+
+04-12-2026T17:21:42 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-card"), "4111111111111111"): Text '4111111111111111' is set on object 'Object Repository/Payment/pay-card'
+
+04-12-2026T17:21:42 - [MESSAGE][PASSED] - Text '4111111111111111' is set on object 'Object Repository/Payment/pay-card'
+
+04-12-2026T17:21:42 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-month"), "12"): Text '12' is set on object 'Object Repository/Payment/pay-month'
+
+04-12-2026T17:21:43 - [MESSAGE][PASSED] - Text '12' is set on object 'Object Repository/Payment/pay-month'
+
+04-12-2026T17:21:43 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-year"), BN.year(2)): Text '2028' is set on object 'Object Repository/Payment/pay-year'
+
+04-12-2026T17:21:44 - [MESSAGE][PASSED] - Text '2028' is set on object 'Object Repository/Payment/pay-year'
+
+04-12-2026T17:21:44 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-cvv"), "789"): Text '789' is set on object 'Object Repository/Payment/pay-cvv'
+
+04-12-2026T17:21:44 - [MESSAGE][PASSED] - Text '789' is set on object 'Object Repository/Payment/pay-cvv'
+
+04-12-2026T17:21:44 - [TEST_STEP][PASSED] - click(findTestObject("Payment/pay-submit")): Object: 'Object Repository/Payment/pay-submit' is clicked on
+
+04-12-2026T17:21:44 - [MESSAGE][PASSED] - Object: 'Object Repository/Payment/pay-submit' is clicked on
+
+04-12-2026T17:21:44 - [TEST_STEP][PASSED] - BN.verifyMessage("success", "Payment successful"): Message is correct: Payment successful. Reference: PAY-34560832
+
+04-12-2026T17:21:45 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: ''
+
+04-12-2026T17:21:45 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Payment successful. Reference: PAY-34560832'
+
+04-12-2026T17:21:46 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'success'
+
+04-12-2026T17:21:46 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Payment successful. Reference: PAY-34560832'
+
+04-12-2026T17:21:46 - [MESSAGE][PASSED] - Message is correct: Payment successful. Reference: PAY-34560832
+
+04-12-2026T17:21:46 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T17:21:46 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S6/Payment/S6-KAT-13" time="9.657" classname="Test Cases/S6/Payment/S6-KAT-13" status="PASSED" tag="S6, Payment, BVA">
+         <system-out><![CDATA[04-12-2026T17:21:46 - [TEST_CASE][PASSED] - Test Cases/S6/Payment/S6-KAT-13: Test Cases/S6/Payment/S6-KAT-13
+
+04-12-2026T17:21:46 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T17:21:47 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T17:21:47 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T17:21:47 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T17:21:47 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T17:21:47 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T17:21:47 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T17:21:47 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T17:21:47 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T17:21:47 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T17:21:47 - [TEST_STEP][PASSED] - BN.loginAs("sara@booknest.test", "Sara1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T17:21:47 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T17:21:48 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:21:49 - [MESSAGE][PASSED] - Text 'sara@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T17:21:49 - [MESSAGE][PASSED] - Text 'Sara1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T17:21:49 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T17:21:50 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T17:21:50 - [TEST_STEP][PASSED] - BN.openPage("pay.html?order=c00000000000000000000001"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:21:50 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/pay.html?order=c00000000000000000000001' successfully
+
+04-12-2026T17:21:51 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:21:51 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-name"), "Sara Ahmed"): Text 'Sara Ahmed' is set on object 'Object Repository/Payment/pay-name'
+
+04-12-2026T17:21:52 - [MESSAGE][PASSED] - Text 'Sara Ahmed' is set on object 'Object Repository/Payment/pay-name'
+
+04-12-2026T17:21:52 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-card"), "4111111111111111"): Text '4111111111111111' is set on object 'Object Repository/Payment/pay-card'
+
+04-12-2026T17:21:52 - [MESSAGE][PASSED] - Text '4111111111111111' is set on object 'Object Repository/Payment/pay-card'
+
+04-12-2026T17:21:52 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-month"), "12"): Text '12' is set on object 'Object Repository/Payment/pay-month'
+
+04-12-2026T17:21:53 - [MESSAGE][PASSED] - Text '12' is set on object 'Object Repository/Payment/pay-month'
+
+04-12-2026T17:21:53 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-year"), BN.year(0)): Text '2026' is set on object 'Object Repository/Payment/pay-year'
+
+04-12-2026T17:21:53 - [MESSAGE][PASSED] - Text '2026' is set on object 'Object Repository/Payment/pay-year'
+
+04-12-2026T17:21:53 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-cvv"), "789"): Text '789' is set on object 'Object Repository/Payment/pay-cvv'
+
+04-12-2026T17:21:54 - [MESSAGE][PASSED] - Text '789' is set on object 'Object Repository/Payment/pay-cvv'
+
+04-12-2026T17:21:54 - [TEST_STEP][PASSED] - click(findTestObject("Payment/pay-submit")): Object: 'Object Repository/Payment/pay-submit' is clicked on
+
+04-12-2026T17:21:54 - [MESSAGE][PASSED] - Object: 'Object Repository/Payment/pay-submit' is clicked on
+
+04-12-2026T17:21:54 - [TEST_STEP][PASSED] - BN.verifyMessage("success", "Payment successful"): Message is correct: Payment successful. Reference: PAY-2DDD7440
+
+04-12-2026T17:21:54 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: ''
+
+04-12-2026T17:21:55 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Payment successful. Reference: PAY-2DDD7440'
+
+04-12-2026T17:21:56 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'success'
+
+04-12-2026T17:21:56 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Payment successful. Reference: PAY-2DDD7440'
+
+04-12-2026T17:21:56 - [MESSAGE][PASSED] - Message is correct: Payment successful. Reference: PAY-2DDD7440
+
+04-12-2026T17:21:56 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T17:21:56 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S6/Payment/S6-KAT-14" time="9.769" classname="Test Cases/S6/Payment/S6-KAT-14" status="PASSED" tag="S6, Payment, BVA">
+         <system-out><![CDATA[04-12-2026T17:21:56 - [TEST_CASE][PASSED] - Test Cases/S6/Payment/S6-KAT-14: Test Cases/S6/Payment/S6-KAT-14
+
+04-12-2026T17:21:56 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T17:21:56 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T17:21:56 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T17:21:56 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T17:21:56 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T17:21:56 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T17:21:56 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T17:21:57 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T17:21:57 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T17:21:57 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T17:21:57 - [TEST_STEP][PASSED] - BN.loginAs("sara@booknest.test", "Sara1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T17:21:57 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T17:21:58 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:21:58 - [MESSAGE][PASSED] - Text 'sara@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T17:21:59 - [MESSAGE][PASSED] - Text 'Sara1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T17:21:59 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T17:22:00 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T17:22:00 - [TEST_STEP][PASSED] - BN.openPage("pay.html?order=c00000000000000000000001"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:22:00 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/pay.html?order=c00000000000000000000001' successfully
+
+04-12-2026T17:22:01 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:22:01 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-name"), "Sara Ahmed"): Text 'Sara Ahmed' is set on object 'Object Repository/Payment/pay-name'
+
+04-12-2026T17:22:01 - [MESSAGE][PASSED] - Text 'Sara Ahmed' is set on object 'Object Repository/Payment/pay-name'
+
+04-12-2026T17:22:01 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-card"), "4111111111111111"): Text '4111111111111111' is set on object 'Object Repository/Payment/pay-card'
+
+04-12-2026T17:22:02 - [MESSAGE][PASSED] - Text '4111111111111111' is set on object 'Object Repository/Payment/pay-card'
+
+04-12-2026T17:22:02 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-month"), "6"): Text '6' is set on object 'Object Repository/Payment/pay-month'
+
+04-12-2026T17:22:02 - [MESSAGE][PASSED] - Text '6' is set on object 'Object Repository/Payment/pay-month'
+
+04-12-2026T17:22:02 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-year"), BN.year(10)): Text '2036' is set on object 'Object Repository/Payment/pay-year'
+
+04-12-2026T17:22:03 - [MESSAGE][PASSED] - Text '2036' is set on object 'Object Repository/Payment/pay-year'
+
+04-12-2026T17:22:03 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-cvv"), "789"): Text '789' is set on object 'Object Repository/Payment/pay-cvv'
+
+04-12-2026T17:22:04 - [MESSAGE][PASSED] - Text '789' is set on object 'Object Repository/Payment/pay-cvv'
+
+04-12-2026T17:22:04 - [TEST_STEP][PASSED] - click(findTestObject("Payment/pay-submit")): Object: 'Object Repository/Payment/pay-submit' is clicked on
+
+04-12-2026T17:22:04 - [MESSAGE][PASSED] - Object: 'Object Repository/Payment/pay-submit' is clicked on
+
+04-12-2026T17:22:04 - [TEST_STEP][PASSED] - BN.verifyMessage("success", "Payment successful"): Message is correct: Payment successful. Reference: PAY-0C08FA5E
+
+04-12-2026T17:22:04 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: ''
+
+04-12-2026T17:22:05 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Payment successful. Reference: PAY-0C08FA5E'
+
+04-12-2026T17:22:05 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'success'
+
+04-12-2026T17:22:06 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Payment successful. Reference: PAY-0C08FA5E'
+
+04-12-2026T17:22:06 - [MESSAGE][PASSED] - Message is correct: Payment successful. Reference: PAY-0C08FA5E
+
+04-12-2026T17:22:06 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T17:22:06 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S6/Payment/S6-KAT-15" time="8.327" classname="Test Cases/S6/Payment/S6-KAT-15" status="PASSED" tag="S6, Payment, BVA">
+         <system-out><![CDATA[04-12-2026T17:22:06 - [TEST_CASE][PASSED] - Test Cases/S6/Payment/S6-KAT-15: Test Cases/S6/Payment/S6-KAT-15
+
+04-12-2026T17:22:06 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T17:22:06 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T17:22:06 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T17:22:06 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T17:22:06 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T17:22:06 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T17:22:06 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T17:22:07 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T17:22:07 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T17:22:07 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T17:22:07 - [TEST_STEP][PASSED] - BN.loginAs("sara@booknest.test", "Sara1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T17:22:07 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T17:22:08 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:22:08 - [MESSAGE][PASSED] - Text 'sara@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T17:22:09 - [MESSAGE][PASSED] - Text 'Sara1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T17:22:09 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T17:22:09 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T17:22:09 - [TEST_STEP][PASSED] - BN.openPage("pay.html?order=c00000000000000000000001"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:22:09 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/pay.html?order=c00000000000000000000001' successfully
+
+04-12-2026T17:22:10 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:22:10 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-name"), "Sara Ahmed"): Text 'Sara Ahmed' is set on object 'Object Repository/Payment/pay-name'
+
+04-12-2026T17:22:11 - [MESSAGE][PASSED] - Text 'Sara Ahmed' is set on object 'Object Repository/Payment/pay-name'
+
+04-12-2026T17:22:11 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-card"), "4111111111111111"): Text '4111111111111111' is set on object 'Object Repository/Payment/pay-card'
+
+04-12-2026T17:22:11 - [MESSAGE][PASSED] - Text '4111111111111111' is set on object 'Object Repository/Payment/pay-card'
+
+04-12-2026T17:22:11 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-month"), "6"): Text '6' is set on object 'Object Repository/Payment/pay-month'
+
+04-12-2026T17:22:12 - [MESSAGE][PASSED] - Text '6' is set on object 'Object Repository/Payment/pay-month'
+
+04-12-2026T17:22:12 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-year"), BN.year(2)): Text '2028' is set on object 'Object Repository/Payment/pay-year'
+
+04-12-2026T17:22:12 - [MESSAGE][PASSED] - Text '2028' is set on object 'Object Repository/Payment/pay-year'
+
+04-12-2026T17:22:12 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-cvv"), "1234"): Text '1234' is set on object 'Object Repository/Payment/pay-cvv'
+
+04-12-2026T17:22:13 - [MESSAGE][PASSED] - Text '1234' is set on object 'Object Repository/Payment/pay-cvv'
+
+04-12-2026T17:22:13 - [TEST_STEP][PASSED] - click(findTestObject("Payment/pay-submit")): Object: 'Object Repository/Payment/pay-submit' is clicked on
+
+04-12-2026T17:22:13 - [MESSAGE][PASSED] - Object: 'Object Repository/Payment/pay-submit' is clicked on
+
+04-12-2026T17:22:13 - [TEST_STEP][PASSED] - BN.verifyMessage("error", "CVV must be exactly 3 digits"): Message is correct: CVV must be exactly 3 digits
+
+04-12-2026T17:22:13 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'error'
+
+04-12-2026T17:22:14 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'CVV must be exactly 3 digits'
+
+04-12-2026T17:22:14 - [MESSAGE][PASSED] - Message is correct: CVV must be exactly 3 digits
+
+04-12-2026T17:22:14 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T17:22:14 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S6/Payment/S6-KAT-16" time="8.857" classname="Test Cases/S6/Payment/S6-KAT-16" status="PASSED" tag="S6, Payment, BVA">
+         <system-out><![CDATA[04-12-2026T17:22:14 - [TEST_CASE][PASSED] - Test Cases/S6/Payment/S6-KAT-16: Test Cases/S6/Payment/S6-KAT-16
+
+04-12-2026T17:22:14 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T17:22:14 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T17:22:14 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T17:22:14 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T17:22:14 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T17:22:14 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T17:22:14 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T17:22:15 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T17:22:15 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T17:22:15 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T17:22:15 - [TEST_STEP][PASSED] - BN.loginAs("sara@booknest.test", "Sara1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T17:22:15 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T17:22:16 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:22:16 - [MESSAGE][PASSED] - Text 'sara@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T17:22:17 - [MESSAGE][PASSED] - Text 'Sara1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T17:22:17 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T17:22:18 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T17:22:18 - [TEST_STEP][PASSED] - BN.openPage("pay.html?order=c00000000000000000000001"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:22:18 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/pay.html?order=c00000000000000000000001' successfully
+
+04-12-2026T17:22:19 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:22:19 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-name"), "Sa"): Text 'Sa' is set on object 'Object Repository/Payment/pay-name'
+
+04-12-2026T17:22:19 - [MESSAGE][PASSED] - Text 'Sa' is set on object 'Object Repository/Payment/pay-name'
+
+04-12-2026T17:22:19 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-card"), "4111111111111111"): Text '4111111111111111' is set on object 'Object Repository/Payment/pay-card'
+
+04-12-2026T17:22:20 - [MESSAGE][PASSED] - Text '4111111111111111' is set on object 'Object Repository/Payment/pay-card'
+
+04-12-2026T17:22:20 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-month"), "6"): Text '6' is set on object 'Object Repository/Payment/pay-month'
+
+04-12-2026T17:22:20 - [MESSAGE][PASSED] - Text '6' is set on object 'Object Repository/Payment/pay-month'
+
+04-12-2026T17:22:20 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-year"), BN.year(2)): Text '2028' is set on object 'Object Repository/Payment/pay-year'
+
+04-12-2026T17:22:21 - [MESSAGE][PASSED] - Text '2028' is set on object 'Object Repository/Payment/pay-year'
+
+04-12-2026T17:22:21 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-cvv"), "789"): Text '789' is set on object 'Object Repository/Payment/pay-cvv'
+
+04-12-2026T17:22:22 - [MESSAGE][PASSED] - Text '789' is set on object 'Object Repository/Payment/pay-cvv'
+
+04-12-2026T17:22:22 - [TEST_STEP][PASSED] - click(findTestObject("Payment/pay-submit")): Object: 'Object Repository/Payment/pay-submit' is clicked on
+
+04-12-2026T17:22:22 - [MESSAGE][PASSED] - Object: 'Object Repository/Payment/pay-submit' is clicked on
+
+04-12-2026T17:22:22 - [TEST_STEP][PASSED] - BN.verifyMessage("error", "Name on card must be 3-40 characters"): Message is correct: Name on card must be 3-40 characters
+
+04-12-2026T17:22:23 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'error'
+
+04-12-2026T17:22:23 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Name on card must be 3-40 characters'
+
+04-12-2026T17:22:23 - [MESSAGE][PASSED] - Message is correct: Name on card must be 3-40 characters
+
+04-12-2026T17:22:23 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T17:22:23 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S6/Payment/S6-KAT-17" time="9.769" classname="Test Cases/S6/Payment/S6-KAT-17" status="PASSED" tag="S6, Payment, BVA">
+         <system-out><![CDATA[04-12-2026T17:22:23 - [TEST_CASE][PASSED] - Test Cases/S6/Payment/S6-KAT-17: Test Cases/S6/Payment/S6-KAT-17
+
+04-12-2026T17:22:23 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T17:22:23 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T17:22:23 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T17:22:23 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T17:22:23 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T17:22:23 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T17:22:23 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T17:22:24 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T17:22:24 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T17:22:24 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T17:22:24 - [TEST_STEP][PASSED] - BN.loginAs("sara@booknest.test", "Sara1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T17:22:24 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T17:22:25 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:22:25 - [MESSAGE][PASSED] - Text 'sara@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T17:22:26 - [MESSAGE][PASSED] - Text 'Sara1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T17:22:26 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T17:22:27 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T17:22:27 - [TEST_STEP][PASSED] - BN.openPage("pay.html?order=c00000000000000000000001"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:22:27 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/pay.html?order=c00000000000000000000001' successfully
+
+04-12-2026T17:22:28 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:22:28 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-name"), "N" * 40): Text 'NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN' is set on object 'Object Repository/Payment/pay-name'
+
+04-12-2026T17:22:28 - [MESSAGE][PASSED] - Text 'NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN' is set on object 'Object Repository/Payment/pay-name'
+
+04-12-2026T17:22:28 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-card"), "4111111111111111"): Text '4111111111111111' is set on object 'Object Repository/Payment/pay-card'
+
+04-12-2026T17:22:29 - [MESSAGE][PASSED] - Text '4111111111111111' is set on object 'Object Repository/Payment/pay-card'
+
+04-12-2026T17:22:29 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-month"), "6"): Text '6' is set on object 'Object Repository/Payment/pay-month'
+
+04-12-2026T17:22:29 - [MESSAGE][PASSED] - Text '6' is set on object 'Object Repository/Payment/pay-month'
+
+04-12-2026T17:22:29 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-year"), BN.year(2)): Text '2028' is set on object 'Object Repository/Payment/pay-year'
+
+04-12-2026T17:22:30 - [MESSAGE][PASSED] - Text '2028' is set on object 'Object Repository/Payment/pay-year'
+
+04-12-2026T17:22:30 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-cvv"), "789"): Text '789' is set on object 'Object Repository/Payment/pay-cvv'
+
+04-12-2026T17:22:30 - [MESSAGE][PASSED] - Text '789' is set on object 'Object Repository/Payment/pay-cvv'
+
+04-12-2026T17:22:30 - [TEST_STEP][PASSED] - click(findTestObject("Payment/pay-submit")): Object: 'Object Repository/Payment/pay-submit' is clicked on
+
+04-12-2026T17:22:31 - [MESSAGE][PASSED] - Object: 'Object Repository/Payment/pay-submit' is clicked on
+
+04-12-2026T17:22:31 - [TEST_STEP][PASSED] - BN.verifyMessage("success", "Payment successful"): Message is correct: Payment successful. Reference: PAY-476E6796
+
+04-12-2026T17:22:31 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: ''
+
+04-12-2026T17:22:32 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Payment successful. Reference: PAY-476E6796'
+
+04-12-2026T17:22:32 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'success'
+
+04-12-2026T17:22:33 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Payment successful. Reference: PAY-476E6796'
+
+04-12-2026T17:22:33 - [MESSAGE][PASSED] - Message is correct: Payment successful. Reference: PAY-476E6796
+
+04-12-2026T17:22:33 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T17:22:33 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S6/Payment/S6-KAT-18" time="9.339" classname="Test Cases/S6/Payment/S6-KAT-18" status="PASSED" tag="S6, Payment, EP">
+         <system-out><![CDATA[04-12-2026T17:22:33 - [TEST_CASE][PASSED] - Test Cases/S6/Payment/S6-KAT-18: Test Cases/S6/Payment/S6-KAT-18
+
+04-12-2026T17:22:33 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T17:22:33 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T17:22:33 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T17:22:33 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T17:22:33 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T17:22:33 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T17:22:33 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T17:22:34 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T17:22:34 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T17:22:34 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T17:22:34 - [TEST_STEP][PASSED] - BN.loginAs("sara@booknest.test", "Sara1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T17:22:34 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T17:22:34 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:22:35 - [MESSAGE][PASSED] - Text 'sara@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T17:22:36 - [MESSAGE][PASSED] - Text 'Sara1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T17:22:36 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T17:22:37 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T17:22:37 - [TEST_STEP][PASSED] - BN.openPage("pay.html?order=c00000000000000000000001"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:22:37 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/pay.html?order=c00000000000000000000001' successfully
+
+04-12-2026T17:22:37 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:22:37 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-name"), "Sara Ahmed"): Text 'Sara Ahmed' is set on object 'Object Repository/Payment/pay-name'
+
+04-12-2026T17:22:38 - [MESSAGE][PASSED] - Text 'Sara Ahmed' is set on object 'Object Repository/Payment/pay-name'
+
+04-12-2026T17:22:38 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-card"), "4111abcd11111111"): Text '4111abcd11111111' is set on object 'Object Repository/Payment/pay-card'
+
+04-12-2026T17:22:39 - [MESSAGE][PASSED] - Text '4111abcd11111111' is set on object 'Object Repository/Payment/pay-card'
+
+04-12-2026T17:22:39 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-month"), "6"): Text '6' is set on object 'Object Repository/Payment/pay-month'
+
+04-12-2026T17:22:39 - [MESSAGE][PASSED] - Text '6' is set on object 'Object Repository/Payment/pay-month'
+
+04-12-2026T17:22:39 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-year"), BN.year(2)): Text '2028' is set on object 'Object Repository/Payment/pay-year'
+
+04-12-2026T17:22:40 - [MESSAGE][PASSED] - Text '2028' is set on object 'Object Repository/Payment/pay-year'
+
+04-12-2026T17:22:40 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-cvv"), "789"): Text '789' is set on object 'Object Repository/Payment/pay-cvv'
+
+04-12-2026T17:22:40 - [MESSAGE][PASSED] - Text '789' is set on object 'Object Repository/Payment/pay-cvv'
+
+04-12-2026T17:22:40 - [TEST_STEP][PASSED] - click(findTestObject("Payment/pay-submit")): Object: 'Object Repository/Payment/pay-submit' is clicked on
+
+04-12-2026T17:22:41 - [MESSAGE][PASSED] - Object: 'Object Repository/Payment/pay-submit' is clicked on
+
+04-12-2026T17:22:41 - [TEST_STEP][PASSED] - BN.verifyMessage("error", "Card number must be exactly 16 digits"): Message is correct: Card number must be exactly 16 digits
+
+04-12-2026T17:22:41 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: ''
+
+04-12-2026T17:22:41 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Card number must be exactly 16 digits'
+
+04-12-2026T17:22:42 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'error'
+
+04-12-2026T17:22:42 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Card number must be exactly 16 digits'
+
+04-12-2026T17:22:42 - [MESSAGE][PASSED] - Message is correct: Card number must be exactly 16 digits
+
+04-12-2026T17:22:42 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T17:22:42 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S6/Payment/S6-KAT-19" time="8.522" classname="Test Cases/S6/Payment/S6-KAT-19" status="PASSED" tag="S6, Payment, EP">
+         <system-out><![CDATA[04-12-2026T17:22:42 - [TEST_CASE][PASSED] - Test Cases/S6/Payment/S6-KAT-19: Test Cases/S6/Payment/S6-KAT-19
+
+04-12-2026T17:22:42 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T17:22:42 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T17:22:42 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T17:22:42 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T17:22:42 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T17:22:42 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T17:22:42 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T17:22:43 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T17:22:43 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T17:22:43 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T17:22:43 - [TEST_STEP][PASSED] - BN.loginAs("sara@booknest.test", "Sara1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T17:22:43 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T17:22:44 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:22:44 - [MESSAGE][PASSED] - Text 'sara@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T17:22:45 - [MESSAGE][PASSED] - Text 'Sara1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T17:22:45 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T17:22:46 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T17:22:46 - [TEST_STEP][PASSED] - BN.openPage("pay.html?order=c00000000000000000000003"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:22:46 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/pay.html?order=c00000000000000000000003' successfully
+
+04-12-2026T17:22:47 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:22:47 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-name"), "Sara Ahmed"): Text 'Sara Ahmed' is set on object 'Object Repository/Payment/pay-name'
+
+04-12-2026T17:22:47 - [MESSAGE][PASSED] - Text 'Sara Ahmed' is set on object 'Object Repository/Payment/pay-name'
+
+04-12-2026T17:22:47 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-card"), "4111111111111111"): Text '4111111111111111' is set on object 'Object Repository/Payment/pay-card'
+
+04-12-2026T17:22:48 - [MESSAGE][PASSED] - Text '4111111111111111' is set on object 'Object Repository/Payment/pay-card'
+
+04-12-2026T17:22:48 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-month"), "6"): Text '6' is set on object 'Object Repository/Payment/pay-month'
+
+04-12-2026T17:22:48 - [MESSAGE][PASSED] - Text '6' is set on object 'Object Repository/Payment/pay-month'
+
+04-12-2026T17:22:48 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-year"), BN.year(2)): Text '2028' is set on object 'Object Repository/Payment/pay-year'
+
+04-12-2026T17:22:49 - [MESSAGE][PASSED] - Text '2028' is set on object 'Object Repository/Payment/pay-year'
+
+04-12-2026T17:22:49 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-cvv"), "789"): Text '789' is set on object 'Object Repository/Payment/pay-cvv'
+
+04-12-2026T17:22:49 - [MESSAGE][PASSED] - Text '789' is set on object 'Object Repository/Payment/pay-cvv'
+
+04-12-2026T17:22:49 - [TEST_STEP][PASSED] - click(findTestObject("Payment/pay-submit")): Object: 'Object Repository/Payment/pay-submit' is clicked on
+
+04-12-2026T17:22:50 - [MESSAGE][PASSED] - Object: 'Object Repository/Payment/pay-submit' is clicked on
+
+04-12-2026T17:22:50 - [TEST_STEP][PASSED] - BN.verifyMessage("error", "Cancelled orders cannot be paid"): Message is correct: Cancelled orders cannot be paid
+
+04-12-2026T17:22:50 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'error'
+
+04-12-2026T17:22:50 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Cancelled orders cannot be paid'
+
+04-12-2026T17:22:50 - [MESSAGE][PASSED] - Message is correct: Cancelled orders cannot be paid
+
+04-12-2026T17:22:50 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T17:22:51 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S6/Payment/S6-KAT-20" time="9.084" classname="Test Cases/S6/Payment/S6-KAT-20" status="PASSED" tag="S6, Payment, BVA">
+         <system-out><![CDATA[04-12-2026T17:22:51 - [TEST_CASE][PASSED] - Test Cases/S6/Payment/S6-KAT-20: Test Cases/S6/Payment/S6-KAT-20
+
+04-12-2026T17:22:51 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T17:22:51 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T17:22:51 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T17:22:51 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T17:22:51 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T17:22:51 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T17:22:51 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T17:22:52 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T17:22:52 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T17:22:52 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T17:22:52 - [TEST_STEP][PASSED] - BN.loginAs("sara@booknest.test", "Sara1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T17:22:52 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T17:22:52 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:22:53 - [MESSAGE][PASSED] - Text 'sara@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T17:22:53 - [MESSAGE][PASSED] - Text 'Sara1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T17:22:54 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T17:22:54 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T17:22:54 - [TEST_STEP][PASSED] - BN.openPage("pay.html?order=c00000000000000000000001"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:22:54 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/pay.html?order=c00000000000000000000001' successfully
+
+04-12-2026T17:22:55 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T17:22:55 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-name"), "Sara Ahmed"): Text 'Sara Ahmed' is set on object 'Object Repository/Payment/pay-name'
+
+04-12-2026T17:22:55 - [MESSAGE][PASSED] - Text 'Sara Ahmed' is set on object 'Object Repository/Payment/pay-name'
+
+04-12-2026T17:22:55 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-card"), "4111111111111111"): Text '4111111111111111' is set on object 'Object Repository/Payment/pay-card'
+
+04-12-2026T17:22:56 - [MESSAGE][PASSED] - Text '4111111111111111' is set on object 'Object Repository/Payment/pay-card'
+
+04-12-2026T17:22:56 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-month"), BN.thisMonth()): Text '12' is set on object 'Object Repository/Payment/pay-month'
+
+04-12-2026T17:22:56 - [MESSAGE][PASSED] - Text '12' is set on object 'Object Repository/Payment/pay-month'
+
+04-12-2026T17:22:56 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-year"), BN.year(0)): Text '2026' is set on object 'Object Repository/Payment/pay-year'
+
+04-12-2026T17:22:57 - [MESSAGE][PASSED] - Text '2026' is set on object 'Object Repository/Payment/pay-year'
+
+04-12-2026T17:22:57 - [TEST_STEP][PASSED] - setText(findTestObject("Payment/pay-cvv"), "789"): Text '789' is set on object 'Object Repository/Payment/pay-cvv'
+
+04-12-2026T17:22:57 - [MESSAGE][PASSED] - Text '789' is set on object 'Object Repository/Payment/pay-cvv'
+
+04-12-2026T17:22:57 - [TEST_STEP][PASSED] - click(findTestObject("Payment/pay-submit")): Object: 'Object Repository/Payment/pay-submit' is clicked on
+
+04-12-2026T17:22:58 - [MESSAGE][PASSED] - Object: 'Object Repository/Payment/pay-submit' is clicked on
+
+04-12-2026T17:22:58 - [TEST_STEP][PASSED] - BN.verifyMessage("success", "Payment successful"): Message is correct: Payment successful. Reference: PAY-4A127558
+
+04-12-2026T17:22:58 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: ''
+
+04-12-2026T17:22:59 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Payment successful. Reference: PAY-4A127558'
+
+04-12-2026T17:22:59 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'success'
+
+04-12-2026T17:23:00 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Payment successful. Reference: PAY-4A127558'
+
+04-12-2026T17:23:00 - [MESSAGE][PASSED] - Message is correct: Payment successful. Reference: PAY-4A127558
+
+04-12-2026T17:23:00 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T17:23:00 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[04-12-2026T17:20:26 - [TEST_SUITE][PASSED] - S6 - All cases: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

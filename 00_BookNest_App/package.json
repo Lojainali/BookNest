@@ -1,0 +1,19 @@
+{
+  "name": "booknest",
+  "version": "1.0.0",
+  "description": "BookNest - a small online bookstore (website + REST API). System under test for the CS442 final project.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "reset-data": "node src/seed.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^5.1.0",
+    "mongodb-memory-server": "^11.4.0",
+    "mongoose": "^8.9.0"
+  }
+}

@@ -1,0 +1,298 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+S6 - All cases,Chrome 158.0.8127.107,All Katalon cases of S6,,04-12-2026 17:20:26,04-12-2026 17:23:00,2m - 33.404s,PASSED
+,,,,,,,
+Test Cases/S6/Password reset/S6-KAT-01,Chrome 158.0.8127.107,BVA - New password of 8 characters (minimum) is accepted,"S6, Password reset, BVA",04-12-2026 17:20:26,04-12-2026 17:20:34,7.110s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:20:27,04-12-2026 17:20:27,0.253s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:20:27,04-12-2026 17:20:29,1.846s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:20:29,04-12-2026 17:20:29,0.056s,PASSED
+"BN.openPage(""forgot.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:20:29,04-12-2026 17:20:30,0.555s,PASSED
+"setText(findTestObject(""PasswordReset/reset-email""), ""reset@booknest.test"")",Chrome 158.0.8127.107,,,04-12-2026 17:20:30,04-12-2026 17:20:30,0.640s,PASSED
+"setText(findTestObject(""PasswordReset/reset-code""), ""246810"")",Chrome 158.0.8127.107,,,04-12-2026 17:20:30,04-12-2026 17:20:31,0.594s,PASSED
+"setText(findTestObject(""PasswordReset/reset-password""), ""Newpass1"")",Chrome 158.0.8127.107,,,04-12-2026 17:20:31,04-12-2026 17:20:31,0.583s,PASSED
+"setText(findTestObject(""PasswordReset/reset-confirm""), ""Newpass1"")",Chrome 158.0.8127.107,,,04-12-2026 17:20:31,04-12-2026 17:20:32,0.579s,PASSED
+"click(findTestObject(""PasswordReset/reset-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:20:32,04-12-2026 17:20:32,0.307s,PASSED
+"BN.verifyUrlContains(""login.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:20:32,04-12-2026 17:20:33,0.580s,PASSED
+"BN.verifyMessage(""success"", ""Password has been reset"")",Chrome 158.0.8127.107,,,04-12-2026 17:20:33,04-12-2026 17:20:33,0.516s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:20:33,04-12-2026 17:20:34,0.251s,PASSED
+,,,,,,,
+Test Cases/S6/Password reset/S6-KAT-02,Chrome 158.0.8127.107,BVA - New password of 20 characters (maximum) is accepted,"S6, Password reset, BVA",04-12-2026 17:20:34,04-12-2026 17:20:39,5.653s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:20:34,04-12-2026 17:20:34,0.167s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:20:34,04-12-2026 17:20:35,0.799s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:20:35,04-12-2026 17:20:35,0.053s,PASSED
+"BN.openPage(""forgot.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:20:35,04-12-2026 17:20:35,0.573s,PASSED
+"setText(findTestObject(""PasswordReset/reset-email""), ""reset@booknest.test"")",Chrome 158.0.8127.107,,,04-12-2026 17:20:35,04-12-2026 17:20:36,0.591s,PASSED
+"setText(findTestObject(""PasswordReset/reset-code""), ""246810"")",Chrome 158.0.8127.107,,,04-12-2026 17:20:36,04-12-2026 17:20:36,0.581s,PASSED
+"setText(findTestObject(""PasswordReset/reset-password""), ""Newpassword123456789"")",Chrome 158.0.8127.107,,,04-12-2026 17:20:36,04-12-2026 17:20:37,0.583s,PASSED
+"setText(findTestObject(""PasswordReset/reset-confirm""), ""Newpassword123456789"")",Chrome 158.0.8127.107,,,04-12-2026 17:20:37,04-12-2026 17:20:38,0.568s,PASSED
+"click(findTestObject(""PasswordReset/reset-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:20:38,04-12-2026 17:20:38,0.289s,PASSED
+"BN.verifyUrlContains(""login.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:20:38,04-12-2026 17:20:38,0.549s,PASSED
+"BN.verifyMessage(""success"", ""Password has been reset"")",Chrome 158.0.8127.107,,,04-12-2026 17:20:38,04-12-2026 17:20:39,0.596s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:20:39,04-12-2026 17:20:39,0.250s,PASSED
+,,,,,,,
+Test Cases/S6/Password reset/S6-KAT-03,Chrome 158.0.8127.107,BVA - New password of 21 characters is rejected (maximum + 1),"S6, Password reset, BVA",04-12-2026 17:20:39,04-12-2026 17:20:44,5.171s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:20:39,04-12-2026 17:20:39,0.162s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:20:39,04-12-2026 17:20:40,0.827s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:20:40,04-12-2026 17:20:40,0.043s,PASSED
+"BN.openPage(""forgot.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:20:40,04-12-2026 17:20:41,0.560s,PASSED
+"setText(findTestObject(""PasswordReset/reset-email""), ""reset@booknest.test"")",Chrome 158.0.8127.107,,,04-12-2026 17:20:41,04-12-2026 17:20:41,0.590s,PASSED
+"setText(findTestObject(""PasswordReset/reset-code""), ""246810"")",Chrome 158.0.8127.107,,,04-12-2026 17:20:41,04-12-2026 17:20:42,0.560s,PASSED
+"setText(findTestObject(""PasswordReset/reset-password""), ""Newpassword1234567890"")",Chrome 158.0.8127.107,,,04-12-2026 17:20:42,04-12-2026 17:20:43,0.572s,PASSED
+"setText(findTestObject(""PasswordReset/reset-confirm""), ""Newpassword1234567890"")",Chrome 158.0.8127.107,,,04-12-2026 17:20:43,04-12-2026 17:20:43,0.595s,PASSED
+"click(findTestObject(""PasswordReset/reset-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:20:43,04-12-2026 17:20:44,0.293s,PASSED
+"BN.verifyMessage(""error"", ""Password must be 8-20 characters"")",Chrome 158.0.8127.107,,,04-12-2026 17:20:44,04-12-2026 17:20:44,0.699s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:20:44,04-12-2026 17:20:44,0.223s,PASSED
+,,,,,,,
+Test Cases/S6/Password reset/S6-KAT-04,Chrome 158.0.8127.107,EP - New password equal to the old password is rejected,"S6, Password reset, EP",04-12-2026 17:20:44,04-12-2026 17:20:50,5.243s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:20:44,04-12-2026 17:20:45,0.160s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:20:45,04-12-2026 17:20:45,0.854s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:20:45,04-12-2026 17:20:46,0.044s,PASSED
+"BN.openPage(""forgot.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:20:46,04-12-2026 17:20:46,0.544s,PASSED
+"setText(findTestObject(""PasswordReset/reset-email""), ""reset@booknest.test"")",Chrome 158.0.8127.107,,,04-12-2026 17:20:46,04-12-2026 17:20:47,0.589s,PASSED
+"setText(findTestObject(""PasswordReset/reset-code""), ""246810"")",Chrome 158.0.8127.107,,,04-12-2026 17:20:47,04-12-2026 17:20:47,0.575s,PASSED
+"setText(findTestObject(""PasswordReset/reset-password""), ""Reset1234"")",Chrome 158.0.8127.107,,,04-12-2026 17:20:47,04-12-2026 17:20:48,0.552s,PASSED
+"setText(findTestObject(""PasswordReset/reset-confirm""), ""Reset1234"")",Chrome 158.0.8127.107,,,04-12-2026 17:20:48,04-12-2026 17:20:48,0.566s,PASSED
+"click(findTestObject(""PasswordReset/reset-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:20:48,04-12-2026 17:20:49,0.290s,PASSED
+"BN.verifyMessage(""error"", ""New password must be different from the old password"")",Chrome 158.0.8127.107,,,04-12-2026 17:20:49,04-12-2026 17:20:49,0.799s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:20:49,04-12-2026 17:20:50,0.223s,PASSED
+,,,,,,,
+Test Cases/S6/Password reset/S6-KAT-05,Chrome 158.0.8127.107,EP - Reset code containing a letter is rejected,"S6, Password reset, EP",04-12-2026 17:20:50,04-12-2026 17:20:55,5.082s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:20:50,04-12-2026 17:20:50,0.172s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:20:50,04-12-2026 17:20:51,0.792s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:20:51,04-12-2026 17:20:51,0.049s,PASSED
+"BN.openPage(""forgot.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:20:51,04-12-2026 17:20:51,0.544s,PASSED
+"setText(findTestObject(""PasswordReset/reset-email""), ""reset@booknest.test"")",Chrome 158.0.8127.107,,,04-12-2026 17:20:51,04-12-2026 17:20:52,0.588s,PASSED
+"setText(findTestObject(""PasswordReset/reset-code""), ""24681a"")",Chrome 158.0.8127.107,,,04-12-2026 17:20:52,04-12-2026 17:20:52,0.567s,PASSED
+"setText(findTestObject(""PasswordReset/reset-password""), ""Fresh1234"")",Chrome 158.0.8127.107,,,04-12-2026 17:20:52,04-12-2026 17:20:53,0.553s,PASSED
+"setText(findTestObject(""PasswordReset/reset-confirm""), ""Fresh1234"")",Chrome 158.0.8127.107,,,04-12-2026 17:20:53,04-12-2026 17:20:54,0.563s,PASSED
+"click(findTestObject(""PasswordReset/reset-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:20:54,04-12-2026 17:20:54,0.296s,PASSED
+"BN.verifyMessage(""error"", ""Reset code must be exactly 6 digits"")",Chrome 158.0.8127.107,,,04-12-2026 17:20:54,04-12-2026 17:20:55,0.701s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:20:55,04-12-2026 17:20:55,0.216s,PASSED
+,,,,,,,
+Test Cases/S6/Password reset/S6-KAT-06,Chrome 158.0.8127.107,BVA - Empty reset code (length 0) is rejected,"S6, Password reset, BVA",04-12-2026 17:20:55,04-12-2026 17:21:00,5.117s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:20:55,04-12-2026 17:20:55,0.160s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:20:55,04-12-2026 17:20:56,0.819s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:20:56,04-12-2026 17:20:56,0.044s,PASSED
+"BN.openPage(""forgot.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:20:56,04-12-2026 17:20:56,0.559s,PASSED
+"setText(findTestObject(""PasswordReset/reset-email""), ""reset@booknest.test"")",Chrome 158.0.8127.107,,,04-12-2026 17:20:56,04-12-2026 17:20:57,0.586s,PASSED
+"setText(findTestObject(""PasswordReset/reset-code""), """")",Chrome 158.0.8127.107,,,04-12-2026 17:20:57,04-12-2026 17:20:58,0.560s,PASSED
+"setText(findTestObject(""PasswordReset/reset-password""), ""Fresh1234"")",Chrome 158.0.8127.107,,,04-12-2026 17:20:58,04-12-2026 17:20:58,0.563s,PASSED
+"setText(findTestObject(""PasswordReset/reset-confirm""), ""Fresh1234"")",Chrome 158.0.8127.107,,,04-12-2026 17:20:58,04-12-2026 17:20:59,0.584s,PASSED
+"click(findTestObject(""PasswordReset/reset-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:20:59,04-12-2026 17:20:59,0.290s,PASSED
+"BN.verifyMessage(""error"", ""Reset code must be exactly 6 digits"")",Chrome 158.0.8127.107,,,04-12-2026 17:20:59,04-12-2026 17:21:00,0.689s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:21:00,04-12-2026 17:21:00,0.223s,PASSED
+,,,,,,,
+Test Cases/S6/Password reset/S6-KAT-07,Chrome 158.0.8127.107,EP - Requesting a code with an invalid email is rejected,"S6, Password reset, EP",04-12-2026 17:21:00,04-12-2026 17:21:03,3.355s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:21:00,04-12-2026 17:21:00,0.158s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:21:00,04-12-2026 17:21:01,0.773s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:21:01,04-12-2026 17:21:01,0.035s,PASSED
+"BN.openPage(""forgot.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:01,04-12-2026 17:21:01,0.561s,PASSED
+"setText(findTestObject(""PasswordReset/forgot-email""), ""reset@booknest"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:01,04-12-2026 17:21:02,0.585s,PASSED
+"click(findTestObject(""PasswordReset/forgot-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:21:02,04-12-2026 17:21:02,0.295s,PASSED
+"BN.verifyMessage(""error"", ""Please enter a valid email"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:02,04-12-2026 17:21:03,0.687s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:21:03,04-12-2026 17:21:03,0.225s,PASSED
+,,,,,,,
+Test Cases/S6/Password reset/S6-KAT-08,Chrome 158.0.8127.107,EP - After a reset the user can log in with the new password,"S6, Password reset, EP",04-12-2026 17:21:03,04-12-2026 17:21:12,8.341s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:21:03,04-12-2026 17:21:03,0.172s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:21:03,04-12-2026 17:21:04,0.743s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:21:04,04-12-2026 17:21:04,0.044s,PASSED
+"BN.openPage(""forgot.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:04,04-12-2026 17:21:05,0.559s,PASSED
+"setText(findTestObject(""PasswordReset/reset-email""), ""reset@booknest.test"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:05,04-12-2026 17:21:05,0.593s,PASSED
+"setText(findTestObject(""PasswordReset/reset-code""), ""246810"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:05,04-12-2026 17:21:06,0.582s,PASSED
+"setText(findTestObject(""PasswordReset/reset-password""), ""Fresh5678"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:06,04-12-2026 17:21:07,0.554s,PASSED
+"setText(findTestObject(""PasswordReset/reset-confirm""), ""Fresh5678"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:07,04-12-2026 17:21:07,0.552s,PASSED
+"click(findTestObject(""PasswordReset/reset-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:21:07,04-12-2026 17:21:07,0.296s,PASSED
+"BN.verifyUrlContains(""login.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:07,04-12-2026 17:21:08,0.538s,PASSED
+BN.waitForMessage(),Chrome 158.0.8127.107,,,04-12-2026 17:21:08,04-12-2026 17:21:08,0.343s,PASSED
+"BN.openPage(""login.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:08,04-12-2026 17:21:09,0.482s,PASSED
+"setText(findTestObject(""Login/login-email""), ""reset@booknest.test"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:09,04-12-2026 17:21:09,0.566s,PASSED
+"setText(findTestObject(""Login/login-password""), ""Fresh5678"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:09,04-12-2026 17:21:10,0.582s,PASSED
+"click(findTestObject(""Login/login-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:21:10,04-12-2026 17:21:10,0.287s,PASSED
+"BN.verifyUrlContains(""index.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:10,04-12-2026 17:21:10,0.282s,PASSED
+"BN.verifyMessage(""success"", ""Login successful"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:10,04-12-2026 17:21:11,0.906s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:21:11,04-12-2026 17:21:12,0.204s,PASSED
+,,,,,,,
+Test Cases/S6/Password reset/S6-KAT-09,Chrome 158.0.8127.107,EP - Password reset unlocks a locked account,"S6, Password reset, EP",04-12-2026 17:21:12,04-12-2026 17:21:22,10.355s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:21:12,04-12-2026 17:21:12,0.156s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:21:12,04-12-2026 17:21:13,0.873s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:21:13,04-12-2026 17:21:13,0.069s,PASSED
+"BN.openPage(""forgot.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:13,04-12-2026 17:21:13,0.555s,PASSED
+"setText(findTestObject(""PasswordReset/forgot-email""), ""locked@booknest.test"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:13,04-12-2026 17:21:14,0.587s,PASSED
+"click(findTestObject(""PasswordReset/forgot-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:21:14,04-12-2026 17:21:14,0.289s,PASSED
+BN.waitForMessage(),Chrome 158.0.8127.107,,,04-12-2026 17:21:14,04-12-2026 17:21:15,0.558s,PASSED
+"setText(findTestObject(""PasswordReset/reset-email""), ""locked@booknest.test"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:15,04-12-2026 17:21:15,0.584s,PASSED
+BN.copyDemoCode(),Chrome 158.0.8127.107,,,04-12-2026 17:21:15,04-12-2026 17:21:16,1.116s,PASSED
+"setText(findTestObject(""PasswordReset/reset-password""), ""Unlock123"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:16,04-12-2026 17:21:17,0.569s,PASSED
+"setText(findTestObject(""PasswordReset/reset-confirm""), ""Unlock123"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:17,04-12-2026 17:21:18,0.570s,PASSED
+"click(findTestObject(""PasswordReset/reset-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:21:18,04-12-2026 17:21:18,0.279s,PASSED
+"BN.verifyUrlContains(""login.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:18,04-12-2026 17:21:18,0.542s,PASSED
+BN.waitForMessage(),Chrome 158.0.8127.107,,,04-12-2026 17:21:18,04-12-2026 17:21:19,0.235s,PASSED
+"BN.openPage(""login.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:19,04-12-2026 17:21:19,0.471s,PASSED
+"setText(findTestObject(""Login/login-email""), ""locked@booknest.test"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:19,04-12-2026 17:21:20,0.574s,PASSED
+"setText(findTestObject(""Login/login-password""), ""Unlock123"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:20,04-12-2026 17:21:20,0.556s,PASSED
+"click(findTestObject(""Login/login-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:21:20,04-12-2026 17:21:20,0.287s,PASSED
+"BN.verifyUrlContains(""index.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:20,04-12-2026 17:21:21,0.280s,PASSED
+"BN.verifyMessage(""success"", ""Login successful"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:21,04-12-2026 17:21:22,0.904s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:21:22,04-12-2026 17:21:22,0.256s,PASSED
+,,,,,,,
+Test Cases/S6/Password reset/S6-KAT-10,Chrome 158.0.8127.107,EP - New password with numbers only is rejected,"S6, Password reset, EP",04-12-2026 17:21:22,04-12-2026 17:21:27,5.056s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:21:22,04-12-2026 17:21:22,0.161s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:21:22,04-12-2026 17:21:23,0.821s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:21:23,04-12-2026 17:21:23,0.040s,PASSED
+"BN.openPage(""forgot.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:23,04-12-2026 17:21:24,0.543s,PASSED
+"setText(findTestObject(""PasswordReset/reset-email""), ""reset@booknest.test"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:24,04-12-2026 17:21:24,0.589s,PASSED
+"setText(findTestObject(""PasswordReset/reset-code""), ""246810"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:24,04-12-2026 17:21:25,0.566s,PASSED
+"setText(findTestObject(""PasswordReset/reset-password""), ""12345678"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:25,04-12-2026 17:21:25,0.573s,PASSED
+"setText(findTestObject(""PasswordReset/reset-confirm""), ""12345678"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:25,04-12-2026 17:21:26,0.550s,PASSED
+"click(findTestObject(""PasswordReset/reset-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:21:26,04-12-2026 17:21:26,0.282s,PASSED
+"BN.verifyMessage(""error"", ""Password must contain letters and numbers"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:26,04-12-2026 17:21:27,0.700s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:21:27,04-12-2026 17:21:27,0.192s,PASSED
+,,,,,,,
+Test Cases/S6/Payment/S6-KAT-11,Chrome 158.0.8127.107,BVA - Expiry month 1 (minimum) is accepted,"S6, Payment, BVA",04-12-2026 17:21:27,04-12-2026 17:21:37,9.651s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:21:27,04-12-2026 17:21:27,0.165s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:21:27,04-12-2026 17:21:28,0.720s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:21:28,04-12-2026 17:21:28,0.037s,PASSED
+"BN.loginAs(""sara@booknest.test"", ""Sara1234"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:28,04-12-2026 17:21:31,2.921s,PASSED
+"BN.openPage(""pay.html?order=c00000000000000000000001"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:31,04-12-2026 17:21:32,0.702s,PASSED
+"setText(findTestObject(""Payment/pay-name""), ""Sara Ahmed"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:32,04-12-2026 17:21:32,0.561s,PASSED
+"setText(findTestObject(""Payment/pay-card""), ""4111111111111111"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:32,04-12-2026 17:21:33,0.570s,PASSED
+"setText(findTestObject(""Payment/pay-month""), ""1"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:33,04-12-2026 17:21:33,0.556s,PASSED
+"setText(findTestObject(""Payment/pay-year""), BN.year(2))",Chrome 158.0.8127.107,,,04-12-2026 17:21:33,04-12-2026 17:21:34,0.565s,PASSED
+"setText(findTestObject(""Payment/pay-cvv""), ""789"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:34,04-12-2026 17:21:34,0.562s,PASSED
+"click(findTestObject(""Payment/pay-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:21:34,04-12-2026 17:21:35,0.296s,PASSED
+"BN.verifyMessage(""success"", ""Payment successful"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:35,04-12-2026 17:21:36,1.745s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:21:36,04-12-2026 17:21:37,0.209s,PASSED
+,,,,,,,
+Test Cases/S6/Payment/S6-KAT-12,Chrome 158.0.8127.107,BVA - Expiry month 12 (maximum) is accepted,"S6, Payment, BVA",04-12-2026 17:21:37,04-12-2026 17:21:46,9.767s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:21:37,04-12-2026 17:21:37,0.161s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:21:37,04-12-2026 17:21:38,0.844s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:21:38,04-12-2026 17:21:38,0.041s,PASSED
+"BN.loginAs(""sara@booknest.test"", ""Sara1234"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:38,04-12-2026 17:21:41,2.928s,PASSED
+"BN.openPage(""pay.html?order=c00000000000000000000001"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:41,04-12-2026 17:21:41,0.700s,PASSED
+"setText(findTestObject(""Payment/pay-name""), ""Sara Ahmed"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:41,04-12-2026 17:21:42,0.564s,PASSED
+"setText(findTestObject(""Payment/pay-card""), ""4111111111111111"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:42,04-12-2026 17:21:42,0.567s,PASSED
+"setText(findTestObject(""Payment/pay-month""), ""12"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:42,04-12-2026 17:21:43,0.547s,PASSED
+"setText(findTestObject(""Payment/pay-year""), BN.year(2))",Chrome 158.0.8127.107,,,04-12-2026 17:21:43,04-12-2026 17:21:44,0.547s,PASSED
+"setText(findTestObject(""Payment/pay-cvv""), ""789"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:44,04-12-2026 17:21:44,0.543s,PASSED
+"click(findTestObject(""Payment/pay-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:21:44,04-12-2026 17:21:44,0.300s,PASSED
+"BN.verifyMessage(""success"", ""Payment successful"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:44,04-12-2026 17:21:46,1.742s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:21:46,04-12-2026 17:21:46,0.239s,PASSED
+,,,,,,,
+Test Cases/S6/Payment/S6-KAT-13,Chrome 158.0.8127.107,"BVA - Expiry year = this year (minimum), month 12 is accepted","S6, Payment, BVA",04-12-2026 17:21:46,04-12-2026 17:21:56,9.657s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:21:46,04-12-2026 17:21:47,0.162s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:21:47,04-12-2026 17:21:47,0.756s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:21:47,04-12-2026 17:21:47,0.040s,PASSED
+"BN.loginAs(""sara@booknest.test"", ""Sara1234"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:47,04-12-2026 17:21:50,2.909s,PASSED
+"BN.openPage(""pay.html?order=c00000000000000000000001"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:50,04-12-2026 17:21:51,0.707s,PASSED
+"setText(findTestObject(""Payment/pay-name""), ""Sara Ahmed"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:51,04-12-2026 17:21:52,0.565s,PASSED
+"setText(findTestObject(""Payment/pay-card""), ""4111111111111111"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:52,04-12-2026 17:21:52,0.562s,PASSED
+"setText(findTestObject(""Payment/pay-month""), ""12"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:52,04-12-2026 17:21:53,0.546s,PASSED
+"setText(findTestObject(""Payment/pay-year""), BN.year(0))",Chrome 158.0.8127.107,,,04-12-2026 17:21:53,04-12-2026 17:21:53,0.567s,PASSED
+"setText(findTestObject(""Payment/pay-cvv""), ""789"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:53,04-12-2026 17:21:54,0.546s,PASSED
+"click(findTestObject(""Payment/pay-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:21:54,04-12-2026 17:21:54,0.290s,PASSED
+"BN.verifyMessage(""success"", ""Payment successful"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:54,04-12-2026 17:21:56,1.743s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:21:56,04-12-2026 17:21:56,0.229s,PASSED
+,,,,,,,
+Test Cases/S6/Payment/S6-KAT-14,Chrome 158.0.8127.107,BVA - Expiry year = this year + 10 (maximum) is accepted,"S6, Payment, BVA",04-12-2026 17:21:56,04-12-2026 17:22:06,9.769s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:21:56,04-12-2026 17:21:56,0.167s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:21:56,04-12-2026 17:21:57,0.789s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:21:57,04-12-2026 17:21:57,0.035s,PASSED
+"BN.loginAs(""sara@booknest.test"", ""Sara1234"")",Chrome 158.0.8127.107,,,04-12-2026 17:21:57,04-12-2026 17:22:00,2.950s,PASSED
+"BN.openPage(""pay.html?order=c00000000000000000000001"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:00,04-12-2026 17:22:01,0.699s,PASSED
+"setText(findTestObject(""Payment/pay-name""), ""Sara Ahmed"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:01,04-12-2026 17:22:01,0.561s,PASSED
+"setText(findTestObject(""Payment/pay-card""), ""4111111111111111"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:01,04-12-2026 17:22:02,0.547s,PASSED
+"setText(findTestObject(""Payment/pay-month""), ""6"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:02,04-12-2026 17:22:02,0.560s,PASSED
+"setText(findTestObject(""Payment/pay-year""), BN.year(10))",Chrome 158.0.8127.107,,,04-12-2026 17:22:02,04-12-2026 17:22:03,0.547s,PASSED
+"setText(findTestObject(""Payment/pay-cvv""), ""789"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:03,04-12-2026 17:22:04,0.551s,PASSED
+"click(findTestObject(""Payment/pay-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:22:04,04-12-2026 17:22:04,0.315s,PASSED
+"BN.verifyMessage(""success"", ""Payment successful"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:04,04-12-2026 17:22:06,1.787s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:22:06,04-12-2026 17:22:06,0.224s,PASSED
+,,,,,,,
+Test Cases/S6/Payment/S6-KAT-15,Chrome 158.0.8127.107,BVA - CVV of 4 digits is rejected (just above 3),"S6, Payment, BVA",04-12-2026 17:22:06,04-12-2026 17:22:14,8.327s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:22:06,04-12-2026 17:22:06,0.157s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:22:06,04-12-2026 17:22:07,0.985s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:22:07,04-12-2026 17:22:07,0.027s,PASSED
+"BN.loginAs(""sara@booknest.test"", ""Sara1234"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:07,04-12-2026 17:22:09,2.233s,PASSED
+"BN.openPage(""pay.html?order=c00000000000000000000001"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:09,04-12-2026 17:22:10,0.930s,PASSED
+"setText(findTestObject(""Payment/pay-name""), ""Sara Ahmed"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:10,04-12-2026 17:22:11,0.558s,PASSED
+"setText(findTestObject(""Payment/pay-card""), ""4111111111111111"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:11,04-12-2026 17:22:11,0.546s,PASSED
+"setText(findTestObject(""Payment/pay-month""), ""6"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:11,04-12-2026 17:22:12,0.540s,PASSED
+"setText(findTestObject(""Payment/pay-year""), BN.year(2))",Chrome 158.0.8127.107,,,04-12-2026 17:22:12,04-12-2026 17:22:12,0.552s,PASSED
+"setText(findTestObject(""Payment/pay-cvv""), ""1234"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:12,04-12-2026 17:22:13,0.559s,PASSED
+"click(findTestObject(""Payment/pay-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:22:13,04-12-2026 17:22:13,0.290s,PASSED
+"BN.verifyMessage(""error"", ""CVV must be exactly 3 digits"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:13,04-12-2026 17:22:14,0.693s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:22:14,04-12-2026 17:22:14,0.222s,PASSED
+,,,,,,,
+Test Cases/S6/Payment/S6-KAT-16,Chrome 158.0.8127.107,BVA - Name on card of 2 characters is rejected (minimum - 1),"S6, Payment, BVA",04-12-2026 17:22:14,04-12-2026 17:22:23,8.857s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:22:14,04-12-2026 17:22:14,0.158s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:22:14,04-12-2026 17:22:15,0.814s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:22:15,04-12-2026 17:22:15,0.035s,PASSED
+"BN.loginAs(""sara@booknest.test"", ""Sara1234"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:15,04-12-2026 17:22:18,2.936s,PASSED
+"BN.openPage(""pay.html?order=c00000000000000000000001"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:18,04-12-2026 17:22:19,0.703s,PASSED
+"setText(findTestObject(""Payment/pay-name""), ""Sa"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:19,04-12-2026 17:22:19,0.549s,PASSED
+"setText(findTestObject(""Payment/pay-card""), ""4111111111111111"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:19,04-12-2026 17:22:20,0.550s,PASSED
+"setText(findTestObject(""Payment/pay-month""), ""6"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:20,04-12-2026 17:22:20,0.542s,PASSED
+"setText(findTestObject(""Payment/pay-year""), BN.year(2))",Chrome 158.0.8127.107,,,04-12-2026 17:22:20,04-12-2026 17:22:21,0.560s,PASSED
+"setText(findTestObject(""Payment/pay-cvv""), ""789"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:21,04-12-2026 17:22:22,0.542s,PASSED
+"click(findTestObject(""Payment/pay-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:22:22,04-12-2026 17:22:22,0.296s,PASSED
+"BN.verifyMessage(""error"", ""Name on card must be 3-40 characters"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:22,04-12-2026 17:22:23,0.912s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:22:23,04-12-2026 17:22:23,0.223s,PASSED
+,,,,,,,
+Test Cases/S6/Payment/S6-KAT-17,Chrome 158.0.8127.107,BVA - Name on card of 40 characters (maximum) is accepted,"S6, Payment, BVA",04-12-2026 17:22:23,04-12-2026 17:22:33,9.769s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:22:23,04-12-2026 17:22:23,0.163s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:22:23,04-12-2026 17:22:24,0.774s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:22:24,04-12-2026 17:22:24,0.031s,PASSED
+"BN.loginAs(""sara@booknest.test"", ""Sara1234"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:24,04-12-2026 17:22:27,2.907s,PASSED
+"BN.openPage(""pay.html?order=c00000000000000000000001"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:27,04-12-2026 17:22:28,0.699s,PASSED
+"setText(findTestObject(""Payment/pay-name""), ""N"" * 40)",Chrome 158.0.8127.107,,,04-12-2026 17:22:28,04-12-2026 17:22:28,0.577s,PASSED
+"setText(findTestObject(""Payment/pay-card""), ""4111111111111111"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:28,04-12-2026 17:22:29,0.578s,PASSED
+"setText(findTestObject(""Payment/pay-month""), ""6"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:29,04-12-2026 17:22:29,0.553s,PASSED
+"setText(findTestObject(""Payment/pay-year""), BN.year(2))",Chrome 158.0.8127.107,,,04-12-2026 17:22:29,04-12-2026 17:22:30,0.553s,PASSED
+"setText(findTestObject(""Payment/pay-cvv""), ""789"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:30,04-12-2026 17:22:30,0.546s,PASSED
+"click(findTestObject(""Payment/pay-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:22:30,04-12-2026 17:22:31,0.292s,PASSED
+"BN.verifyMessage(""success"", ""Payment successful"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:31,04-12-2026 17:22:33,1.857s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:22:33,04-12-2026 17:22:33,0.195s,PASSED
+,,,,,,,
+Test Cases/S6/Payment/S6-KAT-18,Chrome 158.0.8127.107,EP - Card number containing letters is rejected,"S6, Payment, EP",04-12-2026 17:22:33,04-12-2026 17:22:42,9.339s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:22:33,04-12-2026 17:22:33,0.160s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:22:33,04-12-2026 17:22:34,0.780s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:22:34,04-12-2026 17:22:34,0.042s,PASSED
+"BN.loginAs(""sara@booknest.test"", ""Sara1234"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:34,04-12-2026 17:22:37,2.917s,PASSED
+"BN.openPage(""pay.html?order=c00000000000000000000001"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:37,04-12-2026 17:22:37,0.709s,PASSED
+"setText(findTestObject(""Payment/pay-name""), ""Sara Ahmed"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:37,04-12-2026 17:22:38,0.559s,PASSED
+"setText(findTestObject(""Payment/pay-card""), ""4111abcd11111111"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:38,04-12-2026 17:22:39,0.549s,PASSED
+"setText(findTestObject(""Payment/pay-month""), ""6"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:39,04-12-2026 17:22:39,0.560s,PASSED
+"setText(findTestObject(""Payment/pay-year""), BN.year(2))",Chrome 158.0.8127.107,,,04-12-2026 17:22:39,04-12-2026 17:22:40,0.557s,PASSED
+"setText(findTestObject(""Payment/pay-cvv""), ""789"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:40,04-12-2026 17:22:40,0.546s,PASSED
+"click(findTestObject(""Payment/pay-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:22:40,04-12-2026 17:22:41,0.286s,PASSED
+"BN.verifyMessage(""error"", ""Card number must be exactly 16 digits"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:41,04-12-2026 17:22:42,1.412s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:22:42,04-12-2026 17:22:42,0.227s,PASSED
+,,,,,,,
+Test Cases/S6/Payment/S6-KAT-19,Chrome 158.0.8127.107,EP - A cancelled order cannot be paid,"S6, Payment, EP",04-12-2026 17:22:42,04-12-2026 17:22:51,8.522s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:22:42,04-12-2026 17:22:42,0.161s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:22:42,04-12-2026 17:22:43,0.706s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:22:43,04-12-2026 17:22:43,0.033s,PASSED
+"BN.loginAs(""sara@booknest.test"", ""Sara1234"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:43,04-12-2026 17:22:46,2.881s,PASSED
+"BN.openPage(""pay.html?order=c00000000000000000000003"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:46,04-12-2026 17:22:47,0.706s,PASSED
+"setText(findTestObject(""Payment/pay-name""), ""Sara Ahmed"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:47,04-12-2026 17:22:47,0.559s,PASSED
+"setText(findTestObject(""Payment/pay-card""), ""4111111111111111"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:47,04-12-2026 17:22:48,0.555s,PASSED
+"setText(findTestObject(""Payment/pay-month""), ""6"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:48,04-12-2026 17:22:48,0.553s,PASSED
+"setText(findTestObject(""Payment/pay-year""), BN.year(2))",Chrome 158.0.8127.107,,,04-12-2026 17:22:48,04-12-2026 17:22:49,0.548s,PASSED
+"setText(findTestObject(""Payment/pay-cvv""), ""789"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:49,04-12-2026 17:22:49,0.544s,PASSED
+"click(findTestObject(""Payment/pay-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:22:49,04-12-2026 17:22:50,0.297s,PASSED
+"BN.verifyMessage(""error"", ""Cancelled orders cannot be paid"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:50,04-12-2026 17:22:50,0.695s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:22:50,04-12-2026 17:22:51,0.250s,PASSED
+,,,,,,,
+Test Cases/S6/Payment/S6-KAT-20,Chrome 158.0.8127.107,BVA - Card that expires this month is still accepted,"S6, Payment, BVA",04-12-2026 17:22:51,04-12-2026 17:23:00,9.084s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:22:51,04-12-2026 17:22:51,0.157s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:22:51,04-12-2026 17:22:52,0.681s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:22:52,04-12-2026 17:22:52,0.041s,PASSED
+"BN.loginAs(""sara@booknest.test"", ""Sara1234"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:52,04-12-2026 17:22:54,2.218s,PASSED
+"BN.openPage(""pay.html?order=c00000000000000000000001"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:54,04-12-2026 17:22:55,0.915s,PASSED
+"setText(findTestObject(""Payment/pay-name""), ""Sara Ahmed"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:55,04-12-2026 17:22:55,0.564s,PASSED
+"setText(findTestObject(""Payment/pay-card""), ""4111111111111111"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:55,04-12-2026 17:22:56,0.556s,PASSED
+"setText(findTestObject(""Payment/pay-month""), BN.thisMonth())",Chrome 158.0.8127.107,,,04-12-2026 17:22:56,04-12-2026 17:22:56,0.548s,PASSED
+"setText(findTestObject(""Payment/pay-year""), BN.year(0))",Chrome 158.0.8127.107,,,04-12-2026 17:22:56,04-12-2026 17:22:57,0.547s,PASSED
+"setText(findTestObject(""Payment/pay-cvv""), ""789"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:57,04-12-2026 17:22:57,0.550s,PASSED
+"click(findTestObject(""Payment/pay-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:22:57,04-12-2026 17:22:58,0.295s,PASSED
+"BN.verifyMessage(""success"", ""Payment successful"")",Chrome 158.0.8127.107,,,04-12-2026 17:22:58,04-12-2026 17:23:00,1.748s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:23:00,04-12-2026 17:23:00,0.214s,PASSED

@@ -1,0 +1,533 @@
+[0.024s][warning][cds] Archived non-system classes are disabled because the java.system.class.loader property is specified (value = "groovy.lang.GroovyClassLoader"). To use archived non-system classes, this property must not be set
+2026-12-04 17:14:56.508 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: D:\Tools\Katalon\Katalon_Studio_Windows_64-11.7.0\configuration\org.eclipse.osgi\166\0\.cp\resources\logback\logback-execution.xml
+2026-12-04 17:14:56.510 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized
+2026-12-04 17:14:57.213 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/S1 - All cases
+2026-12-04 17:14:57.295 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Eslam Mohamed Mahmoud Abdelghany Mohamed
+2026-12-04 17:14:57.296 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = BookNest_Katalon
+2026-12-04 17:14:57.297 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = Khaled - DESKTOP-61MCMK3
+2026-12-04 17:14:57.298 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2026-12-04 17:14:57.299 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 10.138.204.25
+2026-12-04 17:14:57.299 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 11.7.0
+2026-12-04 17:14:57.420 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 17:14:57.420 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S1/Login/S1-KAT-01
+2026-12-04 17:14:57.721 DEBUG testcase.S1-KAT-01                       - 1: BN.resetData()
+2026-12-04 17:14:57.964 DEBUG testcase.S1-KAT-01                       - 2: openBrowser("")
+2026-12-04 17:14:58.203 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 17:14:58.208 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+2026-12-04 17:14:58.209 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+2026-12-04 17:14:58.209 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+2026-12-04 17:14:58.223 WARN  c.k.k.core.webui.driver.DriverFactory    - The "Wait for network requests to finish" option is deprecated and can slow down execution. Smart Wait already waits for the target element to be ready.
+2026-12-04 17:14:58.230 INFO  c.k.k.c.w.d.chrome.ChromeDriverBuilder   - Use user's configured Chrome binary option: D:/Tools/chrome-win64/chrome.exe
+2026-12-04 17:14:58.250 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 17:15:00.673 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 076a8ce1aafef82b9ec44536d86ade54
+2026-12-04 17:15:00.674 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.107
+2026-12-04 17:15:00.675 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 17:15:00.675 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 17:15:00.680 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 17:15:00.710 DEBUG testcase.S1-KAT-01                       - 3: maximizeWindow()
+2026-12-04 17:15:00.762 DEBUG testcase.S1-KAT-01                       - 4: BN.openPage("login.html")
+2026-12-04 17:15:01.387 DEBUG testcase.S1-KAT-01                       - 5: setText(findTestObject("Login/login-email"), "admin@booknest.test")
+2026-12-04 17:15:02.071 DEBUG testcase.S1-KAT-01                       - 6: setText(findTestObject("Login/login-password"), "Admin1234")
+2026-12-04 17:15:02.665 DEBUG testcase.S1-KAT-01                       - 7: click(findTestObject("Login/login-submit"))
+2026-12-04 17:15:02.974 DEBUG testcase.S1-KAT-01                       - 8: BN.verifyUrlContains("index.html")
+2026-12-04 17:15:03.296 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Page is correct: http://localhost:3000/index.html
+2026-12-04 17:15:03.297 DEBUG testcase.S1-KAT-01                       - 9: BN.verifyMessage("success", "Login successful")
+2026-12-04 17:15:04.252 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Message is correct: Login successful. Welcome, Admin User!
+2026-12-04 17:15:04.254 DEBUG testcase.S1-KAT-01                       - 10: BN.verifyTextContains(findTestObject("Common/nav-user"), "Hi, Admin User")
+2026-12-04 17:15:04.495 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Text is correct: Hi, Admin User
+2026-12-04 17:15:04.496 DEBUG testcase.S1-KAT-01                       - 11: closeBrowser()
+2026-12-04 17:15:04.774 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S1/Login/S1-KAT-01
+2026-12-04 17:15:04.779 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 17:15:04.779 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S1/Login/S1-KAT-02
+2026-12-04 17:15:04.831 DEBUG testcase.S1-KAT-02                       - 1: BN.resetData()
+2026-12-04 17:15:04.995 DEBUG testcase.S1-KAT-02                       - 2: openBrowser("")
+2026-12-04 17:15:04.997 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 17:15:04.997 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+2026-12-04 17:15:04.997 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+2026-12-04 17:15:04.997 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+2026-12-04 17:15:04.999 INFO  c.k.k.c.w.d.chrome.ChromeDriverBuilder   - Use user's configured Chrome binary option: D:/Tools/chrome-win64/chrome.exe
+2026-12-04 17:15:04.999 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 17:15:05.871 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = a96c60d97917499cfc2ea31a53f583cc
+2026-12-04 17:15:05.872 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.107
+2026-12-04 17:15:05.872 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 17:15:05.873 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 17:15:05.873 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 17:15:05.894 DEBUG testcase.S1-KAT-02                       - 3: maximizeWindow()
+2026-12-04 17:15:05.934 DEBUG testcase.S1-KAT-02                       - 4: BN.openPage("login.html")
+2026-12-04 17:15:06.496 DEBUG testcase.S1-KAT-02                       - 5: setText(findTestObject("Login/login-email"), "omar@booknest.test")
+2026-12-04 17:15:07.109 DEBUG testcase.S1-KAT-02                       - 6: setText(findTestObject("Login/login-password"), "Omar2026Omar2026Oma")
+2026-12-04 17:15:07.698 DEBUG testcase.S1-KAT-02                       - 7: click(findTestObject("Login/login-submit"))
+2026-12-04 17:15:08.003 DEBUG testcase.S1-KAT-02                       - 8: BN.verifyMessage("error", "Invalid email or password. 4 attempts left")
+2026-12-04 17:15:08.919 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Message is correct: Invalid email or password. 4 attempts left
+2026-12-04 17:15:08.920 DEBUG testcase.S1-KAT-02                       - 9: closeBrowser()
+2026-12-04 17:15:09.126 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S1/Login/S1-KAT-02
+2026-12-04 17:15:09.129 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 17:15:09.129 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S1/Login/S1-KAT-03
+2026-12-04 17:15:09.170 DEBUG testcase.S1-KAT-03                       - 1: BN.resetData()
+2026-12-04 17:15:09.328 DEBUG testcase.S1-KAT-03                       - 2: openBrowser("")
+2026-12-04 17:15:09.329 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 17:15:09.330 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+2026-12-04 17:15:09.330 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+2026-12-04 17:15:09.330 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+2026-12-04 17:15:09.332 INFO  c.k.k.c.w.d.chrome.ChromeDriverBuilder   - Use user's configured Chrome binary option: D:/Tools/chrome-win64/chrome.exe
+2026-12-04 17:15:09.332 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 17:15:10.110 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 904ba9a41ed0f4a4f1869d61cb0fa2c0
+2026-12-04 17:15:10.110 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.107
+2026-12-04 17:15:10.110 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 17:15:10.111 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 17:15:10.111 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 17:15:10.132 DEBUG testcase.S1-KAT-03                       - 3: maximizeWindow()
+2026-12-04 17:15:10.172 DEBUG testcase.S1-KAT-03                       - 4: BN.openPage("login.html")
+2026-12-04 17:15:10.718 DEBUG testcase.S1-KAT-03                       - 5: setText(findTestObject("Login/login-email"), "SARA@BOOKNEST.TEST")
+2026-12-04 17:15:11.315 DEBUG testcase.S1-KAT-03                       - 6: setText(findTestObject("Login/login-password"), "Sara1234")
+2026-12-04 17:15:11.901 DEBUG testcase.S1-KAT-03                       - 7: click(findTestObject("Login/login-submit"))
+2026-12-04 17:15:12.192 DEBUG testcase.S1-KAT-03                       - 8: BN.verifyUrlContains("index.html")
+2026-12-04 17:15:12.477 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Page is correct: http://localhost:3000/index.html
+2026-12-04 17:15:12.478 DEBUG testcase.S1-KAT-03                       - 9: BN.verifyMessage("success", "Login successful")
+2026-12-04 17:15:13.386 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Message is correct: Login successful. Welcome, Sara Ahmed!
+2026-12-04 17:15:13.387 DEBUG testcase.S1-KAT-03                       - 10: closeBrowser()
+2026-12-04 17:15:13.610 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S1/Login/S1-KAT-03
+2026-12-04 17:15:13.612 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 17:15:13.612 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S1/Login/S1-KAT-04
+2026-12-04 17:15:13.651 DEBUG testcase.S1-KAT-04                       - 1: BN.resetData()
+2026-12-04 17:15:13.810 DEBUG testcase.S1-KAT-04                       - 2: openBrowser("")
+2026-12-04 17:15:13.811 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 17:15:13.812 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+2026-12-04 17:15:13.812 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+2026-12-04 17:15:13.812 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+2026-12-04 17:15:13.814 INFO  c.k.k.c.w.d.chrome.ChromeDriverBuilder   - Use user's configured Chrome binary option: D:/Tools/chrome-win64/chrome.exe
+2026-12-04 17:15:13.814 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 17:15:14.570 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = a7dfee09629594ab08d6cb41d75983dc
+2026-12-04 17:15:14.571 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.107
+2026-12-04 17:15:14.572 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 17:15:14.572 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 17:15:14.573 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 17:15:14.607 DEBUG testcase.S1-KAT-04                       - 3: maximizeWindow()
+2026-12-04 17:15:14.647 DEBUG testcase.S1-KAT-04                       - 4: BN.openPage("login.html")
+2026-12-04 17:15:15.220 DEBUG testcase.S1-KAT-04                       - 5: setText(findTestObject("Login/login-email"), "locked@booknest.test")
+2026-12-04 17:15:15.813 DEBUG testcase.S1-KAT-04                       - 6: setText(findTestObject("Login/login-password"), "Locked123")
+2026-12-04 17:15:16.382 DEBUG testcase.S1-KAT-04                       - 7: click(findTestObject("Login/login-submit"))
+2026-12-04 17:15:16.670 DEBUG testcase.S1-KAT-04                       - 8: BN.verifyMessage("error", "Account locked after 5 failed attempts")
+2026-12-04 17:15:17.490 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Message is correct: Account locked after 5 failed attempts. Please reset your password.
+2026-12-04 17:15:17.491 DEBUG testcase.S1-KAT-04                       - 9: closeBrowser()
+2026-12-04 17:15:17.697 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S1/Login/S1-KAT-04
+2026-12-04 17:15:17.699 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 17:15:17.699 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S1/Login/S1-KAT-05
+2026-12-04 17:15:17.738 DEBUG testcase.S1-KAT-05                       - 1: BN.resetData()
+2026-12-04 17:15:17.899 DEBUG testcase.S1-KAT-05                       - 2: openBrowser("")
+2026-12-04 17:15:17.900 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 17:15:17.901 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+2026-12-04 17:15:17.901 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+2026-12-04 17:15:17.901 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+2026-12-04 17:15:17.902 INFO  c.k.k.c.w.d.chrome.ChromeDriverBuilder   - Use user's configured Chrome binary option: D:/Tools/chrome-win64/chrome.exe
+2026-12-04 17:15:17.902 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 17:15:18.635 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 6003fb80bc659b4a844fcb283145af78
+2026-12-04 17:15:18.635 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.107
+2026-12-04 17:15:18.636 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 17:15:18.636 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 17:15:18.637 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 17:15:18.662 DEBUG testcase.S1-KAT-05                       - 3: maximizeWindow()
+2026-12-04 17:15:18.709 DEBUG testcase.S1-KAT-05                       - 4: BN.openPage("login.html")
+2026-12-04 17:15:19.251 DEBUG testcase.S1-KAT-05                       - 5: setText(findTestObject("Login/login-email"), "  sara@booknest.test  ")
+2026-12-04 17:15:19.837 DEBUG testcase.S1-KAT-05                       - 6: setText(findTestObject("Login/login-password"), "Sara1234")
+2026-12-04 17:15:20.420 DEBUG testcase.S1-KAT-05                       - 7: click(findTestObject("Login/login-submit"))
+2026-12-04 17:15:20.708 DEBUG testcase.S1-KAT-05                       - 8: BN.verifyUrlContains("index.html")
+2026-12-04 17:15:20.985 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Page is correct: http://localhost:3000/index.html
+2026-12-04 17:15:20.986 DEBUG testcase.S1-KAT-05                       - 9: BN.verifyMessage("success", "Login successful")
+2026-12-04 17:15:21.905 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Message is correct: Login successful. Welcome, Sara Ahmed!
+2026-12-04 17:15:21.906 DEBUG testcase.S1-KAT-05                       - 10: closeBrowser()
+2026-12-04 17:15:22.114 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S1/Login/S1-KAT-05
+2026-12-04 17:15:22.116 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 17:15:22.116 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S1/Login/S1-KAT-06
+2026-12-04 17:15:22.155 DEBUG testcase.S1-KAT-06                       - 1: BN.resetData()
+2026-12-04 17:15:22.319 DEBUG testcase.S1-KAT-06                       - 2: openBrowser("")
+2026-12-04 17:15:22.320 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 17:15:22.320 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+2026-12-04 17:15:22.320 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+2026-12-04 17:15:22.320 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+2026-12-04 17:15:22.322 INFO  c.k.k.c.w.d.chrome.ChromeDriverBuilder   - Use user's configured Chrome binary option: D:/Tools/chrome-win64/chrome.exe
+2026-12-04 17:15:22.322 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 17:15:23.049 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = a1c6282d30ba1c56f20111e9fcae8003
+2026-12-04 17:15:23.051 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.107
+2026-12-04 17:15:23.051 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 17:15:23.052 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 17:15:23.052 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 17:15:23.070 DEBUG testcase.S1-KAT-06                       - 3: maximizeWindow()
+2026-12-04 17:15:23.117 DEBUG testcase.S1-KAT-06                       - 4: BN.openPage("login.html")
+2026-12-04 17:15:23.678 DEBUG testcase.S1-KAT-06                       - 5: setText(findTestObject("Login/login-email"), "sara@")
+2026-12-04 17:15:24.257 DEBUG testcase.S1-KAT-06                       - 6: setText(findTestObject("Login/login-password"), "Sara1234")
+2026-12-04 17:15:24.830 DEBUG testcase.S1-KAT-06                       - 7: click(findTestObject("Login/login-submit"))
+2026-12-04 17:15:25.115 DEBUG testcase.S1-KAT-06                       - 8: BN.verifyMessage("error", "Please enter a valid email")
+2026-12-04 17:15:25.808 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Message is correct: Please enter a valid email
+2026-12-04 17:15:25.809 DEBUG testcase.S1-KAT-06                       - 9: closeBrowser()
+2026-12-04 17:15:26.032 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S1/Login/S1-KAT-06
+2026-12-04 17:15:26.033 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 17:15:26.033 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S1/Login/S1-KAT-07
+2026-12-04 17:15:26.073 DEBUG testcase.S1-KAT-07                       - 1: BN.resetData()
+2026-12-04 17:15:26.239 DEBUG testcase.S1-KAT-07                       - 2: openBrowser("")
+2026-12-04 17:15:26.241 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 17:15:26.241 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+2026-12-04 17:15:26.241 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+2026-12-04 17:15:26.241 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+2026-12-04 17:15:26.242 INFO  c.k.k.c.w.d.chrome.ChromeDriverBuilder   - Use user's configured Chrome binary option: D:/Tools/chrome-win64/chrome.exe
+2026-12-04 17:15:26.242 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 17:15:26.951 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 99004290abd37a6cb5f2d7dd8a704408
+2026-12-04 17:15:26.951 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.107
+2026-12-04 17:15:26.952 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 17:15:26.952 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 17:15:26.953 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 17:15:26.964 DEBUG testcase.S1-KAT-07                       - 3: maximizeWindow()
+2026-12-04 17:15:26.991 DEBUG testcase.S1-KAT-07                       - 4: BN.openPage("login.html")
+2026-12-04 17:15:27.538 DEBUG testcase.S1-KAT-07                       - 5: setText(findTestObject("Login/login-email"), "sara@booknest.test")
+2026-12-04 17:15:28.128 DEBUG testcase.S1-KAT-07                       - 6: setText(findTestObject("Login/login-password"), "")
+2026-12-04 17:15:28.687 DEBUG testcase.S1-KAT-07                       - 7: click(findTestObject("Login/login-submit"))
+2026-12-04 17:15:28.989 DEBUG testcase.S1-KAT-07                       - 8: BN.verifyMessage("error", "Password must be 8-20 characters")
+2026-12-04 17:15:29.688 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Message is correct: Password must be 8-20 characters
+2026-12-04 17:15:29.688 DEBUG testcase.S1-KAT-07                       - 9: closeBrowser()
+2026-12-04 17:15:29.912 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S1/Login/S1-KAT-07
+2026-12-04 17:15:29.914 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 17:15:29.914 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S1/Login/S1-KAT-08
+2026-12-04 17:15:29.953 DEBUG testcase.S1-KAT-08                       - 1: BN.resetData()
+2026-12-04 17:15:30.112 DEBUG testcase.S1-KAT-08                       - 2: openBrowser("")
+2026-12-04 17:15:30.113 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 17:15:30.113 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+2026-12-04 17:15:30.113 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+2026-12-04 17:15:30.114 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+2026-12-04 17:15:30.117 INFO  c.k.k.c.w.d.chrome.ChromeDriverBuilder   - Use user's configured Chrome binary option: D:/Tools/chrome-win64/chrome.exe
+2026-12-04 17:15:30.117 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 17:15:30.925 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 6d164f86411c5c12e243ec0b99796cf7
+2026-12-04 17:15:30.927 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.107
+2026-12-04 17:15:30.929 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 17:15:30.929 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 17:15:30.930 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 17:15:30.943 DEBUG testcase.S1-KAT-08                       - 3: maximizeWindow()
+2026-12-04 17:15:30.986 DEBUG testcase.S1-KAT-08                       - 4: BN.openPage("login.html")
+2026-12-04 17:15:31.532 DEBUG testcase.S1-KAT-08                       - 5: setText(findTestObject("Login/login-email"), "three@booknest.test")
+2026-12-04 17:15:32.123 DEBUG testcase.S1-KAT-08                       - 6: setText(findTestObject("Login/login-password"), "Three1234")
+2026-12-04 17:15:32.696 DEBUG testcase.S1-KAT-08                       - 7: click(findTestObject("Login/login-submit"))
+2026-12-04 17:15:32.985 DEBUG testcase.S1-KAT-08                       - 8: BN.verifyUrlContains("index.html")
+2026-12-04 17:15:33.259 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Page is correct: http://localhost:3000/index.html
+2026-12-04 17:15:33.260 DEBUG testcase.S1-KAT-08                       - 9: BN.verifyMessage("success", "Login successful")
+2026-12-04 17:15:34.166 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Message is correct: Login successful. Welcome, Three Tries!
+2026-12-04 17:15:34.167 DEBUG testcase.S1-KAT-08                       - 10: closeBrowser()
+2026-12-04 17:15:34.388 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S1/Login/S1-KAT-08
+2026-12-04 17:15:34.390 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 17:15:34.390 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S1/Login/S1-KAT-09
+2026-12-04 17:15:34.428 DEBUG testcase.S1-KAT-09                       - 1: BN.resetData()
+2026-12-04 17:15:34.591 DEBUG testcase.S1-KAT-09                       - 2: openBrowser("")
+2026-12-04 17:15:34.592 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 17:15:34.592 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+2026-12-04 17:15:34.593 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+2026-12-04 17:15:34.593 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+2026-12-04 17:15:34.594 INFO  c.k.k.c.w.d.chrome.ChromeDriverBuilder   - Use user's configured Chrome binary option: D:/Tools/chrome-win64/chrome.exe
+2026-12-04 17:15:34.595 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 17:15:35.335 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 7a4c85589b4a203d6dedc27352484c75
+2026-12-04 17:15:35.335 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.107
+2026-12-04 17:15:35.335 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 17:15:35.335 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 17:15:35.336 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 17:15:35.347 DEBUG testcase.S1-KAT-09                       - 3: maximizeWindow()
+2026-12-04 17:15:35.388 DEBUG testcase.S1-KAT-09                       - 4: BN.openPage("login.html")
+2026-12-04 17:15:35.945 DEBUG testcase.S1-KAT-09                       - 5: setText(findTestObject("Login/login-email"), "' OR 1=1 --")
+2026-12-04 17:15:36.549 DEBUG testcase.S1-KAT-09                       - 6: setText(findTestObject("Login/login-password"), "Anything1")
+2026-12-04 17:15:37.123 DEBUG testcase.S1-KAT-09                       - 7: click(findTestObject("Login/login-submit"))
+2026-12-04 17:15:37.417 DEBUG testcase.S1-KAT-09                       - 8: BN.verifyMessage("error", "Please enter a valid email")
+2026-12-04 17:15:38.105 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Message is correct: Please enter a valid email
+2026-12-04 17:15:38.106 DEBUG testcase.S1-KAT-09                       - 9: closeBrowser()
+2026-12-04 17:15:38.345 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S1/Login/S1-KAT-09
+2026-12-04 17:15:38.347 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 17:15:38.347 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S1/Login/S1-KAT-10
+2026-12-04 17:15:38.381 DEBUG testcase.S1-KAT-10                       - 1: BN.resetData()
+2026-12-04 17:15:38.540 DEBUG testcase.S1-KAT-10                       - 2: openBrowser("")
+2026-12-04 17:15:38.541 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 17:15:38.541 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+2026-12-04 17:15:38.541 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+2026-12-04 17:15:38.542 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+2026-12-04 17:15:38.542 INFO  c.k.k.c.w.d.chrome.ChromeDriverBuilder   - Use user's configured Chrome binary option: D:/Tools/chrome-win64/chrome.exe
+2026-12-04 17:15:38.542 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 17:15:39.340 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 698dfb842ffd2ed2ddebf727945e440e
+2026-12-04 17:15:39.340 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.107
+2026-12-04 17:15:39.340 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 17:15:39.341 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 17:15:39.341 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 17:15:39.352 DEBUG testcase.S1-KAT-10                       - 3: maximizeWindow()
+2026-12-04 17:15:39.389 DEBUG testcase.S1-KAT-10                       - 4: BN.loginAs("sara@booknest.test", "Sara1234")
+2026-12-04 17:15:42.335 DEBUG testcase.S1-KAT-10                       - 5: BN.openPage("index.html")
+2026-12-04 17:15:43.039 DEBUG testcase.S1-KAT-10                       - 6: click(findTestObject("Common/nav-logout"))
+2026-12-04 17:15:43.323 DEBUG testcase.S1-KAT-10                       - 7: BN.verifyMessage("success", "Logged out successfully")
+2026-12-04 17:15:44.869 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Message is correct: Logged out successfully
+2026-12-04 17:15:44.870 DEBUG testcase.S1-KAT-10                       - 8: BN.verifyTextContains(findTestObject("Common/nav-login"), "Log in")
+2026-12-04 17:15:45.106 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Text is correct: Log in
+2026-12-04 17:15:45.107 DEBUG testcase.S1-KAT-10                       - 9: closeBrowser()
+2026-12-04 17:15:45.314 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S1/Login/S1-KAT-10
+2026-12-04 17:15:45.316 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 17:15:45.316 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S1/Signup/S1-KAT-11
+2026-12-04 17:15:45.353 DEBUG testcase.S1-KAT-11                       - 1: BN.resetData()
+2026-12-04 17:15:45.514 DEBUG testcase.S1-KAT-11                       - 2: openBrowser("")
+2026-12-04 17:15:45.515 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 17:15:45.516 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+2026-12-04 17:15:45.516 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+2026-12-04 17:15:45.516 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+2026-12-04 17:15:45.517 INFO  c.k.k.c.w.d.chrome.ChromeDriverBuilder   - Use user's configured Chrome binary option: D:/Tools/chrome-win64/chrome.exe
+2026-12-04 17:15:45.517 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 17:15:46.262 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 92d8466d94fabefb3b87a986d444d1b1
+2026-12-04 17:15:46.263 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.107
+2026-12-04 17:15:46.263 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 17:15:46.263 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 17:15:46.264 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 17:15:46.275 DEBUG testcase.S1-KAT-11                       - 3: maximizeWindow()
+2026-12-04 17:15:46.318 DEBUG testcase.S1-KAT-11                       - 4: BN.openPage("signup.html")
+2026-12-04 17:15:46.865 DEBUG testcase.S1-KAT-11                       - 5: setText(findTestObject("Signup/signup-name"), "Nour Adel")
+2026-12-04 17:15:47.454 DEBUG testcase.S1-KAT-11                       - 6: setText(findTestObject("Signup/signup-email"), "nour19@booknest.test")
+2026-12-04 17:15:48.027 DEBUG testcase.S1-KAT-11                       - 7: setText(findTestObject("Signup/signup-password"), "Nour1234")
+2026-12-04 17:15:48.583 DEBUG testcase.S1-KAT-11                       - 8: setText(findTestObject("Signup/signup-age"), "19")
+2026-12-04 17:15:49.137 DEBUG testcase.S1-KAT-11                       - 9: click(findTestObject("Signup/signup-submit"))
+2026-12-04 17:15:49.423 DEBUG testcase.S1-KAT-11                       - 10: BN.verifyUrlContains("login.html")
+2026-12-04 17:15:49.697 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Page is correct: http://localhost:3000/login.html
+2026-12-04 17:15:49.698 DEBUG testcase.S1-KAT-11                       - 11: BN.verifyMessage("success", "Account created successfully")
+2026-12-04 17:15:50.388 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Message is correct: Account created successfully. Please log in.
+2026-12-04 17:15:50.389 DEBUG testcase.S1-KAT-11                       - 12: closeBrowser()
+2026-12-04 17:15:50.595 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S1/Signup/S1-KAT-11
+2026-12-04 17:15:50.598 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 17:15:50.598 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S1/Signup/S1-KAT-12
+2026-12-04 17:15:50.634 DEBUG testcase.S1-KAT-12                       - 1: BN.resetData()
+2026-12-04 17:15:50.791 DEBUG testcase.S1-KAT-12                       - 2: openBrowser("")
+2026-12-04 17:15:50.792 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 17:15:50.792 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+2026-12-04 17:15:50.793 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+2026-12-04 17:15:50.793 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+2026-12-04 17:15:50.793 INFO  c.k.k.c.w.d.chrome.ChromeDriverBuilder   - Use user's configured Chrome binary option: D:/Tools/chrome-win64/chrome.exe
+2026-12-04 17:15:50.794 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 17:15:51.553 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 2faa9b407c2214b75a50bfcbdeb1c941
+2026-12-04 17:15:51.553 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.107
+2026-12-04 17:15:51.554 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 17:15:51.554 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 17:15:51.555 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 17:15:51.564 DEBUG testcase.S1-KAT-12                       - 3: maximizeWindow()
+2026-12-04 17:15:51.606 DEBUG testcase.S1-KAT-12                       - 4: BN.openPage("signup.html")
+2026-12-04 17:15:52.192 DEBUG testcase.S1-KAT-12                       - 5: setText(findTestObject("Signup/signup-name"), "Hassan Fathy")
+2026-12-04 17:15:52.772 DEBUG testcase.S1-KAT-12                       - 6: setText(findTestObject("Signup/signup-email"), "hassan98@booknest.test")
+2026-12-04 17:15:53.347 DEBUG testcase.S1-KAT-12                       - 7: setText(findTestObject("Signup/signup-password"), "Hassan123")
+2026-12-04 17:15:53.895 DEBUG testcase.S1-KAT-12                       - 8: setText(findTestObject("Signup/signup-age"), "98")
+2026-12-04 17:15:54.444 DEBUG testcase.S1-KAT-12                       - 9: click(findTestObject("Signup/signup-submit"))
+2026-12-04 17:15:54.725 DEBUG testcase.S1-KAT-12                       - 10: BN.verifyUrlContains("login.html")
+2026-12-04 17:15:55.002 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Page is correct: http://localhost:3000/login.html
+2026-12-04 17:15:55.003 DEBUG testcase.S1-KAT-12                       - 11: BN.verifyMessage("success", "Account created successfully")
+2026-12-04 17:15:55.692 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Message is correct: Account created successfully. Please log in.
+2026-12-04 17:15:55.693 DEBUG testcase.S1-KAT-12                       - 12: closeBrowser()
+2026-12-04 17:15:55.916 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S1/Signup/S1-KAT-12
+2026-12-04 17:15:55.918 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 17:15:55.918 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S1/Signup/S1-KAT-13
+2026-12-04 17:15:55.953 DEBUG testcase.S1-KAT-13                       - 1: BN.resetData()
+2026-12-04 17:15:56.113 DEBUG testcase.S1-KAT-13                       - 2: openBrowser("")
+2026-12-04 17:15:56.114 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 17:15:56.115 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+2026-12-04 17:15:56.115 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+2026-12-04 17:15:56.115 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+2026-12-04 17:15:56.116 INFO  c.k.k.c.w.d.chrome.ChromeDriverBuilder   - Use user's configured Chrome binary option: D:/Tools/chrome-win64/chrome.exe
+2026-12-04 17:15:56.116 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 17:15:56.975 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = c4b31a8d9c2fbb28187d14cb3fb52932
+2026-12-04 17:15:56.976 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.107
+2026-12-04 17:15:56.976 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 17:15:56.977 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 17:15:56.977 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 17:15:56.990 DEBUG testcase.S1-KAT-13                       - 3: maximizeWindow()
+2026-12-04 17:15:57.022 DEBUG testcase.S1-KAT-13                       - 4: BN.openPage("signup.html")
+2026-12-04 17:15:57.565 DEBUG testcase.S1-KAT-13                       - 5: setText(findTestObject("Signup/signup-name"), "Fatma Ali")
+2026-12-04 17:15:58.145 DEBUG testcase.S1-KAT-13                       - 6: setText(findTestObject("Signup/signup-email"), "fatma99@booknest.test")
+2026-12-04 17:15:58.715 DEBUG testcase.S1-KAT-13                       - 7: setText(findTestObject("Signup/signup-password"), "Fatma123")
+2026-12-04 17:15:59.262 DEBUG testcase.S1-KAT-13                       - 8: setText(findTestObject("Signup/signup-age"), "99")
+2026-12-04 17:15:59.815 DEBUG testcase.S1-KAT-13                       - 9: click(findTestObject("Signup/signup-submit"))
+2026-12-04 17:16:00.098 DEBUG testcase.S1-KAT-13                       - 10: BN.verifyUrlContains("login.html")
+2026-12-04 17:16:00.376 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Page is correct: http://localhost:3000/login.html
+2026-12-04 17:16:00.377 DEBUG testcase.S1-KAT-13                       - 11: BN.verifyMessage("success", "Account created successfully")
+2026-12-04 17:16:01.069 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Message is correct: Account created successfully. Please log in.
+2026-12-04 17:16:01.070 DEBUG testcase.S1-KAT-13                       - 12: closeBrowser()
+2026-12-04 17:16:01.308 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S1/Signup/S1-KAT-13
+2026-12-04 17:16:01.309 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 17:16:01.310 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S1/Signup/S1-KAT-14
+2026-12-04 17:16:01.344 DEBUG testcase.S1-KAT-14                       - 1: BN.resetData()
+2026-12-04 17:16:01.503 DEBUG testcase.S1-KAT-14                       - 2: openBrowser("")
+2026-12-04 17:16:01.504 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 17:16:01.504 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+2026-12-04 17:16:01.504 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+2026-12-04 17:16:01.504 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+2026-12-04 17:16:01.505 INFO  c.k.k.c.w.d.chrome.ChromeDriverBuilder   - Use user's configured Chrome binary option: D:/Tools/chrome-win64/chrome.exe
+2026-12-04 17:16:01.505 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 17:16:02.299 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 018bda48f89b4a7a99c686acb093df22
+2026-12-04 17:16:02.299 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.107
+2026-12-04 17:16:02.300 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 17:16:02.300 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 17:16:02.300 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 17:16:02.309 DEBUG testcase.S1-KAT-14                       - 3: maximizeWindow()
+2026-12-04 17:16:02.349 DEBUG testcase.S1-KAT-14                       - 4: BN.openPage("signup.html")
+2026-12-04 17:16:02.889 DEBUG testcase.S1-KAT-14                       - 5: setText(findTestObject("Signup/signup-name"), "Text Age")
+2026-12-04 17:16:03.463 DEBUG testcase.S1-KAT-14                       - 6: setText(findTestObject("Signup/signup-email"), "textage@booknest.test")
+2026-12-04 17:16:04.028 DEBUG testcase.S1-KAT-14                       - 7: setText(findTestObject("Signup/signup-password"), "Text1234")
+2026-12-04 17:16:04.578 DEBUG testcase.S1-KAT-14                       - 8: setText(findTestObject("Signup/signup-age"), "twenty")
+2026-12-04 17:16:05.138 DEBUG testcase.S1-KAT-14                       - 9: click(findTestObject("Signup/signup-submit"))
+2026-12-04 17:16:05.431 DEBUG testcase.S1-KAT-14                       - 10: BN.verifyMessage("error", "Age must be a whole number between 18 and 99")
+2026-12-04 17:16:06.122 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Message is correct: Age must be a whole number between 18 and 99
+2026-12-04 17:16:06.122 DEBUG testcase.S1-KAT-14                       - 11: closeBrowser()
+2026-12-04 17:16:06.362 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S1/Signup/S1-KAT-14
+2026-12-04 17:16:06.364 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 17:16:06.364 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S1/Signup/S1-KAT-15
+2026-12-04 17:16:06.396 DEBUG testcase.S1-KAT-15                       - 1: BN.resetData()
+2026-12-04 17:16:06.554 DEBUG testcase.S1-KAT-15                       - 2: openBrowser("")
+2026-12-04 17:16:06.555 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 17:16:06.555 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+2026-12-04 17:16:06.555 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+2026-12-04 17:16:06.555 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+2026-12-04 17:16:06.556 INFO  c.k.k.c.w.d.chrome.ChromeDriverBuilder   - Use user's configured Chrome binary option: D:/Tools/chrome-win64/chrome.exe
+2026-12-04 17:16:06.556 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 17:16:07.326 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 1b7f978da6ef825e27a881544eea6344
+2026-12-04 17:16:07.327 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.107
+2026-12-04 17:16:07.327 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 17:16:07.328 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 17:16:07.328 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 17:16:07.339 DEBUG testcase.S1-KAT-15                       - 3: maximizeWindow()
+2026-12-04 17:16:07.384 DEBUG testcase.S1-KAT-15                       - 4: BN.openPage("signup.html")
+2026-12-04 17:16:07.940 DEBUG testcase.S1-KAT-15                       - 5: setText(findTestObject("Signup/signup-name"), "Decimal Age")
+2026-12-04 17:16:08.526 DEBUG testcase.S1-KAT-15                       - 6: setText(findTestObject("Signup/signup-email"), "decimal@booknest.test")
+2026-12-04 17:16:09.104 DEBUG testcase.S1-KAT-15                       - 7: setText(findTestObject("Signup/signup-password"), "Deci1234")
+2026-12-04 17:16:09.653 DEBUG testcase.S1-KAT-15                       - 8: setText(findTestObject("Signup/signup-age"), "25.5")
+2026-12-04 17:16:10.216 DEBUG testcase.S1-KAT-15                       - 9: click(findTestObject("Signup/signup-submit"))
+2026-12-04 17:16:10.511 DEBUG testcase.S1-KAT-15                       - 10: BN.verifyMessage("error", "Age must be a whole number between 18 and 99")
+2026-12-04 17:16:11.205 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Message is correct: Age must be a whole number between 18 and 99
+2026-12-04 17:16:11.206 DEBUG testcase.S1-KAT-15                       - 11: closeBrowser()
+2026-12-04 17:16:11.412 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S1/Signup/S1-KAT-15
+2026-12-04 17:16:11.413 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 17:16:11.413 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S1/Signup/S1-KAT-16
+2026-12-04 17:16:11.447 DEBUG testcase.S1-KAT-16                       - 1: BN.resetData()
+2026-12-04 17:16:11.615 DEBUG testcase.S1-KAT-16                       - 2: openBrowser("")
+2026-12-04 17:16:11.616 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 17:16:11.616 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+2026-12-04 17:16:11.616 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+2026-12-04 17:16:11.616 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+2026-12-04 17:16:11.617 INFO  c.k.k.c.w.d.chrome.ChromeDriverBuilder   - Use user's configured Chrome binary option: D:/Tools/chrome-win64/chrome.exe
+2026-12-04 17:16:11.617 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 17:16:12.392 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 2f49ff90c7b22926668373189260e884
+2026-12-04 17:16:12.393 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.107
+2026-12-04 17:16:12.393 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 17:16:12.393 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 17:16:12.393 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 17:16:12.404 DEBUG testcase.S1-KAT-16                       - 3: maximizeWindow()
+2026-12-04 17:16:12.436 DEBUG testcase.S1-KAT-16                       - 4: BN.openPage("signup.html")
+2026-12-04 17:16:12.995 DEBUG testcase.S1-KAT-16                       - 5: setText(findTestObject("Signup/signup-name"), "Short Pass")
+2026-12-04 17:16:13.572 DEBUG testcase.S1-KAT-16                       - 6: setText(findTestObject("Signup/signup-email"), "short@booknest.test")
+2026-12-04 17:16:14.136 DEBUG testcase.S1-KAT-16                       - 7: setText(findTestObject("Signup/signup-password"), "Abcd123")
+2026-12-04 17:16:14.687 DEBUG testcase.S1-KAT-16                       - 8: setText(findTestObject("Signup/signup-age"), "25")
+2026-12-04 17:16:15.238 DEBUG testcase.S1-KAT-16                       - 9: click(findTestObject("Signup/signup-submit"))
+2026-12-04 17:16:15.523 DEBUG testcase.S1-KAT-16                       - 10: BN.verifyMessage("error", "Password must be 8-20 characters")
+2026-12-04 17:16:16.211 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Message is correct: Password must be 8-20 characters
+2026-12-04 17:16:16.211 DEBUG testcase.S1-KAT-16                       - 11: closeBrowser()
+2026-12-04 17:16:16.449 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S1/Signup/S1-KAT-16
+2026-12-04 17:16:16.450 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 17:16:16.450 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S1/Signup/S1-KAT-17
+2026-12-04 17:16:16.483 DEBUG testcase.S1-KAT-17                       - 1: BN.resetData()
+2026-12-04 17:16:16.642 DEBUG testcase.S1-KAT-17                       - 2: openBrowser("")
+2026-12-04 17:16:16.643 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 17:16:16.643 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+2026-12-04 17:16:16.643 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+2026-12-04 17:16:16.643 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+2026-12-04 17:16:16.644 INFO  c.k.k.c.w.d.chrome.ChromeDriverBuilder   - Use user's configured Chrome binary option: D:/Tools/chrome-win64/chrome.exe
+2026-12-04 17:16:16.644 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 17:16:17.446 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 448e38a8f4b750a85fc09b322dc9c7b2
+2026-12-04 17:16:17.447 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.107
+2026-12-04 17:16:17.447 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 17:16:17.448 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 17:16:17.448 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 17:16:17.469 DEBUG testcase.S1-KAT-17                       - 3: maximizeWindow()
+2026-12-04 17:16:17.510 DEBUG testcase.S1-KAT-17                       - 4: BN.openPage("signup.html")
+2026-12-04 17:16:18.069 DEBUG testcase.S1-KAT-17                       - 5: setText(findTestObject("Signup/signup-name"), "Long Pass")
+2026-12-04 17:16:18.650 DEBUG testcase.S1-KAT-17                       - 6: setText(findTestObject("Signup/signup-email"), "long20@booknest.test")
+2026-12-04 17:16:19.220 DEBUG testcase.S1-KAT-17                       - 7: setText(findTestObject("Signup/signup-password"), "Abcdefghij1234567890")
+2026-12-04 17:16:19.771 DEBUG testcase.S1-KAT-17                       - 8: setText(findTestObject("Signup/signup-age"), "25")
+2026-12-04 17:16:20.326 DEBUG testcase.S1-KAT-17                       - 9: click(findTestObject("Signup/signup-submit"))
+2026-12-04 17:16:20.607 DEBUG testcase.S1-KAT-17                       - 10: BN.verifyUrlContains("login.html")
+2026-12-04 17:16:20.884 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Page is correct: http://localhost:3000/login.html
+2026-12-04 17:16:20.885 DEBUG testcase.S1-KAT-17                       - 11: BN.verifyMessage("success", "Account created successfully")
+2026-12-04 17:16:21.578 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Message is correct: Account created successfully. Please log in.
+2026-12-04 17:16:21.578 DEBUG testcase.S1-KAT-17                       - 12: closeBrowser()
+2026-12-04 17:16:21.803 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S1/Signup/S1-KAT-17
+2026-12-04 17:16:21.804 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 17:16:21.804 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S1/Signup/S1-KAT-18
+2026-12-04 17:16:21.841 DEBUG testcase.S1-KAT-18                       - 1: BN.resetData()
+2026-12-04 17:16:22.017 DEBUG testcase.S1-KAT-18                       - 2: openBrowser("")
+2026-12-04 17:16:22.018 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 17:16:22.018 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+2026-12-04 17:16:22.018 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+2026-12-04 17:16:22.018 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+2026-12-04 17:16:22.019 INFO  c.k.k.c.w.d.chrome.ChromeDriverBuilder   - Use user's configured Chrome binary option: D:/Tools/chrome-win64/chrome.exe
+2026-12-04 17:16:22.019 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 17:16:22.748 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 84353570bc974eccec5c574eeb27902a
+2026-12-04 17:16:22.748 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.107
+2026-12-04 17:16:22.748 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 17:16:22.748 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 17:16:22.748 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 17:16:22.760 DEBUG testcase.S1-KAT-18                       - 3: maximizeWindow()
+2026-12-04 17:16:22.800 DEBUG testcase.S1-KAT-18                       - 4: BN.openPage("signup.html")
+2026-12-04 17:16:23.355 DEBUG testcase.S1-KAT-18                       - 5: setText(findTestObject("Signup/signup-name"), "Too Long")
+2026-12-04 17:16:23.934 DEBUG testcase.S1-KAT-18                       - 6: setText(findTestObject("Signup/signup-email"), "long21@booknest.test")
+2026-12-04 17:16:24.505 DEBUG testcase.S1-KAT-18                       - 7: setText(findTestObject("Signup/signup-password"), "Abcdefghij12345678901")
+2026-12-04 17:16:25.057 DEBUG testcase.S1-KAT-18                       - 8: setText(findTestObject("Signup/signup-age"), "25")
+2026-12-04 17:16:25.615 DEBUG testcase.S1-KAT-18                       - 9: click(findTestObject("Signup/signup-submit"))
+2026-12-04 17:16:25.897 DEBUG testcase.S1-KAT-18                       - 10: BN.verifyMessage("error", "Password must be 8-20 characters")
+2026-12-04 17:16:26.600 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Message is correct: Password must be 8-20 characters
+2026-12-04 17:16:26.600 DEBUG testcase.S1-KAT-18                       - 11: closeBrowser()
+2026-12-04 17:16:26.809 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S1/Signup/S1-KAT-18
+2026-12-04 17:16:26.811 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 17:16:26.811 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S1/Signup/S1-KAT-19
+2026-12-04 17:16:26.843 DEBUG testcase.S1-KAT-19                       - 1: BN.resetData()
+2026-12-04 17:16:27.004 DEBUG testcase.S1-KAT-19                       - 2: openBrowser("")
+2026-12-04 17:16:27.005 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 17:16:27.006 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+2026-12-04 17:16:27.006 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+2026-12-04 17:16:27.006 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+2026-12-04 17:16:27.007 INFO  c.k.k.c.w.d.chrome.ChromeDriverBuilder   - Use user's configured Chrome binary option: D:/Tools/chrome-win64/chrome.exe
+2026-12-04 17:16:27.007 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 17:16:27.806 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 4e51c892d4b0295292126ca2fc9832c5
+2026-12-04 17:16:27.806 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.107
+2026-12-04 17:16:27.806 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 17:16:27.807 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 17:16:27.807 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 17:16:27.821 DEBUG testcase.S1-KAT-19                       - 3: maximizeWindow()
+2026-12-04 17:16:27.855 DEBUG testcase.S1-KAT-19                       - 4: BN.openPage("signup.html")
+2026-12-04 17:16:28.394 DEBUG testcase.S1-KAT-19                       - 5: setText(findTestObject("Signup/signup-name"), "Mona Site")
+2026-12-04 17:16:28.967 DEBUG testcase.S1-KAT-19                       - 6: setText(findTestObject("Signup/signup-email"), "mona@site")
+2026-12-04 17:16:29.531 DEBUG testcase.S1-KAT-19                       - 7: setText(findTestObject("Signup/signup-password"), "Mona1234")
+2026-12-04 17:16:30.081 DEBUG testcase.S1-KAT-19                       - 8: setText(findTestObject("Signup/signup-age"), "25")
+2026-12-04 17:16:30.628 DEBUG testcase.S1-KAT-19                       - 9: click(findTestObject("Signup/signup-submit"))
+2026-12-04 17:16:30.909 DEBUG testcase.S1-KAT-19                       - 10: BN.verifyMessage("error", "Please enter a valid email")
+2026-12-04 17:16:31.600 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Message is correct: Please enter a valid email
+2026-12-04 17:16:31.601 DEBUG testcase.S1-KAT-19                       - 11: closeBrowser()
+2026-12-04 17:16:31.822 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S1/Signup/S1-KAT-19
+2026-12-04 17:16:31.823 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 17:16:31.824 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S1/Signup/S1-KAT-20
+2026-12-04 17:16:31.878 DEBUG testcase.S1-KAT-20                       - 1: BN.resetData()
+2026-12-04 17:16:32.034 DEBUG testcase.S1-KAT-20                       - 2: openBrowser("")
+2026-12-04 17:16:32.035 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 17:16:32.035 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+2026-12-04 17:16:32.035 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+2026-12-04 17:16:32.035 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+2026-12-04 17:16:32.035 INFO  c.k.k.c.w.d.chrome.ChromeDriverBuilder   - Use user's configured Chrome binary option: D:/Tools/chrome-win64/chrome.exe
+2026-12-04 17:16:32.036 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 17:16:32.787 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 1f247bbb5379be5fd549c8b15e757fcb
+2026-12-04 17:16:32.787 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.107
+2026-12-04 17:16:32.788 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 17:16:32.789 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 17:16:32.789 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 17:16:32.799 DEBUG testcase.S1-KAT-20                       - 3: maximizeWindow()
+2026-12-04 17:16:32.833 DEBUG testcase.S1-KAT-20                       - 4: BN.openPage("signup.html")
+2026-12-04 17:16:33.376 DEBUG testcase.S1-KAT-20                       - 5: setText(findTestObject("Signup/signup-name"), "   ")
+2026-12-04 17:16:33.950 DEBUG testcase.S1-KAT-20                       - 6: setText(findTestObject("Signup/signup-email"), "spaces@booknest.test")
+2026-12-04 17:16:34.521 DEBUG testcase.S1-KAT-20                       - 7: setText(findTestObject("Signup/signup-password"), "Space123")
+2026-12-04 17:16:35.065 DEBUG testcase.S1-KAT-20                       - 8: setText(findTestObject("Signup/signup-age"), "25")
+2026-12-04 17:16:35.611 DEBUG testcase.S1-KAT-20                       - 9: click(findTestObject("Signup/signup-submit"))
+2026-12-04 17:16:35.891 DEBUG testcase.S1-KAT-20                       - 10: BN.verifyMessage("error", "Name must be 3-30 characters")
+2026-12-04 17:16:36.577 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Message is correct: Name must be 3-30 characters
+2026-12-04 17:16:36.578 DEBUG testcase.S1-KAT-20                       - 11: closeBrowser()
+2026-12-04 17:16:36.784 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S1/Signup/S1-KAT-20
+2026-12-04 17:16:36.809 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2026-12-04 17:16:36.809 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/S1 - All cases
+2026-12-04 17:16:36.809 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

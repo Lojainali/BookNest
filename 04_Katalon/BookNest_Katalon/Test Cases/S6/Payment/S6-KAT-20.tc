@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>BVA - Card that expires this month is still accepted</description>
+   <name>S6-KAT-20</name>
+   <tag>S6, Payment, BVA</tag>
+   <comment>Expected: success message &quot;Payment successful&quot;</comment>
+   <testCaseGuid>0a73d9d7-a160-4a19-95f7-de5dc0568ccf</testCaseGuid>
+</TestCaseEntity>

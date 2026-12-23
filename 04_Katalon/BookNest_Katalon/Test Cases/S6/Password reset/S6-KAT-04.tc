@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - New password equal to the old password is rejected</description>
+   <name>S6-KAT-04</name>
+   <tag>S6, Password reset, EP</tag>
+   <comment>Expected: error message &quot;New password must be different from the old password&quot;</comment>
+   <testCaseGuid>1a8cf140-5c89-4da8-8b61-640be6ee8678</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>BVA - Empty reset code (length 0) is rejected</description>
+   <name>S6-KAT-06</name>
+   <tag>S6, Password reset, BVA</tag>
+   <comment>Expected: error message &quot;Reset code must be exactly 6 digits&quot;</comment>
+   <testCaseGuid>8c0deb67-551b-4912-a0e0-2fbcbf4847d3</testCaseGuid>
+</TestCaseEntity>

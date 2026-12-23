@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - No category chosen is rejected</description>
+   <name>S3-KAT-18</name>
+   <tag>S3, Book management (admin), EP</tag>
+   <comment>Expected: error message &quot;Please choose a valid category&quot;</comment>
+   <testCaseGuid>ba60ab1a-a404-42ff-b1c1-f78c027b1f57</testCaseGuid>
+</TestCaseEntity>

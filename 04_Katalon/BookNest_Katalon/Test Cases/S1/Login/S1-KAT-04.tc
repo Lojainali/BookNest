@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - Locked account cannot log in even with the right password</description>
+   <name>S1-KAT-04</name>
+   <tag>S1, Login, EP</tag>
+   <comment>Expected: error message &quot;Account locked after 5 failed attempts&quot;</comment>
+   <testCaseGuid>a9279e0a-6004-480e-8d26-95d2af69abe5</testCaseGuid>
+</TestCaseEntity>

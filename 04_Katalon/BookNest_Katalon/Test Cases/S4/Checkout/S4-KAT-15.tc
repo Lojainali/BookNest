@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - Phone that starts with 03 is rejected</description>
+   <name>S4-KAT-15</name>
+   <tag>S4, Checkout, EP</tag>
+   <comment>Expected: error message &quot;Phone must be 11 digits and start with 01&quot;</comment>
+   <testCaseGuid>93444a1c-6108-4eb3-a748-4d74387f19b2</testCaseGuid>
+</TestCaseEntity>

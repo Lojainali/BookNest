@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - Decimal age is rejected</description>
+   <name>S1-KAT-15</name>
+   <tag>S1, Signup, EP</tag>
+   <comment>Expected: error message &quot;Age must be a whole number between 18 and 99&quot;</comment>
+   <testCaseGuid>9c4f4ff1-51c1-45e4-a998-b033413e17de</testCaseGuid>
+</TestCaseEntity>

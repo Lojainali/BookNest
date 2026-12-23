@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - Name made only of spaces is rejected</description>
+   <name>S1-KAT-20</name>
+   <tag>S1, Signup, EP</tag>
+   <comment>Expected: error message &quot;Name must be 3-30 characters&quot;</comment>
+   <testCaseGuid>9708bba3-75bd-4519-8744-fa90ae277bd1</testCaseGuid>
+</TestCaseEntity>

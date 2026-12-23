@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - Logged-in user logs out</description>
+   <name>S1-KAT-10</name>
+   <tag>S1, Login, EP</tag>
+   <comment>Expected: success message &quot;Logged out successfully&quot;; #nav-login shows &quot;Log in&quot;</comment>
+   <testCaseGuid>16296a29-f93a-447f-93fa-f7cafe8d96d8</testCaseGuid>
+</TestCaseEntity>

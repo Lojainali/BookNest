@@ -1,0 +1,246 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+S4 - All cases,Chrome 158.0.8127.107,All Katalon cases of S4,,04-12-2026 17:17:19,04-12-2026 17:19:56,2m - 36.432s,PASSED
+,,,,,,,
+Test Cases/S4/Cart/S4-KAT-01,Chrome 158.0.8127.107,BVA - Quantity 2 (minimum + 1) is accepted,"S4, Cart, BVA",04-12-2026 17:17:19,04-12-2026 17:17:28,8.667s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:17:20,04-12-2026 17:17:20,0.222s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:17:20,04-12-2026 17:17:22,1.860s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:17:22,04-12-2026 17:17:22,0.052s,PASSED
+"BN.loginAs(""omar@booknest.test"", ""Omar2026Omar2026Omar"")",Chrome 158.0.8127.107,,,04-12-2026 17:17:22,04-12-2026 17:17:24,2.373s,PASSED
+"BN.openPage(""book.html?id=b00000000000000000000003"")",Chrome 158.0.8127.107,,,04-12-2026 17:17:24,04-12-2026 17:17:25,0.893s,PASSED
+"setText(findTestObject(""BookDetails/cart-qty""), ""2"")",Chrome 158.0.8127.107,,,04-12-2026 17:17:25,04-12-2026 17:17:26,0.583s,PASSED
+"click(findTestObject(""BookDetails/add-to-cart""))",Chrome 158.0.8127.107,,,04-12-2026 17:17:26,04-12-2026 17:17:26,0.290s,PASSED
+"BN.verifyMessage(""success"", ""Cart now has 2 item(s)"")",Chrome 158.0.8127.107,,,04-12-2026 17:17:26,04-12-2026 17:17:28,1.811s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:17:28,04-12-2026 17:17:28,0.281s,PASSED
+,,,,,,,
+Test Cases/S4/Cart/S4-KAT-02,Chrome 158.0.8127.107,BVA - Quantity 9 (maximum - 1) is accepted,"S4, Cart, BVA",04-12-2026 17:17:28,04-12-2026 17:17:36,7.707s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:17:28,04-12-2026 17:17:28,0.174s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:17:28,04-12-2026 17:17:29,0.862s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:17:29,04-12-2026 17:17:29,0.041s,PASSED
+"BN.loginAs(""omar@booknest.test"", ""Omar2026Omar2026Omar"")",Chrome 158.0.8127.107,,,04-12-2026 17:17:29,04-12-2026 17:17:32,2.987s,PASSED
+"BN.openPage(""book.html?id=b00000000000000000000003"")",Chrome 158.0.8127.107,,,04-12-2026 17:17:32,04-12-2026 17:17:33,0.703s,PASSED
+"setText(findTestObject(""BookDetails/cart-qty""), ""9"")",Chrome 158.0.8127.107,,,04-12-2026 17:17:33,04-12-2026 17:17:33,0.581s,PASSED
+"click(findTestObject(""BookDetails/add-to-cart""))",Chrome 158.0.8127.107,,,04-12-2026 17:17:33,04-12-2026 17:17:34,0.288s,PASSED
+"BN.verifyMessage(""success"", ""Cart now has 9 item(s)"")",Chrome 158.0.8127.107,,,04-12-2026 17:17:34,04-12-2026 17:17:36,1.768s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:17:36,04-12-2026 17:17:36,0.253s,PASSED
+,,,,,,,
+Test Cases/S4/Cart/S4-KAT-03,Chrome 158.0.8127.107,EP - Quantity written as text is rejected,"S4, Cart, EP",04-12-2026 17:17:36,04-12-2026 17:17:43,6.778s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:17:36,04-12-2026 17:17:36,0.160s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:17:36,04-12-2026 17:17:37,0.821s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:17:37,04-12-2026 17:17:37,0.044s,PASSED
+"BN.loginAs(""omar@booknest.test"", ""Omar2026Omar2026Omar"")",Chrome 158.0.8127.107,,,04-12-2026 17:17:37,04-12-2026 17:17:39,2.309s,PASSED
+"BN.openPage(""book.html?id=b00000000000000000000003"")",Chrome 158.0.8127.107,,,04-12-2026 17:17:39,04-12-2026 17:17:40,0.905s,PASSED
+"setText(findTestObject(""BookDetails/cart-qty""), ""two"")",Chrome 158.0.8127.107,,,04-12-2026 17:17:40,04-12-2026 17:17:41,0.577s,PASSED
+"click(findTestObject(""BookDetails/add-to-cart""))",Chrome 158.0.8127.107,,,04-12-2026 17:17:41,04-12-2026 17:17:41,0.291s,PASSED
+"BN.verifyMessage(""error"", ""Quantity must be a whole number between 1 and 10"")",Chrome 158.0.8127.107,,,04-12-2026 17:17:41,04-12-2026 17:17:42,1.418s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:17:42,04-12-2026 17:17:43,0.210s,PASSED
+,,,,,,,
+Test Cases/S4/Cart/S4-KAT-04,Chrome 158.0.8127.107,EP - Decimal quantity is rejected,"S4, Cart, EP",04-12-2026 17:17:43,04-12-2026 17:17:50,7.213s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:17:43,04-12-2026 17:17:43,0.160s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:17:43,04-12-2026 17:17:44,0.780s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:17:44,04-12-2026 17:17:44,0.044s,PASSED
+"BN.loginAs(""omar@booknest.test"", ""Omar2026Omar2026Omar"")",Chrome 158.0.8127.107,,,04-12-2026 17:17:44,04-12-2026 17:17:47,2.962s,PASSED
+"BN.openPage(""book.html?id=b00000000000000000000003"")",Chrome 158.0.8127.107,,,04-12-2026 17:17:47,04-12-2026 17:17:47,0.700s,PASSED
+"setText(findTestObject(""BookDetails/cart-qty""), ""1.5"")",Chrome 158.0.8127.107,,,04-12-2026 17:17:47,04-12-2026 17:17:48,0.563s,PASSED
+"click(findTestObject(""BookDetails/add-to-cart""))",Chrome 158.0.8127.107,,,04-12-2026 17:17:48,04-12-2026 17:17:48,0.290s,PASSED
+"BN.verifyMessage(""error"", ""Quantity must be a whole number between 1 and 10"")",Chrome 158.0.8127.107,,,04-12-2026 17:17:48,04-12-2026 17:17:50,1.432s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:17:50,04-12-2026 17:17:50,0.241s,PASSED
+,,,,,,,
+Test Cases/S4/Cart/S4-KAT-05,Chrome 158.0.8127.107,EP - Negative quantity is rejected,"S4, Cart, EP",04-12-2026 17:17:50,04-12-2026 17:17:57,7.218s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:17:50,04-12-2026 17:17:50,0.159s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:17:50,04-12-2026 17:17:51,0.876s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:17:51,04-12-2026 17:17:51,0.040s,PASSED
+"BN.loginAs(""omar@booknest.test"", ""Omar2026Omar2026Omar"")",Chrome 158.0.8127.107,,,04-12-2026 17:17:51,04-12-2026 17:17:54,2.934s,PASSED
+"BN.openPage(""book.html?id=b00000000000000000000003"")",Chrome 158.0.8127.107,,,04-12-2026 17:17:54,04-12-2026 17:17:55,0.693s,PASSED
+"setText(findTestObject(""BookDetails/cart-qty""), ""-1"")",Chrome 158.0.8127.107,,,04-12-2026 17:17:55,04-12-2026 17:17:55,0.569s,PASSED
+"click(findTestObject(""BookDetails/add-to-cart""))",Chrome 158.0.8127.107,,,04-12-2026 17:17:55,04-12-2026 17:17:55,0.288s,PASSED
+"BN.verifyMessage(""error"", ""Quantity must be a whole number between 1 and 10"")",Chrome 158.0.8127.107,,,04-12-2026 17:17:55,04-12-2026 17:17:57,1.408s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:17:57,04-12-2026 17:17:57,0.209s,PASSED
+,,,,,,,
+Test Cases/S4/Cart/S4-KAT-06,Chrome 158.0.8127.107,BVA - Adding 8 to 2 copies already in the cart reaches exactly 10,"S4, Cart, BVA",04-12-2026 17:17:57,04-12-2026 17:18:05,7.523s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:17:57,04-12-2026 17:17:57,0.163s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:17:57,04-12-2026 17:17:58,0.791s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:17:58,04-12-2026 17:17:58,0.028s,PASSED
+"BN.loginAs(""sara@booknest.test"", ""Sara1234"")",Chrome 158.0.8127.107,,,04-12-2026 17:17:58,04-12-2026 17:18:01,2.946s,PASSED
+"BN.openPage(""book.html?id=b00000000000000000000001"")",Chrome 158.0.8127.107,,,04-12-2026 17:18:01,04-12-2026 17:18:02,0.701s,PASSED
+"setText(findTestObject(""BookDetails/cart-qty""), ""8"")",Chrome 158.0.8127.107,,,04-12-2026 17:18:02,04-12-2026 17:18:02,0.578s,PASSED
+"click(findTestObject(""BookDetails/add-to-cart""))",Chrome 158.0.8127.107,,,04-12-2026 17:18:02,04-12-2026 17:18:03,0.285s,PASSED
+"BN.verifyMessage(""success"", ""Cart now has 10 item(s)"")",Chrome 158.0.8127.107,,,04-12-2026 17:18:03,04-12-2026 17:18:04,1.764s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:18:04,04-12-2026 17:18:05,0.227s,PASSED
+,,,,,,,
+Test Cases/S4/Cart/S4-KAT-07,Chrome 158.0.8127.107,BVA - Adding 9 to 2 copies already in the cart (11) is rejected,"S4, Cart, BVA",04-12-2026 17:18:05,04-12-2026 17:18:12,7.157s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:18:05,04-12-2026 17:18:05,0.158s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:18:05,04-12-2026 17:18:05,0.747s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:18:05,04-12-2026 17:18:06,0.039s,PASSED
+"BN.loginAs(""sara@booknest.test"", ""Sara1234"")",Chrome 158.0.8127.107,,,04-12-2026 17:18:06,04-12-2026 17:18:08,2.967s,PASSED
+"BN.openPage(""book.html?id=b00000000000000000000001"")",Chrome 158.0.8127.107,,,04-12-2026 17:18:08,04-12-2026 17:18:09,0.702s,PASSED
+"setText(findTestObject(""BookDetails/cart-qty""), ""9"")",Chrome 158.0.8127.107,,,04-12-2026 17:18:09,04-12-2026 17:18:10,0.567s,PASSED
+"click(findTestObject(""BookDetails/add-to-cart""))",Chrome 158.0.8127.107,,,04-12-2026 17:18:10,04-12-2026 17:18:10,0.291s,PASSED
+"BN.verifyMessage(""error"", ""You can have at most 10 copies of a book in your cart"")",Chrome 158.0.8127.107,,,04-12-2026 17:18:10,04-12-2026 17:18:11,1.405s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:18:11,04-12-2026 17:18:12,0.239s,PASSED
+,,,,,,,
+Test Cases/S4/Cart/S4-KAT-08,Chrome 158.0.8127.107,BVA - Cart of 499 EGP (just below 500) shows 50 EGP shipping,"S4, Cart, BVA",04-12-2026 17:18:12,04-12-2026 17:18:18,5.886s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:18:12,04-12-2026 17:18:12,0.166s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:18:12,04-12-2026 17:18:13,0.731s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:18:13,04-12-2026 17:18:13,0.025s,PASSED
+"BN.loginAs(""buyer499@booknest.test"", ""Buyer1234"")",Chrome 158.0.8127.107,,,04-12-2026 17:18:13,04-12-2026 17:18:16,2.917s,PASSED
+"BN.openPage(""cart.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:18:16,04-12-2026 17:18:17,1.248s,PASSED
+"BN.verifyTextContains(findTestObject(""Cart/cart-shipping""), ""50.00 EGP"")",Chrome 158.0.8127.107,,,04-12-2026 17:18:17,04-12-2026 17:18:17,0.246s,PASSED
+"BN.verifyTextContains(findTestObject(""Cart/cart-total""), ""549.00 EGP"")",Chrome 158.0.8127.107,,,04-12-2026 17:18:17,04-12-2026 17:18:17,0.242s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:18:17,04-12-2026 17:18:18,0.272s,PASSED
+,,,,,,,
+Test Cases/S4/Cart/S4-KAT-09,Chrome 158.0.8127.107,BVA - Cart of 500 EGP (boundary) shows free shipping,"S4, Cart, BVA",04-12-2026 17:18:18,04-12-2026 17:18:23,5.820s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:18:18,04-12-2026 17:18:18,0.159s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:18:18,04-12-2026 17:18:19,0.790s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:18:19,04-12-2026 17:18:19,0.043s,PASSED
+"BN.loginAs(""buyer500@booknest.test"", ""Buyer1234"")",Chrome 158.0.8127.107,,,04-12-2026 17:18:19,04-12-2026 17:18:22,2.952s,PASSED
+"BN.openPage(""cart.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:18:22,04-12-2026 17:18:23,1.140s,PASSED
+"BN.verifyTextContains(findTestObject(""Cart/cart-shipping""), ""0.00 EGP"")",Chrome 158.0.8127.107,,,04-12-2026 17:18:23,04-12-2026 17:18:23,0.244s,PASSED
+"BN.verifyTextContains(findTestObject(""Cart/cart-total""), ""500.00 EGP"")",Chrome 158.0.8127.107,,,04-12-2026 17:18:23,04-12-2026 17:18:23,0.230s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:18:23,04-12-2026 17:18:23,0.223s,PASSED
+,,,,,,,
+Test Cases/S4/Cart/S4-KAT-10,Chrome 158.0.8127.107,BVA - Changing the quantity to 11 on the cart page is rejected,"S4, Cart, BVA",04-12-2026 17:18:23,04-12-2026 17:18:31,7.326s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:18:23,04-12-2026 17:18:24,0.156s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:18:24,04-12-2026 17:18:24,0.807s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:18:24,04-12-2026 17:18:24,0.037s,PASSED
+"BN.loginAs(""sara@booknest.test"", ""Sara1234"")",Chrome 158.0.8127.107,,,04-12-2026 17:18:24,04-12-2026 17:18:27,2.272s,PASSED
+"BN.openPage(""cart.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:18:27,04-12-2026 17:18:28,1.352s,PASSED
+"setText(findTestObject(""Cart/cart-row-cart-qty"", [""id"":""b00000000000000000000001""]), ""11"")",Chrome 158.0.8127.107,,,04-12-2026 17:18:28,04-12-2026 17:18:29,0.561s,PASSED
+"click(findTestObject(""Cart/cart-row-cart-update"", [""id"":""b00000000000000000000001""]))",Chrome 158.0.8127.107,,,04-12-2026 17:18:29,04-12-2026 17:18:29,0.280s,PASSED
+"BN.verifyMessage(""error"", ""Quantity must be a whole number between 1 and 10"")",Chrome 158.0.8127.107,,,04-12-2026 17:18:29,04-12-2026 17:18:30,1.342s,PASSED
+"BN.verifyTextContains(findTestObject(""Cart/cart-subtotal""), ""700.00 EGP"")",Chrome 158.0.8127.107,,,04-12-2026 17:18:30,04-12-2026 17:18:30,0.234s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:18:30,04-12-2026 17:18:31,0.242s,PASSED
+,,,,,,,
+Test Cases/S4/Checkout/S4-KAT-11,Chrome 158.0.8127.107,BVA - Address of 11 characters (minimum + 1) is accepted,"S4, Checkout, BVA",04-12-2026 17:18:31,04-12-2026 17:18:39,8.581s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:18:31,04-12-2026 17:18:31,0.162s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:18:31,04-12-2026 17:18:32,0.812s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:18:32,04-12-2026 17:18:32,0.031s,PASSED
+"BN.loginAs(""sara@booknest.test"", ""Sara1234"")",Chrome 158.0.8127.107,,,04-12-2026 17:18:32,04-12-2026 17:18:35,2.953s,PASSED
+"BN.openPage(""checkout.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:18:35,04-12-2026 17:18:36,0.919s,PASSED
+"setText(findTestObject(""Checkout/checkout-address""), ""12 Nile Str"")",Chrome 158.0.8127.107,,,04-12-2026 17:18:36,04-12-2026 17:18:36,0.557s,PASSED
+"selectOptionByValue(findTestObject(""Checkout/checkout-city""), ""Alexandria"", false)",Chrome 158.0.8127.107,,,04-12-2026 17:18:36,04-12-2026 17:18:37,0.547s,PASSED
+"setText(findTestObject(""Checkout/checkout-phone""), ""01234567890"")",Chrome 158.0.8127.107,,,04-12-2026 17:18:37,04-12-2026 17:18:37,0.564s,PASSED
+"click(findTestObject(""Checkout/checkout-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:18:37,04-12-2026 17:18:38,0.308s,PASSED
+"BN.verifyUrlContains(""pay.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:18:38,04-12-2026 17:18:38,0.551s,PASSED
+"BN.verifyMessage(""success"", ""Order placed successfully"")",Chrome 158.0.8127.107,,,04-12-2026 17:18:38,04-12-2026 17:18:39,0.917s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:18:39,04-12-2026 17:18:39,0.221s,PASSED
+,,,,,,,
+Test Cases/S4/Checkout/S4-KAT-12,Chrome 158.0.8127.107,BVA - Address of 99 characters (maximum - 1) is accepted,"S4, Checkout, BVA",04-12-2026 17:18:39,04-12-2026 17:18:48,8.660s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:18:39,04-12-2026 17:18:40,0.158s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:18:40,04-12-2026 17:18:40,0.869s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:18:40,04-12-2026 17:18:40,0.039s,PASSED
+"BN.loginAs(""sara@booknest.test"", ""Sara1234"")",Chrome 158.0.8127.107,,,04-12-2026 17:18:40,04-12-2026 17:18:43,2.917s,PASSED
+"BN.openPage(""checkout.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:18:43,04-12-2026 17:18:44,0.917s,PASSED
+"setText(findTestObject(""Checkout/checkout-address""), ""A"" * 99)",Chrome 158.0.8127.107,,,04-12-2026 17:18:44,04-12-2026 17:18:45,0.618s,PASSED
+"selectOptionByValue(findTestObject(""Checkout/checkout-city""), ""Alexandria"", false)",Chrome 158.0.8127.107,,,04-12-2026 17:18:45,04-12-2026 17:18:45,0.528s,PASSED
+"setText(findTestObject(""Checkout/checkout-phone""), ""01234567890"")",Chrome 158.0.8127.107,,,04-12-2026 17:18:45,04-12-2026 17:18:46,0.559s,PASSED
+"click(findTestObject(""Checkout/checkout-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:18:46,04-12-2026 17:18:46,0.305s,PASSED
+"BN.verifyUrlContains(""pay.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:18:46,04-12-2026 17:18:47,0.535s,PASSED
+"BN.verifyMessage(""success"", ""Order placed successfully"")",Chrome 158.0.8127.107,,,04-12-2026 17:18:47,04-12-2026 17:18:48,0.914s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:18:48,04-12-2026 17:18:48,0.256s,PASSED
+,,,,,,,
+Test Cases/S4/Checkout/S4-KAT-13,Chrome 158.0.8127.107,EP - Address made only of spaces is rejected,"S4, Checkout, EP",04-12-2026 17:18:48,04-12-2026 17:18:56,7.975s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:18:48,04-12-2026 17:18:48,0.159s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:18:48,04-12-2026 17:18:49,0.775s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:18:49,04-12-2026 17:18:49,0.036s,PASSED
+"BN.loginAs(""sara@booknest.test"", ""Sara1234"")",Chrome 158.0.8127.107,,,04-12-2026 17:18:49,04-12-2026 17:18:52,2.928s,PASSED
+"BN.openPage(""checkout.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:18:52,04-12-2026 17:18:53,0.926s,PASSED
+"setText(findTestObject(""Checkout/checkout-address""), ""            "")",Chrome 158.0.8127.107,,,04-12-2026 17:18:53,04-12-2026 17:18:53,0.570s,PASSED
+"selectOptionByValue(findTestObject(""Checkout/checkout-city""), ""Alexandria"", false)",Chrome 158.0.8127.107,,,04-12-2026 17:18:53,04-12-2026 17:18:54,0.524s,PASSED
+"setText(findTestObject(""Checkout/checkout-phone""), ""01234567890"")",Chrome 158.0.8127.107,,,04-12-2026 17:18:54,04-12-2026 17:18:55,0.571s,PASSED
+"click(findTestObject(""Checkout/checkout-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:18:55,04-12-2026 17:18:55,0.306s,PASSED
+"BN.verifyMessage(""error"", ""Address must be 10-100 characters"")",Chrome 158.0.8127.107,,,04-12-2026 17:18:55,04-12-2026 17:18:56,0.903s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:18:56,04-12-2026 17:18:56,0.238s,PASSED
+,,,,,,,
+Test Cases/S4/Checkout/S4-KAT-14,Chrome 158.0.8127.107,BVA - Phone of 10 digits is rejected,"S4, Checkout, BVA",04-12-2026 17:18:56,04-12-2026 17:19:04,7.848s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:18:56,04-12-2026 17:18:56,0.156s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:18:56,04-12-2026 17:18:57,0.808s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:18:57,04-12-2026 17:18:57,0.039s,PASSED
+"BN.loginAs(""sara@booknest.test"", ""Sara1234"")",Chrome 158.0.8127.107,,,04-12-2026 17:18:57,04-12-2026 17:19:00,2.916s,PASSED
+"BN.openPage(""checkout.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:19:00,04-12-2026 17:19:01,0.926s,PASSED
+"setText(findTestObject(""Checkout/checkout-address""), ""7 Corniche Road, Smouha"")",Chrome 158.0.8127.107,,,04-12-2026 17:19:01,04-12-2026 17:19:01,0.568s,PASSED
+"selectOptionByValue(findTestObject(""Checkout/checkout-city""), ""Alexandria"", false)",Chrome 158.0.8127.107,,,04-12-2026 17:19:01,04-12-2026 17:19:02,0.522s,PASSED
+"setText(findTestObject(""Checkout/checkout-phone""), ""0101234567"")",Chrome 158.0.8127.107,,,04-12-2026 17:19:02,04-12-2026 17:19:02,0.558s,PASSED
+"click(findTestObject(""Checkout/checkout-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:19:02,04-12-2026 17:19:03,0.314s,PASSED
+"BN.verifyMessage(""error"", ""Phone must be 11 digits and start with 01"")",Chrome 158.0.8127.107,,,04-12-2026 17:19:03,04-12-2026 17:19:04,0.799s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:19:04,04-12-2026 17:19:04,0.204s,PASSED
+,,,,,,,
+Test Cases/S4/Checkout/S4-KAT-15,Chrome 158.0.8127.107,EP - Phone that starts with 03 is rejected,"S4, Checkout, EP",04-12-2026 17:19:04,04-12-2026 17:19:12,7.834s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:19:04,04-12-2026 17:19:04,0.161s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:19:04,04-12-2026 17:19:05,0.779s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:19:05,04-12-2026 17:19:05,0.032s,PASSED
+"BN.loginAs(""sara@booknest.test"", ""Sara1234"")",Chrome 158.0.8127.107,,,04-12-2026 17:19:05,04-12-2026 17:19:08,2.913s,PASSED
+"BN.openPage(""checkout.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:19:08,04-12-2026 17:19:09,0.921s,PASSED
+"setText(findTestObject(""Checkout/checkout-address""), ""7 Corniche Road, Smouha"")",Chrome 158.0.8127.107,,,04-12-2026 17:19:09,04-12-2026 17:19:09,0.569s,PASSED
+"selectOptionByValue(findTestObject(""Checkout/checkout-city""), ""Alexandria"", false)",Chrome 158.0.8127.107,,,04-12-2026 17:19:09,04-12-2026 17:19:10,0.520s,PASSED
+"setText(findTestObject(""Checkout/checkout-phone""), ""03123456789"")",Chrome 158.0.8127.107,,,04-12-2026 17:19:10,04-12-2026 17:19:10,0.572s,PASSED
+"click(findTestObject(""Checkout/checkout-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:19:10,04-12-2026 17:19:11,0.304s,PASSED
+"BN.verifyMessage(""error"", ""Phone must be 11 digits and start with 01"")",Chrome 158.0.8127.107,,,04-12-2026 17:19:11,04-12-2026 17:19:11,0.802s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:19:11,04-12-2026 17:19:12,0.225s,PASSED
+,,,,,,,
+Test Cases/S4/Checkout/S4-KAT-16,Chrome 158.0.8127.107,BVA - Subtotal 501 EGP (just above 500) gets free shipping,"S4, Checkout, BVA",04-12-2026 17:19:12,04-12-2026 17:19:20,8.446s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:19:12,04-12-2026 17:19:12,0.161s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:19:12,04-12-2026 17:19:13,0.738s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:19:13,04-12-2026 17:19:13,0.043s,PASSED
+"BN.loginAs(""buyer501@booknest.test"", ""Buyer1234"")",Chrome 158.0.8127.107,,,04-12-2026 17:19:13,04-12-2026 17:19:16,2.945s,PASSED
+"BN.openPage(""checkout.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:19:16,04-12-2026 17:19:16,0.917s,PASSED
+"setText(findTestObject(""Checkout/checkout-address""), ""7 Corniche Road, Smouha"")",Chrome 158.0.8127.107,,,04-12-2026 17:19:16,04-12-2026 17:19:17,0.565s,PASSED
+"selectOptionByValue(findTestObject(""Checkout/checkout-city""), ""Alexandria"", false)",Chrome 158.0.8127.107,,,04-12-2026 17:19:17,04-12-2026 17:19:18,0.529s,PASSED
+"setText(findTestObject(""Checkout/checkout-phone""), ""01234567890"")",Chrome 158.0.8127.107,,,04-12-2026 17:19:18,04-12-2026 17:19:18,0.553s,PASSED
+"click(findTestObject(""Checkout/checkout-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:19:18,04-12-2026 17:19:18,0.313s,PASSED
+"BN.verifyUrlContains(""pay.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:19:18,04-12-2026 17:19:19,0.527s,PASSED
+"BN.verifyMessage(""success"", ""total 501.00 EGP"")",Chrome 158.0.8127.107,,,04-12-2026 17:19:19,04-12-2026 17:19:20,0.895s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:19:20,04-12-2026 17:19:20,0.224s,PASSED
+,,,,,,,
+Test Cases/S4/Checkout/S4-KAT-17,Chrome 158.0.8127.107,EP - The cart is empty after placing an order,"S4, Checkout, EP",04-12-2026 17:19:20,04-12-2026 17:19:30,9.642s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:19:20,04-12-2026 17:19:20,0.164s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:19:20,04-12-2026 17:19:21,0.762s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:19:21,04-12-2026 17:19:21,0.027s,PASSED
+"BN.loginAs(""sara@booknest.test"", ""Sara1234"")",Chrome 158.0.8127.107,,,04-12-2026 17:19:21,04-12-2026 17:19:24,2.930s,PASSED
+"BN.openPage(""checkout.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:19:24,04-12-2026 17:19:25,0.916s,PASSED
+"setText(findTestObject(""Checkout/checkout-address""), ""7 Corniche Road, Smouha"")",Chrome 158.0.8127.107,,,04-12-2026 17:19:25,04-12-2026 17:19:25,0.571s,PASSED
+"selectOptionByValue(findTestObject(""Checkout/checkout-city""), ""Alexandria"", false)",Chrome 158.0.8127.107,,,04-12-2026 17:19:25,04-12-2026 17:19:26,0.522s,PASSED
+"setText(findTestObject(""Checkout/checkout-phone""), ""01234567890"")",Chrome 158.0.8127.107,,,04-12-2026 17:19:26,04-12-2026 17:19:27,0.562s,PASSED
+"click(findTestObject(""Checkout/checkout-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:19:27,04-12-2026 17:19:27,0.315s,PASSED
+"BN.verifyUrlContains(""pay.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:19:27,04-12-2026 17:19:27,0.542s,PASSED
+BN.waitForMessage(),Chrome 158.0.8127.107,,,04-12-2026 17:19:27,04-12-2026 17:19:28,0.673s,PASSED
+"BN.openPage(""cart.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:19:28,04-12-2026 17:19:29,1.140s,PASSED
+"BN.verifyTextContains(findTestObject(""Cart/cart-empty""), ""Your cart is empty"")",Chrome 158.0.8127.107,,,04-12-2026 17:19:29,04-12-2026 17:19:29,0.244s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:19:29,04-12-2026 17:19:30,0.239s,PASSED
+,,,,,,,
+Test Cases/S4/Checkout/S4-KAT-18,Chrome 158.0.8127.107,EP - The new order appears as pending in My orders,"S4, Checkout, EP",04-12-2026 17:19:30,04-12-2026 17:19:39,9.448s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:19:30,04-12-2026 17:19:30,0.158s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:19:30,04-12-2026 17:19:31,0.774s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:19:31,04-12-2026 17:19:31,0.063s,PASSED
+"BN.loginAs(""sara@booknest.test"", ""Sara1234"")",Chrome 158.0.8127.107,,,04-12-2026 17:19:31,04-12-2026 17:19:34,2.902s,PASSED
+"BN.openPage(""checkout.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:19:34,04-12-2026 17:19:35,0.922s,PASSED
+"setText(findTestObject(""Checkout/checkout-address""), ""7 Corniche Road, Smouha"")",Chrome 158.0.8127.107,,,04-12-2026 17:19:35,04-12-2026 17:19:35,0.561s,PASSED
+"selectOptionByValue(findTestObject(""Checkout/checkout-city""), ""Alexandria"", false)",Chrome 158.0.8127.107,,,04-12-2026 17:19:35,04-12-2026 17:19:36,0.532s,PASSED
+"setText(findTestObject(""Checkout/checkout-phone""), ""01234567890"")",Chrome 158.0.8127.107,,,04-12-2026 17:19:36,04-12-2026 17:19:36,0.579s,PASSED
+"click(findTestObject(""Checkout/checkout-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:19:36,04-12-2026 17:19:37,0.308s,PASSED
+"BN.verifyUrlContains(""pay.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:19:37,04-12-2026 17:19:37,0.537s,PASSED
+BN.waitForMessage(),Chrome 158.0.8127.107,,,04-12-2026 17:19:37,04-12-2026 17:19:38,0.670s,PASSED
+"BN.openPage(""orders.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:19:38,04-12-2026 17:19:38,0.699s,PASSED
+"BN.verifyCount(""[data-testid='order-row']"", 4)",Chrome 158.0.8127.107,,,04-12-2026 17:19:38,04-12-2026 17:19:39,0.256s,PASSED
+"BN.verifyCount("".order-status.pending"", 2)",Chrome 158.0.8127.107,,,04-12-2026 17:19:39,04-12-2026 17:19:39,0.232s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:19:39,04-12-2026 17:19:39,0.216s,PASSED
+,,,,,,,
+Test Cases/S4/Checkout/S4-KAT-19,Chrome 158.0.8127.107,EP - Cancel a pending order from My orders,"S4, Checkout, EP",04-12-2026 17:19:39,04-12-2026 17:19:48,9.072s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:19:39,04-12-2026 17:19:39,0.161s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:19:39,04-12-2026 17:19:40,0.810s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:19:40,04-12-2026 17:19:40,0.036s,PASSED
+"BN.loginAs(""sara@booknest.test"", ""Sara1234"")",Chrome 158.0.8127.107,,,04-12-2026 17:19:40,04-12-2026 17:19:43,2.898s,PASSED
+"BN.openPage(""orders.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:19:43,04-12-2026 17:19:44,0.703s,PASSED
+"click(findTestObject(""Orders/order-row-order-cancel"", [""id"":""c00000000000000000000001""]))",Chrome 158.0.8127.107,,,04-12-2026 17:19:44,04-12-2026 17:19:44,0.285s,PASSED
+"BN.verifyMessage(""success"", ""Order cancelled"")",Chrome 158.0.8127.107,,,04-12-2026 17:19:44,04-12-2026 17:19:46,1.860s,PASSED
+"BN.verifyCount("".order-cancel"", 0)",Chrome 158.0.8127.107,,,04-12-2026 17:19:46,04-12-2026 17:19:48,2.011s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:19:48,04-12-2026 17:19:48,0.274s,PASSED
+,,,,,,,
+Test Cases/S4/Checkout/S4-KAT-20,Chrome 158.0.8127.107,"EP - A paid order has no Cancel button, a pending one has","S4, Checkout, EP",04-12-2026 17:19:48,04-12-2026 17:19:56,7.458s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:19:48,04-12-2026 17:19:48,0.164s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:19:48,04-12-2026 17:19:49,0.791s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:19:49,04-12-2026 17:19:49,0.027s,PASSED
+"BN.loginAs(""sara@booknest.test"", ""Sara1234"")",Chrome 158.0.8127.107,,,04-12-2026 17:19:49,04-12-2026 17:19:52,3.114s,PASSED
+"BN.openPage(""orders.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:19:52,04-12-2026 17:19:53,0.808s,PASSED
+"BN.verifyCount(""[data-order-id='c00000000000000000000002'] .order-cancel"", 0)",Chrome 158.0.8127.107,,,04-12-2026 17:19:53,04-12-2026 17:19:55,2.045s,PASSED
+"BN.verifyCount(""[data-order-id='c00000000000000000000001'] .order-cancel"", 1)",Chrome 158.0.8127.107,,,04-12-2026 17:19:55,04-12-2026 17:19:55,0.222s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:19:55,04-12-2026 17:19:56,0.243s,PASSED

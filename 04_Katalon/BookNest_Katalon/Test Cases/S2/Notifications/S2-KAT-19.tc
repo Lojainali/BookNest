@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>BVA - User with a single notification sees 1 of 1</description>
+   <name>S2-KAT-19</name>
+   <tag>S2, Notifications, BVA</tag>
+   <comment>Expected: #notif-shown shows &quot;Showing 1 of 1&quot;; #notif-unread shows &quot;1 unread&quot;</comment>
+   <testCaseGuid>0ded8d8b-4dd5-447c-9592-355f4a80ae8c</testCaseGuid>
+</TestCaseEntity>

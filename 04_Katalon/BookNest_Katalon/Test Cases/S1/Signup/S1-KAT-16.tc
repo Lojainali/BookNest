@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>BVA - Password of 7 characters is rejected (minimum - 1)</description>
+   <name>S1-KAT-16</name>
+   <tag>S1, Signup, BVA</tag>
+   <comment>Expected: error message &quot;Password must be 8-20 characters&quot;</comment>
+   <testCaseGuid>9366f193-052b-4f43-aa5f-0ce05df50b88</testCaseGuid>
+</TestCaseEntity>

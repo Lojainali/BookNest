@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>BVA - Login with a 9-character password (minimum + 1)</description>
+   <name>S1-KAT-01</name>
+   <tag>S1, Login, BVA</tag>
+   <comment>Expected: goes to index.html; success message &quot;Login successful&quot;; #nav-user shows &quot;Hi, Admin User&quot;</comment>
+   <testCaseGuid>b4751bd4-38a3-4949-903e-5d5458892c0e</testCaseGuid>
+</TestCaseEntity>

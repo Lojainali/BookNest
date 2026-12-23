@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - Bio counter updates while typing (25 characters)</description>
+   <name>S2-KAT-10</name>
+   <tag>S2, User profile, EP</tag>
+   <comment>Expected: #bio-counter shows &quot;25/150&quot;</comment>
+   <testCaseGuid>4c0f2f73-ed08-4066-aafa-2e8b6a905949</testCaseGuid>
+</TestCaseEntity>

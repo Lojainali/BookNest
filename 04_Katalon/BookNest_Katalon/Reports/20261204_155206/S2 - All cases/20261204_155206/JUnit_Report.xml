@@ -1,0 +1,1394 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="S2 - All cases" time="152.713" tests="20" passed="20" failures="0" errors="0" incompleted="0" skipped="0">
+   <testsuite name="S2 - All cases" tests="20" passed="20" failures="0" errors="0" incompleted="0" skipped="0" time="152.713" timestamp="2026-12-04T13:52:10.863Z" hostname="Khaled - DESKTOP-61MCMK3" id="Test Suites/S2 - All cases" status="PASSED">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="D:\\UserFolders\\Documents\\BookNest_Katalon\\Reports\\20261204_155206\\S2 - All cases\\20261204_155206"/>
+         <property name="logFiles" value="D:\\UserFolders\\Documents\\BookNest_Katalon\\Reports\\20261204_155206\\S2 - All cases\\20261204_155206\\console0.log, D:\\UserFolders\\Documents\\BookNest_Katalon\\Reports\\20261204_155206\\S2 - All cases\\20261204_155206\\execution0.log"/>
+         <property name="attachments" value=""/>
+         <property name="executionBindingVariables" value="[]"/>
+         <property name="hostName" value="Khaled - DESKTOP-61MCMK3"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="11.7.0"/>
+         <property name="browser" value="Chrome 158.0.8127.107"/>
+         <property name="userFullName" value="Eslam Mohamed Mahmoud Abdelghany Mohamed"/>
+         <property name="hostAddress" value="10.138.204.25"/>
+         <property name="sessionId" value="c5912bca8fd14d92f2c0319c6a98ac93"/>
+         <property name="projectName" value="BookNest_Katalon"/>
+         <property name="seleniumVersion" value="4.46.0"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 11"/>
+      </properties>
+      <testcase name="Test Cases/S2/User profile/S2-KAT-01" time="10.497" classname="Test Cases/S2/User profile/S2-KAT-01" status="PASSED" tag="S2, User profile, BVA">
+         <system-out><![CDATA[04-12-2026T15:52:10 - [TEST_CASE][PASSED] - Test Cases/S2/User profile/S2-KAT-01: Test Cases/S2/User profile/S2-KAT-01
+
+04-12-2026T15:52:11 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T15:52:11 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T15:52:11 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T15:52:11 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T15:52:11 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T15:52:11 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T15:52:11 - [MESSAGE][WARNING] - The "Wait for network requests to finish" option is deprecated and can slow down execution. Smart Wait already waits for the target element to be ready.
+
+04-12-2026T15:52:11 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T15:52:13 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T15:52:13 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T15:52:13 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T15:52:13 - [TEST_STEP][PASSED] - BN.loginAs("sara@booknest.test", "Sara1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:52:13 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T15:52:14 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:52:14 - [MESSAGE][PASSED] - Text 'sara@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T15:52:15 - [MESSAGE][PASSED] - Text 'Sara1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T15:52:15 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T15:52:16 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:52:16 - [TEST_STEP][PASSED] - BN.openPage("profile.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:52:16 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/profile.html' successfully
+
+04-12-2026T15:52:17 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:52:17 - [TEST_STEP][PASSED] - setText(findTestObject("Profile/profile-name"), "Sara Ahmed"): Text 'Sara Ahmed' is set on object 'Object Repository/Profile/profile-name'
+
+04-12-2026T15:52:18 - [MESSAGE][PASSED] - Text 'Sara Ahmed' is set on object 'Object Repository/Profile/profile-name'
+
+04-12-2026T15:52:18 - [TEST_STEP][PASSED] - setText(findTestObject("Profile/profile-phone"), "01012345678"): Text '01012345678' is set on object 'Object Repository/Profile/profile-phone'
+
+04-12-2026T15:52:18 - [MESSAGE][PASSED] - Text '01012345678' is set on object 'Object Repository/Profile/profile-phone'
+
+04-12-2026T15:52:18 - [TEST_STEP][PASSED] - setText(findTestObject("Profile/profile-bio"), ""): Text '' is set on object 'Object Repository/Profile/profile-bio'
+
+04-12-2026T15:52:19 - [MESSAGE][PASSED] - Text '' is set on object 'Object Repository/Profile/profile-bio'
+
+04-12-2026T15:52:19 - [TEST_STEP][PASSED] - click(findTestObject("Profile/profile-submit")): Object: 'Object Repository/Profile/profile-submit' is clicked on
+
+04-12-2026T15:52:19 - [MESSAGE][PASSED] - Object: 'Object Repository/Profile/profile-submit' is clicked on
+
+04-12-2026T15:52:19 - [TEST_STEP][PASSED] - BN.verifyMessage("success", "Profile updated successfully"): Message is correct: Profile updated successfully
+
+04-12-2026T15:52:20 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'success'
+
+04-12-2026T15:52:20 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Profile updated successfully'
+
+04-12-2026T15:52:20 - [MESSAGE][PASSED] - Message is correct: Profile updated successfully
+
+04-12-2026T15:52:20 - [TEST_STEP][PASSED] - BN.verifyTextContains(findTestObject("Profile/bio-counter"), "0/150"): Text is correct: 0/150
+
+04-12-2026T15:52:21 - [MESSAGE][PASSED] - Text of object 'Object Repository/Profile/bio-counter' is: '0/150'
+
+04-12-2026T15:52:21 - [MESSAGE][PASSED] - Text is correct: 0/150
+
+04-12-2026T15:52:21 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T15:52:21 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S2/User profile/S2-KAT-02" time="8.621" classname="Test Cases/S2/User profile/S2-KAT-02" status="PASSED" tag="S2, User profile, BVA">
+         <system-out><![CDATA[04-12-2026T15:52:21 - [TEST_CASE][PASSED] - Test Cases/S2/User profile/S2-KAT-02: Test Cases/S2/User profile/S2-KAT-02
+
+04-12-2026T15:52:21 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T15:52:21 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T15:52:21 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T15:52:21 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T15:52:21 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T15:52:21 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T15:52:21 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T15:52:22 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T15:52:22 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T15:52:22 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T15:52:22 - [TEST_STEP][PASSED] - BN.loginAs("sara@booknest.test", "Sara1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:52:22 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T15:52:23 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:52:24 - [MESSAGE][PASSED] - Text 'sara@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T15:52:24 - [MESSAGE][PASSED] - Text 'Sara1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T15:52:24 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T15:52:25 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:52:25 - [TEST_STEP][PASSED] - BN.openPage("profile.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:52:25 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/profile.html' successfully
+
+04-12-2026T15:52:26 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:52:26 - [TEST_STEP][PASSED] - setText(findTestObject("Profile/profile-name"), "Sara Ahmed"): Text 'Sara Ahmed' is set on object 'Object Repository/Profile/profile-name'
+
+04-12-2026T15:52:26 - [MESSAGE][PASSED] - Text 'Sara Ahmed' is set on object 'Object Repository/Profile/profile-name'
+
+04-12-2026T15:52:26 - [TEST_STEP][PASSED] - setText(findTestObject("Profile/profile-phone"), "01012345678"): Text '01012345678' is set on object 'Object Repository/Profile/profile-phone'
+
+04-12-2026T15:52:27 - [MESSAGE][PASSED] - Text '01012345678' is set on object 'Object Repository/Profile/profile-phone'
+
+04-12-2026T15:52:27 - [TEST_STEP][PASSED] - setText(findTestObject("Profile/profile-bio"), "B" * 149): Text 'BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB' is set on object 'Object Repository/Profile/profile-bio'
+
+04-12-2026T15:52:28 - [MESSAGE][PASSED] - Text 'BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB' is set on object 'Object Repository/Profile/profile-bio'
+
+04-12-2026T15:52:28 - [TEST_STEP][PASSED] - click(findTestObject("Profile/profile-submit")): Object: 'Object Repository/Profile/profile-submit' is clicked on
+
+04-12-2026T15:52:28 - [MESSAGE][PASSED] - Object: 'Object Repository/Profile/profile-submit' is clicked on
+
+04-12-2026T15:52:28 - [TEST_STEP][PASSED] - BN.verifyMessage("success", "Profile updated successfully"): Message is correct: Profile updated successfully
+
+04-12-2026T15:52:28 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'success'
+
+04-12-2026T15:52:29 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Profile updated successfully'
+
+04-12-2026T15:52:29 - [MESSAGE][PASSED] - Message is correct: Profile updated successfully
+
+04-12-2026T15:52:29 - [TEST_STEP][PASSED] - BN.verifyTextContains(findTestObject("Profile/bio-counter"), "149/150"): Text is correct: 149/150
+
+04-12-2026T15:52:29 - [MESSAGE][PASSED] - Text of object 'Object Repository/Profile/bio-counter' is: '149/150'
+
+04-12-2026T15:52:29 - [MESSAGE][PASSED] - Text is correct: 149/150
+
+04-12-2026T15:52:29 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T15:52:30 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S2/User profile/S2-KAT-03" time="8.54" classname="Test Cases/S2/User profile/S2-KAT-03" status="PASSED" tag="S2, User profile, BVA">
+         <system-out><![CDATA[04-12-2026T15:52:30 - [TEST_CASE][PASSED] - Test Cases/S2/User profile/S2-KAT-03: Test Cases/S2/User profile/S2-KAT-03
+
+04-12-2026T15:52:30 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T15:52:30 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T15:52:30 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T15:52:30 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T15:52:30 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T15:52:30 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T15:52:30 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T15:52:31 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T15:52:31 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T15:52:31 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T15:52:31 - [TEST_STEP][PASSED] - BN.loginAs("sara@booknest.test", "Sara1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:52:31 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T15:52:31 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:52:32 - [MESSAGE][PASSED] - Text 'sara@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T15:52:33 - [MESSAGE][PASSED] - Text 'Sara1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T15:52:33 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T15:52:34 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:52:34 - [TEST_STEP][PASSED] - BN.openPage("profile.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:52:34 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/profile.html' successfully
+
+04-12-2026T15:52:35 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:52:35 - [TEST_STEP][PASSED] - setText(findTestObject("Profile/profile-name"), "Sara Ahmed"): Text 'Sara Ahmed' is set on object 'Object Repository/Profile/profile-name'
+
+04-12-2026T15:52:35 - [MESSAGE][PASSED] - Text 'Sara Ahmed' is set on object 'Object Repository/Profile/profile-name'
+
+04-12-2026T15:52:35 - [TEST_STEP][PASSED] - setText(findTestObject("Profile/profile-phone"), "01098765432"): Text '01098765432' is set on object 'Object Repository/Profile/profile-phone'
+
+04-12-2026T15:52:36 - [MESSAGE][PASSED] - Text '01098765432' is set on object 'Object Repository/Profile/profile-phone'
+
+04-12-2026T15:52:36 - [TEST_STEP][PASSED] - setText(findTestObject("Profile/profile-bio"), "I love programming books."): Text 'I love programming books.' is set on object 'Object Repository/Profile/profile-bio'
+
+04-12-2026T15:52:36 - [MESSAGE][PASSED] - Text 'I love programming books.' is set on object 'Object Repository/Profile/profile-bio'
+
+04-12-2026T15:52:36 - [TEST_STEP][PASSED] - click(findTestObject("Profile/profile-submit")): Object: 'Object Repository/Profile/profile-submit' is clicked on
+
+04-12-2026T15:52:37 - [MESSAGE][PASSED] - Object: 'Object Repository/Profile/profile-submit' is clicked on
+
+04-12-2026T15:52:37 - [TEST_STEP][PASSED] - BN.verifyMessage("success", "Profile updated successfully"): Message is correct: Profile updated successfully
+
+04-12-2026T15:52:37 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'success'
+
+04-12-2026T15:52:38 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Profile updated successfully'
+
+04-12-2026T15:52:38 - [MESSAGE][PASSED] - Message is correct: Profile updated successfully
+
+04-12-2026T15:52:38 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T15:52:38 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S2/User profile/S2-KAT-04" time="8.526" classname="Test Cases/S2/User profile/S2-KAT-04" status="PASSED" tag="S2, User profile, EP">
+         <system-out><![CDATA[04-12-2026T15:52:38 - [TEST_CASE][PASSED] - Test Cases/S2/User profile/S2-KAT-04: Test Cases/S2/User profile/S2-KAT-04
+
+04-12-2026T15:52:38 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T15:52:38 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T15:52:38 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T15:52:38 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T15:52:38 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T15:52:38 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T15:52:38 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T15:52:39 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T15:52:39 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T15:52:39 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T15:52:39 - [TEST_STEP][PASSED] - BN.loginAs("sara@booknest.test", "Sara1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:52:39 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T15:52:40 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:52:41 - [MESSAGE][PASSED] - Text 'sara@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T15:52:41 - [MESSAGE][PASSED] - Text 'Sara1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T15:52:41 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T15:52:42 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:52:42 - [TEST_STEP][PASSED] - BN.openPage("profile.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:52:43 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/profile.html' successfully
+
+04-12-2026T15:52:43 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:52:43 - [TEST_STEP][PASSED] - setText(findTestObject("Profile/profile-name"), "Sara Ahmed"): Text 'Sara Ahmed' is set on object 'Object Repository/Profile/profile-name'
+
+04-12-2026T15:52:44 - [MESSAGE][PASSED] - Text 'Sara Ahmed' is set on object 'Object Repository/Profile/profile-name'
+
+04-12-2026T15:52:44 - [TEST_STEP][PASSED] - setText(findTestObject("Profile/profile-phone"), "01012abc678"): Text '01012abc678' is set on object 'Object Repository/Profile/profile-phone'
+
+04-12-2026T15:52:44 - [MESSAGE][PASSED] - Text '01012abc678' is set on object 'Object Repository/Profile/profile-phone'
+
+04-12-2026T15:52:44 - [TEST_STEP][PASSED] - setText(findTestObject("Profile/profile-bio"), "I love programming books."): Text 'I love programming books.' is set on object 'Object Repository/Profile/profile-bio'
+
+04-12-2026T15:52:45 - [MESSAGE][PASSED] - Text 'I love programming books.' is set on object 'Object Repository/Profile/profile-bio'
+
+04-12-2026T15:52:45 - [TEST_STEP][PASSED] - click(findTestObject("Profile/profile-submit")): Object: 'Object Repository/Profile/profile-submit' is clicked on
+
+04-12-2026T15:52:46 - [MESSAGE][PASSED] - Object: 'Object Repository/Profile/profile-submit' is clicked on
+
+04-12-2026T15:52:46 - [TEST_STEP][PASSED] - BN.verifyMessage("error", "Phone must be 11 digits and start with 01"): Message is correct: Phone must be 11 digits and start with 01
+
+04-12-2026T15:52:46 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'error'
+
+04-12-2026T15:52:46 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Phone must be 11 digits and start with 01'
+
+04-12-2026T15:52:46 - [MESSAGE][PASSED] - Message is correct: Phone must be 11 digits and start with 01
+
+04-12-2026T15:52:46 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T15:52:47 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S2/User profile/S2-KAT-05" time="8.447" classname="Test Cases/S2/User profile/S2-KAT-05" status="PASSED" tag="S2, User profile, EP">
+         <system-out><![CDATA[04-12-2026T15:52:47 - [TEST_CASE][PASSED] - Test Cases/S2/User profile/S2-KAT-05: Test Cases/S2/User profile/S2-KAT-05
+
+04-12-2026T15:52:47 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T15:52:47 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T15:52:47 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T15:52:47 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T15:52:47 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T15:52:47 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T15:52:47 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T15:52:48 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T15:52:48 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T15:52:48 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T15:52:48 - [TEST_STEP][PASSED] - BN.loginAs("sara@booknest.test", "Sara1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:52:48 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T15:52:48 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:52:49 - [MESSAGE][PASSED] - Text 'sara@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T15:52:50 - [MESSAGE][PASSED] - Text 'Sara1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T15:52:50 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T15:52:51 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:52:51 - [TEST_STEP][PASSED] - BN.openPage("profile.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:52:51 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/profile.html' successfully
+
+04-12-2026T15:52:52 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:52:52 - [TEST_STEP][PASSED] - setText(findTestObject("Profile/profile-name"), "Sara Ahmed"): Text 'Sara Ahmed' is set on object 'Object Repository/Profile/profile-name'
+
+04-12-2026T15:52:52 - [MESSAGE][PASSED] - Text 'Sara Ahmed' is set on object 'Object Repository/Profile/profile-name'
+
+04-12-2026T15:52:52 - [TEST_STEP][PASSED] - setText(findTestObject("Profile/profile-phone"), "010 1234 5678"): Text '010 1234 5678' is set on object 'Object Repository/Profile/profile-phone'
+
+04-12-2026T15:52:53 - [MESSAGE][PASSED] - Text '010 1234 5678' is set on object 'Object Repository/Profile/profile-phone'
+
+04-12-2026T15:52:53 - [TEST_STEP][PASSED] - setText(findTestObject("Profile/profile-bio"), "I love programming books."): Text 'I love programming books.' is set on object 'Object Repository/Profile/profile-bio'
+
+04-12-2026T15:52:53 - [MESSAGE][PASSED] - Text 'I love programming books.' is set on object 'Object Repository/Profile/profile-bio'
+
+04-12-2026T15:52:53 - [TEST_STEP][PASSED] - click(findTestObject("Profile/profile-submit")): Object: 'Object Repository/Profile/profile-submit' is clicked on
+
+04-12-2026T15:52:54 - [MESSAGE][PASSED] - Object: 'Object Repository/Profile/profile-submit' is clicked on
+
+04-12-2026T15:52:54 - [TEST_STEP][PASSED] - BN.verifyMessage("error", "Phone must be 11 digits and start with 01"): Message is correct: Phone must be 11 digits and start with 01
+
+04-12-2026T15:52:55 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'error'
+
+04-12-2026T15:52:55 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Phone must be 11 digits and start with 01'
+
+04-12-2026T15:52:55 - [MESSAGE][PASSED] - Message is correct: Phone must be 11 digits and start with 01
+
+04-12-2026T15:52:55 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T15:52:55 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S2/User profile/S2-KAT-06" time="8.889" classname="Test Cases/S2/User profile/S2-KAT-06" status="PASSED" tag="S2, User profile, BVA">
+         <system-out><![CDATA[04-12-2026T15:52:55 - [TEST_CASE][PASSED] - Test Cases/S2/User profile/S2-KAT-06: Test Cases/S2/User profile/S2-KAT-06
+
+04-12-2026T15:52:55 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T15:52:55 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T15:52:55 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T15:52:55 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T15:52:55 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T15:52:55 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T15:52:55 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T15:52:56 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T15:52:56 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T15:52:56 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T15:52:56 - [TEST_STEP][PASSED] - BN.loginAs("sara@booknest.test", "Sara1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:52:56 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T15:52:57 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:52:57 - [MESSAGE][PASSED] - Text 'sara@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T15:52:58 - [MESSAGE][PASSED] - Text 'Sara1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T15:52:58 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T15:52:59 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:52:59 - [TEST_STEP][PASSED] - BN.openPage("profile.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:52:59 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/profile.html' successfully
+
+04-12-2026T15:53:00 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:53:00 - [TEST_STEP][PASSED] - setText(findTestObject("Profile/profile-name"), "Sam"): Text 'Sam' is set on object 'Object Repository/Profile/profile-name'
+
+04-12-2026T15:53:00 - [MESSAGE][PASSED] - Text 'Sam' is set on object 'Object Repository/Profile/profile-name'
+
+04-12-2026T15:53:00 - [TEST_STEP][PASSED] - setText(findTestObject("Profile/profile-phone"), "01012345678"): Text '01012345678' is set on object 'Object Repository/Profile/profile-phone'
+
+04-12-2026T15:53:01 - [MESSAGE][PASSED] - Text '01012345678' is set on object 'Object Repository/Profile/profile-phone'
+
+04-12-2026T15:53:01 - [TEST_STEP][PASSED] - setText(findTestObject("Profile/profile-bio"), "I love programming books."): Text 'I love programming books.' is set on object 'Object Repository/Profile/profile-bio'
+
+04-12-2026T15:53:01 - [MESSAGE][PASSED] - Text 'I love programming books.' is set on object 'Object Repository/Profile/profile-bio'
+
+04-12-2026T15:53:01 - [TEST_STEP][PASSED] - click(findTestObject("Profile/profile-submit")): Object: 'Object Repository/Profile/profile-submit' is clicked on
+
+04-12-2026T15:53:02 - [MESSAGE][PASSED] - Object: 'Object Repository/Profile/profile-submit' is clicked on
+
+04-12-2026T15:53:02 - [TEST_STEP][PASSED] - BN.verifyMessage("success", "Profile updated successfully"): Message is correct: Profile updated successfully
+
+04-12-2026T15:53:02 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: ''
+
+04-12-2026T15:53:03 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Profile updated successfully'
+
+04-12-2026T15:53:03 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'success'
+
+04-12-2026T15:53:04 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Profile updated successfully'
+
+04-12-2026T15:53:04 - [MESSAGE][PASSED] - Message is correct: Profile updated successfully
+
+04-12-2026T15:53:04 - [TEST_STEP][PASSED] - BN.verifyTextContains(findTestObject("Common/nav-user"), "Hi, Sam"): Text is correct: Hi, Sam
+
+04-12-2026T15:53:04 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/nav-user' is: 'Hi, Sam'
+
+04-12-2026T15:53:04 - [MESSAGE][PASSED] - Text is correct: Hi, Sam
+
+04-12-2026T15:53:04 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T15:53:04 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S2/User profile/S2-KAT-07" time="8.538" classname="Test Cases/S2/User profile/S2-KAT-07" status="PASSED" tag="S2, User profile, BVA">
+         <system-out><![CDATA[04-12-2026T15:53:04 - [TEST_CASE][PASSED] - Test Cases/S2/User profile/S2-KAT-07: Test Cases/S2/User profile/S2-KAT-07
+
+04-12-2026T15:53:04 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T15:53:04 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T15:53:04 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T15:53:04 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T15:53:04 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T15:53:04 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T15:53:04 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T15:53:05 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T15:53:05 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T15:53:05 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T15:53:05 - [TEST_STEP][PASSED] - BN.loginAs("sara@booknest.test", "Sara1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:53:05 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T15:53:06 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:53:06 - [MESSAGE][PASSED] - Text 'sara@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T15:53:07 - [MESSAGE][PASSED] - Text 'Sara1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T15:53:07 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T15:53:08 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:53:08 - [TEST_STEP][PASSED] - BN.openPage("profile.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:53:08 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/profile.html' successfully
+
+04-12-2026T15:53:09 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:53:09 - [TEST_STEP][PASSED] - setText(findTestObject("Profile/profile-name"), "Sara Ahmed Mohamed Abdelrahman"): Text 'Sara Ahmed Mohamed Abdelrahman' is set on object 'Object Repository/Profile/profile-name'
+
+04-12-2026T15:53:10 - [MESSAGE][PASSED] - Text 'Sara Ahmed Mohamed Abdelrahman' is set on object 'Object Repository/Profile/profile-name'
+
+04-12-2026T15:53:10 - [TEST_STEP][PASSED] - setText(findTestObject("Profile/profile-phone"), "01012345678"): Text '01012345678' is set on object 'Object Repository/Profile/profile-phone'
+
+04-12-2026T15:53:10 - [MESSAGE][PASSED] - Text '01012345678' is set on object 'Object Repository/Profile/profile-phone'
+
+04-12-2026T15:53:10 - [TEST_STEP][PASSED] - setText(findTestObject("Profile/profile-bio"), "I love programming books."): Text 'I love programming books.' is set on object 'Object Repository/Profile/profile-bio'
+
+04-12-2026T15:53:11 - [MESSAGE][PASSED] - Text 'I love programming books.' is set on object 'Object Repository/Profile/profile-bio'
+
+04-12-2026T15:53:11 - [TEST_STEP][PASSED] - click(findTestObject("Profile/profile-submit")): Object: 'Object Repository/Profile/profile-submit' is clicked on
+
+04-12-2026T15:53:11 - [MESSAGE][PASSED] - Object: 'Object Repository/Profile/profile-submit' is clicked on
+
+04-12-2026T15:53:11 - [TEST_STEP][PASSED] - BN.verifyMessage("success", "Profile updated successfully"): Message is correct: Profile updated successfully
+
+04-12-2026T15:53:12 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'success'
+
+04-12-2026T15:53:12 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Profile updated successfully'
+
+04-12-2026T15:53:12 - [MESSAGE][PASSED] - Message is correct: Profile updated successfully
+
+04-12-2026T15:53:12 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T15:53:13 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S2/User profile/S2-KAT-08" time="8.552" classname="Test Cases/S2/User profile/S2-KAT-08" status="PASSED" tag="S2, User profile, BVA">
+         <system-out><![CDATA[04-12-2026T15:53:13 - [TEST_CASE][PASSED] - Test Cases/S2/User profile/S2-KAT-08: Test Cases/S2/User profile/S2-KAT-08
+
+04-12-2026T15:53:13 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T15:53:13 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T15:53:13 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T15:53:13 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T15:53:13 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T15:53:13 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T15:53:13 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T15:53:14 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T15:53:14 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T15:53:14 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T15:53:14 - [TEST_STEP][PASSED] - BN.loginAs("sara@booknest.test", "Sara1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:53:14 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T15:53:14 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:53:15 - [MESSAGE][PASSED] - Text 'sara@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T15:53:16 - [MESSAGE][PASSED] - Text 'Sara1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T15:53:16 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T15:53:17 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:53:17 - [TEST_STEP][PASSED] - BN.openPage("profile.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:53:17 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/profile.html' successfully
+
+04-12-2026T15:53:18 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:53:18 - [TEST_STEP][PASSED] - setText(findTestObject("Profile/profile-name"), "Sara Ahmed Mohamed Abdelrahmann"): Text 'Sara Ahmed Mohamed Abdelrahmann' is set on object 'Object Repository/Profile/profile-name'
+
+04-12-2026T15:53:18 - [MESSAGE][PASSED] - Text 'Sara Ahmed Mohamed Abdelrahmann' is set on object 'Object Repository/Profile/profile-name'
+
+04-12-2026T15:53:18 - [TEST_STEP][PASSED] - setText(findTestObject("Profile/profile-phone"), "01012345678"): Text '01012345678' is set on object 'Object Repository/Profile/profile-phone'
+
+04-12-2026T15:53:19 - [MESSAGE][PASSED] - Text '01012345678' is set on object 'Object Repository/Profile/profile-phone'
+
+04-12-2026T15:53:19 - [TEST_STEP][PASSED] - setText(findTestObject("Profile/profile-bio"), "I love programming books."): Text 'I love programming books.' is set on object 'Object Repository/Profile/profile-bio'
+
+04-12-2026T15:53:19 - [MESSAGE][PASSED] - Text 'I love programming books.' is set on object 'Object Repository/Profile/profile-bio'
+
+04-12-2026T15:53:19 - [TEST_STEP][PASSED] - click(findTestObject("Profile/profile-submit")): Object: 'Object Repository/Profile/profile-submit' is clicked on
+
+04-12-2026T15:53:20 - [MESSAGE][PASSED] - Object: 'Object Repository/Profile/profile-submit' is clicked on
+
+04-12-2026T15:53:20 - [TEST_STEP][PASSED] - BN.verifyMessage("error", "Name must be 3-30 characters"): Message is correct: Name must be 3-30 characters
+
+04-12-2026T15:53:21 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'error'
+
+04-12-2026T15:53:21 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Name must be 3-30 characters'
+
+04-12-2026T15:53:21 - [MESSAGE][PASSED] - Message is correct: Name must be 3-30 characters
+
+04-12-2026T15:53:21 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T15:53:21 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S2/User profile/S2-KAT-09" time="8.501" classname="Test Cases/S2/User profile/S2-KAT-09" status="PASSED" tag="S2, User profile, EP">
+         <system-out><![CDATA[04-12-2026T15:53:21 - [TEST_CASE][PASSED] - Test Cases/S2/User profile/S2-KAT-09: Test Cases/S2/User profile/S2-KAT-09
+
+04-12-2026T15:53:21 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T15:53:21 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T15:53:21 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T15:53:21 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T15:53:21 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T15:53:21 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T15:53:21 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T15:53:22 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T15:53:22 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T15:53:22 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T15:53:22 - [TEST_STEP][PASSED] - BN.loginAs("sara@booknest.test", "Sara1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:53:22 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T15:53:23 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:53:23 - [MESSAGE][PASSED] - Text 'sara@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T15:53:24 - [MESSAGE][PASSED] - Text 'Sara1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T15:53:24 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T15:53:25 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:53:25 - [TEST_STEP][PASSED] - BN.openPage("profile.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:53:25 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/profile.html' successfully
+
+04-12-2026T15:53:26 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:53:26 - [TEST_STEP][PASSED] - setText(findTestObject("Profile/profile-name"), ""): Text '' is set on object 'Object Repository/Profile/profile-name'
+
+04-12-2026T15:53:27 - [MESSAGE][PASSED] - Text '' is set on object 'Object Repository/Profile/profile-name'
+
+04-12-2026T15:53:27 - [TEST_STEP][PASSED] - setText(findTestObject("Profile/profile-phone"), "01012345678"): Text '01012345678' is set on object 'Object Repository/Profile/profile-phone'
+
+04-12-2026T15:53:27 - [MESSAGE][PASSED] - Text '01012345678' is set on object 'Object Repository/Profile/profile-phone'
+
+04-12-2026T15:53:27 - [TEST_STEP][PASSED] - setText(findTestObject("Profile/profile-bio"), "I love programming books."): Text 'I love programming books.' is set on object 'Object Repository/Profile/profile-bio'
+
+04-12-2026T15:53:28 - [MESSAGE][PASSED] - Text 'I love programming books.' is set on object 'Object Repository/Profile/profile-bio'
+
+04-12-2026T15:53:28 - [TEST_STEP][PASSED] - click(findTestObject("Profile/profile-submit")): Object: 'Object Repository/Profile/profile-submit' is clicked on
+
+04-12-2026T15:53:28 - [MESSAGE][PASSED] - Object: 'Object Repository/Profile/profile-submit' is clicked on
+
+04-12-2026T15:53:28 - [TEST_STEP][PASSED] - BN.verifyMessage("error", "Name must be 3-30 characters"): Message is correct: Name must be 3-30 characters
+
+04-12-2026T15:53:29 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'error'
+
+04-12-2026T15:53:29 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Name must be 3-30 characters'
+
+04-12-2026T15:53:29 - [MESSAGE][PASSED] - Message is correct: Name must be 3-30 characters
+
+04-12-2026T15:53:29 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T15:53:30 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S2/User profile/S2-KAT-10" time="6.213" classname="Test Cases/S2/User profile/S2-KAT-10" status="PASSED" tag="S2, User profile, EP">
+         <system-out><![CDATA[04-12-2026T15:53:30 - [TEST_CASE][PASSED] - Test Cases/S2/User profile/S2-KAT-10: Test Cases/S2/User profile/S2-KAT-10
+
+04-12-2026T15:53:30 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T15:53:30 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T15:53:30 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T15:53:30 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T15:53:30 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T15:53:30 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T15:53:30 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T15:53:31 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T15:53:31 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T15:53:31 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T15:53:31 - [TEST_STEP][PASSED] - BN.loginAs("sara@booknest.test", "Sara1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:53:31 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T15:53:31 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:53:32 - [MESSAGE][PASSED] - Text 'sara@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T15:53:33 - [MESSAGE][PASSED] - Text 'Sara1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T15:53:33 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T15:53:34 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:53:34 - [TEST_STEP][PASSED] - BN.openPage("profile.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:53:34 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/profile.html' successfully
+
+04-12-2026T15:53:35 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:53:35 - [TEST_STEP][PASSED] - setText(findTestObject("Profile/profile-bio"), "I enjoy history books too"): Text 'I enjoy history books too' is set on object 'Object Repository/Profile/profile-bio'
+
+04-12-2026T15:53:35 - [MESSAGE][PASSED] - Text 'I enjoy history books too' is set on object 'Object Repository/Profile/profile-bio'
+
+04-12-2026T15:53:35 - [TEST_STEP][PASSED] - BN.verifyTextContains(findTestObject("Profile/bio-counter"), "25/150"): Text is correct: 25/150
+
+04-12-2026T15:53:36 - [MESSAGE][PASSED] - Text of object 'Object Repository/Profile/bio-counter' is: '25/150'
+
+04-12-2026T15:53:36 - [MESSAGE][PASSED] - Text is correct: 25/150
+
+04-12-2026T15:53:36 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T15:53:36 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S2/Notifications/S2-KAT-11" time="6.605" classname="Test Cases/S2/Notifications/S2-KAT-11" status="PASSED" tag="S2, Notifications, BVA">
+         <system-out><![CDATA[04-12-2026T15:53:36 - [TEST_CASE][PASSED] - Test Cases/S2/Notifications/S2-KAT-11: Test Cases/S2/Notifications/S2-KAT-11
+
+04-12-2026T15:53:36 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T15:53:36 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T15:53:36 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T15:53:36 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T15:53:36 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T15:53:36 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T15:53:36 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T15:53:37 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T15:53:37 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T15:53:37 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T15:53:37 - [TEST_STEP][PASSED] - BN.loginAs("notify@booknest.test", "Notify123"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:53:37 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T15:53:38 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:53:38 - [MESSAGE][PASSED] - Text 'notify@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T15:53:39 - [MESSAGE][PASSED] - Text 'Notify123' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T15:53:39 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T15:53:40 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:53:40 - [TEST_STEP][PASSED] - BN.openPage("notifications.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:53:40 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/notifications.html' successfully
+
+04-12-2026T15:53:41 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:53:41 - [TEST_STEP][PASSED] - setText(findTestObject("Notifications/notif-limit"), "2"): Text '2' is set on object 'Object Repository/Notifications/notif-limit'
+
+04-12-2026T15:53:42 - [MESSAGE][PASSED] - Text '2' is set on object 'Object Repository/Notifications/notif-limit'
+
+04-12-2026T15:53:42 - [TEST_STEP][PASSED] - click(findTestObject("Notifications/notif-load")): Object: 'Object Repository/Notifications/notif-load' is clicked on
+
+04-12-2026T15:53:42 - [MESSAGE][PASSED] - Object: 'Object Repository/Notifications/notif-load' is clicked on
+
+04-12-2026T15:53:42 - [TEST_STEP][PASSED] - BN.verifyTextContains(findTestObject("Notifications/notif-shown"), "Showing 2 of 55"): Text is correct: Showing 2 of 55
+
+04-12-2026T15:53:42 - [MESSAGE][PASSED] - Text of object 'Object Repository/Notifications/notif-shown' is: 'Showing 2 of 55'
+
+04-12-2026T15:53:42 - [MESSAGE][PASSED] - Text is correct: Showing 2 of 55
+
+04-12-2026T15:53:42 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T15:53:42 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S2/Notifications/S2-KAT-12" time="6.679" classname="Test Cases/S2/Notifications/S2-KAT-12" status="PASSED" tag="S2, Notifications, BVA">
+         <system-out><![CDATA[04-12-2026T15:53:42 - [TEST_CASE][PASSED] - Test Cases/S2/Notifications/S2-KAT-12: Test Cases/S2/Notifications/S2-KAT-12
+
+04-12-2026T15:53:43 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T15:53:43 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T15:53:43 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T15:53:43 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T15:53:43 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T15:53:43 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T15:53:43 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T15:53:44 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T15:53:44 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T15:53:44 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T15:53:44 - [TEST_STEP][PASSED] - BN.loginAs("notify@booknest.test", "Notify123"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:53:44 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T15:53:44 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:53:45 - [MESSAGE][PASSED] - Text 'notify@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T15:53:45 - [MESSAGE][PASSED] - Text 'Notify123' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T15:53:46 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T15:53:47 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:53:47 - [TEST_STEP][PASSED] - BN.openPage("notifications.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:53:47 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/notifications.html' successfully
+
+04-12-2026T15:53:48 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:53:48 - [TEST_STEP][PASSED] - setText(findTestObject("Notifications/notif-limit"), "49"): Text '49' is set on object 'Object Repository/Notifications/notif-limit'
+
+04-12-2026T15:53:48 - [MESSAGE][PASSED] - Text '49' is set on object 'Object Repository/Notifications/notif-limit'
+
+04-12-2026T15:53:48 - [TEST_STEP][PASSED] - click(findTestObject("Notifications/notif-load")): Object: 'Object Repository/Notifications/notif-load' is clicked on
+
+04-12-2026T15:53:49 - [MESSAGE][PASSED] - Object: 'Object Repository/Notifications/notif-load' is clicked on
+
+04-12-2026T15:53:49 - [TEST_STEP][PASSED] - BN.verifyTextContains(findTestObject("Notifications/notif-shown"), "Showing 49 of 55"): Text is correct: Showing 49 of 55
+
+04-12-2026T15:53:49 - [MESSAGE][PASSED] - Text of object 'Object Repository/Notifications/notif-shown' is: 'Showing 49 of 55'
+
+04-12-2026T15:53:49 - [MESSAGE][PASSED] - Text is correct: Showing 49 of 55
+
+04-12-2026T15:53:49 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T15:53:49 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S2/Notifications/S2-KAT-13" time="7.25" classname="Test Cases/S2/Notifications/S2-KAT-13" status="PASSED" tag="S2, Notifications, EP">
+         <system-out><![CDATA[04-12-2026T15:53:49 - [TEST_CASE][PASSED] - Test Cases/S2/Notifications/S2-KAT-13: Test Cases/S2/Notifications/S2-KAT-13
+
+04-12-2026T15:53:49 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T15:53:49 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T15:53:49 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T15:53:49 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T15:53:49 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T15:53:49 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T15:53:49 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T15:53:50 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T15:53:50 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T15:53:50 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T15:53:50 - [TEST_STEP][PASSED] - BN.loginAs("notify@booknest.test", "Notify123"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:53:50 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T15:53:51 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:53:52 - [MESSAGE][PASSED] - Text 'notify@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T15:53:52 - [MESSAGE][PASSED] - Text 'Notify123' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T15:53:52 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T15:53:53 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:53:53 - [TEST_STEP][PASSED] - BN.openPage("notifications.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:53:53 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/notifications.html' successfully
+
+04-12-2026T15:53:54 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:53:54 - [TEST_STEP][PASSED] - setText(findTestObject("Notifications/notif-limit"), "5.5"): Text '5.5' is set on object 'Object Repository/Notifications/notif-limit'
+
+04-12-2026T15:53:55 - [MESSAGE][PASSED] - Text '5.5' is set on object 'Object Repository/Notifications/notif-limit'
+
+04-12-2026T15:53:55 - [TEST_STEP][PASSED] - click(findTestObject("Notifications/notif-load")): Object: 'Object Repository/Notifications/notif-load' is clicked on
+
+04-12-2026T15:53:55 - [MESSAGE][PASSED] - Object: 'Object Repository/Notifications/notif-load' is clicked on
+
+04-12-2026T15:53:55 - [TEST_STEP][PASSED] - BN.verifyMessage("error", "Limit must be a whole number between 1 and 50"): Message is correct: Limit must be a whole number between 1 and 50
+
+04-12-2026T15:53:56 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'error'
+
+04-12-2026T15:53:56 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Limit must be a whole number between 1 and 50'
+
+04-12-2026T15:53:56 - [MESSAGE][PASSED] - Message is correct: Limit must be a whole number between 1 and 50
+
+04-12-2026T15:53:56 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T15:53:56 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S2/Notifications/S2-KAT-14" time="7.121" classname="Test Cases/S2/Notifications/S2-KAT-14" status="PASSED" tag="S2, Notifications, EP">
+         <system-out><![CDATA[04-12-2026T15:53:56 - [TEST_CASE][PASSED] - Test Cases/S2/Notifications/S2-KAT-14: Test Cases/S2/Notifications/S2-KAT-14
+
+04-12-2026T15:53:56 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T15:53:57 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T15:53:57 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T15:53:57 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T15:53:57 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T15:53:57 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T15:53:57 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T15:53:57 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T15:53:57 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T15:53:58 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T15:53:58 - [TEST_STEP][PASSED] - BN.loginAs("notify@booknest.test", "Notify123"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:53:58 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T15:53:58 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:53:59 - [MESSAGE][PASSED] - Text 'notify@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T15:53:59 - [MESSAGE][PASSED] - Text 'Notify123' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T15:54:00 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T15:54:01 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:54:01 - [TEST_STEP][PASSED] - BN.openPage("notifications.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:54:01 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/notifications.html' successfully
+
+04-12-2026T15:54:01 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:54:01 - [TEST_STEP][PASSED] - setText(findTestObject("Notifications/notif-limit"), ""): Text '' is set on object 'Object Repository/Notifications/notif-limit'
+
+04-12-2026T15:54:02 - [MESSAGE][PASSED] - Text '' is set on object 'Object Repository/Notifications/notif-limit'
+
+04-12-2026T15:54:02 - [TEST_STEP][PASSED] - click(findTestObject("Notifications/notif-load")): Object: 'Object Repository/Notifications/notif-load' is clicked on
+
+04-12-2026T15:54:02 - [MESSAGE][PASSED] - Object: 'Object Repository/Notifications/notif-load' is clicked on
+
+04-12-2026T15:54:02 - [TEST_STEP][PASSED] - BN.verifyMessage("error", "Limit must be a whole number between 1 and 50"): Message is correct: Limit must be a whole number between 1 and 50
+
+04-12-2026T15:54:03 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'error'
+
+04-12-2026T15:54:03 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Limit must be a whole number between 1 and 50'
+
+04-12-2026T15:54:03 - [MESSAGE][PASSED] - Message is correct: Limit must be a whole number between 1 and 50
+
+04-12-2026T15:54:03 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T15:54:04 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S2/Notifications/S2-KAT-15" time="7.853" classname="Test Cases/S2/Notifications/S2-KAT-15" status="PASSED" tag="S2, Notifications, EP">
+         <system-out><![CDATA[04-12-2026T15:54:04 - [TEST_CASE][PASSED] - Test Cases/S2/Notifications/S2-KAT-15: Test Cases/S2/Notifications/S2-KAT-15
+
+04-12-2026T15:54:04 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T15:54:04 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T15:54:04 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T15:54:04 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T15:54:04 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T15:54:04 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T15:54:04 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T15:54:05 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T15:54:05 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T15:54:05 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T15:54:05 - [TEST_STEP][PASSED] - BN.loginAs("notify@booknest.test", "Notify123"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:54:05 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T15:54:05 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:54:06 - [MESSAGE][PASSED] - Text 'notify@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T15:54:06 - [MESSAGE][PASSED] - Text 'Notify123' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T15:54:07 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T15:54:08 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:54:08 - [TEST_STEP][PASSED] - BN.openPage("notifications.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:54:08 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/notifications.html' successfully
+
+04-12-2026T15:54:09 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:54:09 - [TEST_STEP][PASSED] - setText(findTestObject("Notifications/notif-limit"), "-1"): Text '-1' is set on object 'Object Repository/Notifications/notif-limit'
+
+04-12-2026T15:54:09 - [MESSAGE][PASSED] - Text '-1' is set on object 'Object Repository/Notifications/notif-limit'
+
+04-12-2026T15:54:09 - [TEST_STEP][PASSED] - click(findTestObject("Notifications/notif-load")): Object: 'Object Repository/Notifications/notif-load' is clicked on
+
+04-12-2026T15:54:10 - [MESSAGE][PASSED] - Object: 'Object Repository/Notifications/notif-load' is clicked on
+
+04-12-2026T15:54:10 - [TEST_STEP][PASSED] - BN.verifyMessage("error", "Limit must be a whole number between 1 and 50"): Message is correct: Limit must be a whole number between 1 and 50
+
+04-12-2026T15:54:10 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: ''
+
+04-12-2026T15:54:10 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Limit must be a whole number between 1 and 50'
+
+04-12-2026T15:54:11 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'error'
+
+04-12-2026T15:54:11 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Limit must be a whole number between 1 and 50'
+
+04-12-2026T15:54:11 - [MESSAGE][PASSED] - Message is correct: Limit must be a whole number between 1 and 50
+
+04-12-2026T15:54:11 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T15:54:11 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S2/Notifications/S2-KAT-16" time="7.943" classname="Test Cases/S2/Notifications/S2-KAT-16" status="PASSED" tag="S2, Notifications, EP">
+         <system-out><![CDATA[04-12-2026T15:54:11 - [TEST_CASE][PASSED] - Test Cases/S2/Notifications/S2-KAT-16: Test Cases/S2/Notifications/S2-KAT-16
+
+04-12-2026T15:54:11 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T15:54:12 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T15:54:12 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T15:54:12 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T15:54:12 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T15:54:12 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T15:54:12 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T15:54:12 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T15:54:12 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T15:54:13 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T15:54:13 - [TEST_STEP][PASSED] - BN.loginAs("notify@booknest.test", "Notify123"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:54:13 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T15:54:13 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:54:14 - [MESSAGE][PASSED] - Text 'notify@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T15:54:14 - [MESSAGE][PASSED] - Text 'Notify123' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T15:54:15 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T15:54:16 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:54:16 - [TEST_STEP][PASSED] - BN.openPage("notifications.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:54:16 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/notifications.html' successfully
+
+04-12-2026T15:54:17 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:54:17 - [TEST_STEP][PASSED] - click(findTestObject("Notifications/first_unread_mark_as_read")): Object: 'Object Repository/Notifications/first_unread_mark_as_read' is clicked on
+
+04-12-2026T15:54:17 - [MESSAGE][PASSED] - Object: 'Object Repository/Notifications/first_unread_mark_as_read' is clicked on
+
+04-12-2026T15:54:17 - [TEST_STEP][PASSED] - BN.verifyMessage("success", "Notification marked as read"): Message is correct: Notification marked as read
+
+04-12-2026T15:54:17 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: ''
+
+04-12-2026T15:54:18 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Notification marked as read'
+
+04-12-2026T15:54:19 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'success'
+
+04-12-2026T15:54:19 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Notification marked as read'
+
+04-12-2026T15:54:19 - [MESSAGE][PASSED] - Message is correct: Notification marked as read
+
+04-12-2026T15:54:19 - [TEST_STEP][PASSED] - BN.verifyTextContains(findTestObject("Notifications/notif-unread"), "49 unread"): Text is correct: 49 unread
+
+04-12-2026T15:54:19 - [MESSAGE][PASSED] - Text of object 'Object Repository/Notifications/notif-unread' is: '49 unread'
+
+04-12-2026T15:54:19 - [MESSAGE][PASSED] - Text is correct: 49 unread
+
+04-12-2026T15:54:19 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T15:54:19 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S2/Notifications/S2-KAT-17" time="7.971" classname="Test Cases/S2/Notifications/S2-KAT-17" status="PASSED" tag="S2, Notifications, EP">
+         <system-out><![CDATA[04-12-2026T15:54:19 - [TEST_CASE][PASSED] - Test Cases/S2/Notifications/S2-KAT-17: Test Cases/S2/Notifications/S2-KAT-17
+
+04-12-2026T15:54:19 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T15:54:20 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T15:54:20 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T15:54:20 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T15:54:20 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T15:54:20 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T15:54:20 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T15:54:20 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T15:54:20 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T15:54:21 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T15:54:21 - [TEST_STEP][PASSED] - BN.loginAs("notify@booknest.test", "Notify123"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:54:21 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T15:54:21 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:54:22 - [MESSAGE][PASSED] - Text 'notify@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T15:54:22 - [MESSAGE][PASSED] - Text 'Notify123' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T15:54:23 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T15:54:24 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:54:24 - [TEST_STEP][PASSED] - BN.openPage("notifications.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:54:24 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/notifications.html' successfully
+
+04-12-2026T15:54:25 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:54:25 - [TEST_STEP][PASSED] - click(findTestObject("Notifications/first_notification_delete")): Object: 'Object Repository/Notifications/first_notification_delete' is clicked on
+
+04-12-2026T15:54:25 - [MESSAGE][PASSED] - Object: 'Object Repository/Notifications/first_notification_delete' is clicked on
+
+04-12-2026T15:54:25 - [TEST_STEP][PASSED] - BN.verifyMessage("success", "Notification deleted"): Message is correct: Notification deleted
+
+04-12-2026T15:54:25 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: ''
+
+04-12-2026T15:54:26 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Notification deleted'
+
+04-12-2026T15:54:27 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'success'
+
+04-12-2026T15:54:27 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Notification deleted'
+
+04-12-2026T15:54:27 - [MESSAGE][PASSED] - Message is correct: Notification deleted
+
+04-12-2026T15:54:27 - [TEST_STEP][PASSED] - BN.verifyTextContains(findTestObject("Notifications/notif-shown"), "Showing 10 of 54"): Text is correct: Showing 10 of 54
+
+04-12-2026T15:54:27 - [MESSAGE][PASSED] - Text of object 'Object Repository/Notifications/notif-shown' is: 'Showing 10 of 54'
+
+04-12-2026T15:54:27 - [MESSAGE][PASSED] - Text is correct: Showing 10 of 54
+
+04-12-2026T15:54:27 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T15:54:27 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S2/Notifications/S2-KAT-18" time="7.515" classname="Test Cases/S2/Notifications/S2-KAT-18" status="PASSED" tag="S2, Notifications, EP">
+         <system-out><![CDATA[04-12-2026T15:54:27 - [TEST_CASE][PASSED] - Test Cases/S2/Notifications/S2-KAT-18: Test Cases/S2/Notifications/S2-KAT-18
+
+04-12-2026T15:54:27 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T15:54:28 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T15:54:28 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T15:54:28 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T15:54:28 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T15:54:28 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T15:54:28 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T15:54:28 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T15:54:28 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T15:54:28 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T15:54:28 - [TEST_STEP][PASSED] - BN.loginAs("notify@booknest.test", "Notify123"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:54:29 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T15:54:29 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:54:30 - [MESSAGE][PASSED] - Text 'notify@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T15:54:30 - [MESSAGE][PASSED] - Text 'Notify123' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T15:54:31 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T15:54:31 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:54:31 - [TEST_STEP][PASSED] - BN.openPage("notifications.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:54:31 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/notifications.html' successfully
+
+04-12-2026T15:54:32 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:54:32 - [TEST_STEP][PASSED] - click(findTestObject("Notifications/notif-read-all")): Object: 'Object Repository/Notifications/notif-read-all' is clicked on
+
+04-12-2026T15:54:32 - [MESSAGE][PASSED] - Object: 'Object Repository/Notifications/notif-read-all' is clicked on
+
+04-12-2026T15:54:32 - [TEST_STEP][PASSED] - BN.verifyMessage("success", "All notifications marked as read (50 updated)"): Message is correct: All notifications marked as read (50 updated)
+
+04-12-2026T15:54:33 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: ''
+
+04-12-2026T15:54:34 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'All notifications marked as read (50 updated)'
+
+04-12-2026T15:54:34 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'success'
+
+04-12-2026T15:54:34 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'All notifications marked as read (50 updated)'
+
+04-12-2026T15:54:34 - [MESSAGE][PASSED] - Message is correct: All notifications marked as read (50 updated)
+
+04-12-2026T15:54:34 - [TEST_STEP][PASSED] - BN.verifyTextContains(findTestObject("Notifications/notif-unread"), "0 unread"): Text is correct: 0 unread
+
+04-12-2026T15:54:35 - [MESSAGE][PASSED] - Text of object 'Object Repository/Notifications/notif-unread' is: '0 unread'
+
+04-12-2026T15:54:35 - [MESSAGE][PASSED] - Text is correct: 0 unread
+
+04-12-2026T15:54:35 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T15:54:35 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S2/Notifications/S2-KAT-19" time="5.916" classname="Test Cases/S2/Notifications/S2-KAT-19" status="PASSED" tag="S2, Notifications, BVA">
+         <system-out><![CDATA[04-12-2026T15:54:35 - [TEST_CASE][PASSED] - Test Cases/S2/Notifications/S2-KAT-19: Test Cases/S2/Notifications/S2-KAT-19
+
+04-12-2026T15:54:35 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T15:54:35 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T15:54:35 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T15:54:35 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T15:54:35 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T15:54:35 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T15:54:35 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T15:54:36 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T15:54:36 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T15:54:36 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T15:54:36 - [TEST_STEP][PASSED] - BN.loginAs("omar@booknest.test", "Omar2026Omar2026Omar"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:54:36 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T15:54:37 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:54:37 - [MESSAGE][PASSED] - Text 'omar@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T15:54:38 - [MESSAGE][PASSED] - Text 'Omar2026Omar2026Omar' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T15:54:38 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T15:54:39 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:54:39 - [TEST_STEP][PASSED] - BN.openPage("notifications.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:54:39 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/notifications.html' successfully
+
+04-12-2026T15:54:40 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:54:40 - [TEST_STEP][PASSED] - BN.verifyTextContains(findTestObject("Notifications/notif-shown"), "Showing 1 of 1"): Text is correct: Showing 1 of 1
+
+04-12-2026T15:54:40 - [MESSAGE][PASSED] - Text of object 'Object Repository/Notifications/notif-shown' is: 'Showing 1 of 1'
+
+04-12-2026T15:54:40 - [MESSAGE][PASSED] - Text is correct: Showing 1 of 1
+
+04-12-2026T15:54:40 - [TEST_STEP][PASSED] - BN.verifyTextContains(findTestObject("Notifications/notif-unread"), "1 unread"): Text is correct: 1 unread
+
+04-12-2026T15:54:41 - [MESSAGE][PASSED] - Text of object 'Object Repository/Notifications/notif-unread' is: '1 unread'
+
+04-12-2026T15:54:41 - [MESSAGE][PASSED] - Text is correct: 1 unread
+
+04-12-2026T15:54:41 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T15:54:41 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S2/Notifications/S2-KAT-20" time="2.335" classname="Test Cases/S2/Notifications/S2-KAT-20" status="PASSED" tag="S2, Notifications, EP">
+         <system-out><![CDATA[04-12-2026T15:54:41 - [TEST_CASE][PASSED] - Test Cases/S2/Notifications/S2-KAT-20: Test Cases/S2/Notifications/S2-KAT-20
+
+04-12-2026T15:54:41 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T15:54:41 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T15:54:41 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T15:54:41 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T15:54:41 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T15:54:41 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T15:54:41 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T15:54:42 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T15:54:42 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T15:54:42 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T15:54:42 - [TEST_STEP][PASSED] - navigateToUrl(BN.url("notifications.html")): Navigate to 'http://localhost:3000/notifications.html' successfully
+
+04-12-2026T15:54:42 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/notifications.html' successfully
+
+04-12-2026T15:54:42 - [TEST_STEP][PASSED] - BN.verifyUrlContains("login.html"): Page is correct: http://localhost:3000/login.html?next=notifications.html
+
+04-12-2026T15:54:42 - [MESSAGE][PASSED] - Current window's url is: 'http://localhost:3000/login.html?next=notifications.html'
+
+04-12-2026T15:54:42 - [MESSAGE][PASSED] - Current window's url is: 'http://localhost:3000/login.html?next=notifications.html'
+
+04-12-2026T15:54:42 - [MESSAGE][PASSED] - Page is correct: http://localhost:3000/login.html?next=notifications.html
+
+04-12-2026T15:54:42 - [TEST_STEP][PASSED] - BN.verifyMessage("error", "Please log in first"): Message is correct: Please log in first
+
+04-12-2026T15:54:42 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'error'
+
+04-12-2026T15:54:43 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Please log in first'
+
+04-12-2026T15:54:43 - [MESSAGE][PASSED] - Message is correct: Please log in first
+
+04-12-2026T15:54:43 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T15:54:43 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[04-12-2026T15:52:10 - [TEST_SUITE][PASSED] - S2 - All cases: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>BVA - Comment of 6 characters (minimum + 1) is accepted</description>
+   <name>S5-KAT-05</name>
+   <tag>S5, Reviews, BVA</tag>
+   <comment>Expected: success message &quot;Review added successfully&quot;</comment>
+   <testCaseGuid>be250c64-e428-4ba5-a7bf-daa0ad4a4454</testCaseGuid>
+</TestCaseEntity>

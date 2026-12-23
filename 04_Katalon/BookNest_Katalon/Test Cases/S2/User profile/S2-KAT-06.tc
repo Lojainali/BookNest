@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>BVA - Name of 3 characters (minimum) is accepted</description>
+   <name>S2-KAT-06</name>
+   <tag>S2, User profile, BVA</tag>
+   <comment>Expected: success message &quot;Profile updated successfully&quot;; #nav-user shows &quot;Hi, Sam&quot;</comment>
+   <testCaseGuid>f39cdc11-013b-4c7b-8124-e497851db343</testCaseGuid>
+</TestCaseEntity>

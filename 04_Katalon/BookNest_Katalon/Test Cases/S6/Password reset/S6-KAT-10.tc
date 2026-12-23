@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - New password with numbers only is rejected</description>
+   <name>S6-KAT-10</name>
+   <tag>S6, Password reset, EP</tag>
+   <comment>Expected: error message &quot;Password must contain letters and numbers&quot;</comment>
+   <testCaseGuid>36a3339d-f018-4bc2-a125-5dc49906918e</testCaseGuid>
+</TestCaseEntity>

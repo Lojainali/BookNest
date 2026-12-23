@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>BVA - Empty bio (0 characters, minimum) is accepted</description>
+   <name>S2-KAT-01</name>
+   <tag>S2, User profile, BVA</tag>
+   <comment>Expected: success message &quot;Profile updated successfully&quot;; #bio-counter shows &quot;0/150&quot;</comment>
+   <testCaseGuid>768c04f4-8ad4-4e24-84ed-92490618378f</testCaseGuid>
+</TestCaseEntity>

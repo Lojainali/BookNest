@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - Moving a book that is already in the cart adds one more copy</description>
+   <name>S5-KAT-18</name>
+   <tag>S5, Wishlist, EP</tag>
+   <comment>Expected: success message &quot;Moved to cart&quot;; #nav-cart-count shows &quot;4&quot;</comment>
+   <testCaseGuid>e4bafc9f-ef2b-4954-a16e-3d4a9a5ce074</testCaseGuid>
+</TestCaseEntity>

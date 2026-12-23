@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - Negative quantity is rejected</description>
+   <name>S4-KAT-05</name>
+   <tag>S4, Cart, EP</tag>
+   <comment>Expected: error message &quot;Quantity must be a whole number between 1 and 10&quot;</comment>
+   <testCaseGuid>36704138-ba87-416a-a8c0-7f314ee53f34</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - The cart is empty after placing an order</description>
+   <name>S4-KAT-17</name>
+   <tag>S4, Checkout, EP</tag>
+   <comment>Expected: #cart-empty shows &quot;Your cart is empty&quot;</comment>
+   <testCaseGuid>fc462752-2237-4d98-9dc4-86d9708d6a36</testCaseGuid>
+</TestCaseEntity>

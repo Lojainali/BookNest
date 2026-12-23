@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - A cancelled order cannot be paid</description>
+   <name>S6-KAT-19</name>
+   <tag>S6, Payment, EP</tag>
+   <comment>Expected: error message &quot;Cancelled orders cannot be paid&quot;</comment>
+   <testCaseGuid>2875f49f-0c14-4e9a-981d-d1397731d94e</testCaseGuid>
+</TestCaseEntity>

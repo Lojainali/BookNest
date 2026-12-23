@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - Removing every book shows the empty message</description>
+   <name>S5-KAT-17</name>
+   <tag>S5, Wishlist, EP</tag>
+   <comment>Expected: success message &quot;Removed from wishlist&quot;; #wishlist-empty shows &quot;Your wishlist is empty&quot;</comment>
+   <testCaseGuid>738736f7-6d47-4fd9-aa00-19dfd340e2b0</testCaseGuid>
+</TestCaseEntity>

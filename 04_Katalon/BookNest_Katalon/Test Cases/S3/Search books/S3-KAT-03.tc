@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - Filter by category &quot;Science&quot;</description>
+   <name>S3-KAT-03</name>
+   <tag>S3, Search books, EP</tag>
+   <comment>Expected: #result-count shows &quot;3 books found&quot;</comment>
+   <testCaseGuid>3fe1c33d-2b10-4235-b76b-f41cdec348cb</testCaseGuid>
+</TestCaseEntity>

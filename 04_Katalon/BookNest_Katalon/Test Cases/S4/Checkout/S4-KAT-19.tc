@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - Cancel a pending order from My orders</description>
+   <name>S4-KAT-19</name>
+   <tag>S4, Checkout, EP</tag>
+   <comment>Expected: success message &quot;Order cancelled&quot;; 0 x .order-cancel</comment>
+   <testCaseGuid>3c9527b5-70c9-45d1-b811-7016472b0bc3</testCaseGuid>
+</TestCaseEntity>

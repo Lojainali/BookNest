@@ -1,0 +1,16 @@
+BookNest security checks - 2026-12-04T09:46:10.364Z - http://localhost:3000
+SEC-01  PASS  SQL injection text as login email is rejected  ->  400 "Please enter a valid email"
+SEC-02  PASS  NoSQL operator {"$ne": null} as email is rejected  ->  400 "Please enter a valid email"
+SEC-03  PASS  NoSQL operator {"$gt": ""} as password cannot bypass login  ->  400 "Password must be 8-20 characters", no token
+SEC-04  PASS  SQL injection text in search is treated as plain text  ->  200, 0 books (not all 24)
+SEC-05  PASS  Regular-expression text ".*" in search does not match every book  ->  0 books - special characters are escaped
+SEC-06  PASS  XSS payload in a review is stored and returned as plain text  ->  stored unchanged; the website shows it with textContent (see xss-check.js)
+SEC-07  PASS  Made-up token is refused  ->  401 "Please log in first"
+SEC-08  PASS  Expired session token is refused  ->  401 "Session expired. Please log in again."
+SEC-09  PASS  Password hash is never returned by the API  ->  profile has no passwordHash field
+SEC-10  PASS  Normal user cannot use admin routes  ->  403 "Admins only"
+SEC-11  PASS  Brute force: the 5th wrong password locks the account  ->  locked (423) even with the right password afterwards
+SEC-12  PASS  Session timeout: token expires after 1 idle minute (SESSION_MINUTES=1)  ->  200 right after login, 401 "Session expired. Please log in again." after 65 s idle
+
+12 passed, 0 failed
+SEC-XSS  PASS  XSS payload shown as text, script did not run (screenshot: evidence/SEC-XSS.png)

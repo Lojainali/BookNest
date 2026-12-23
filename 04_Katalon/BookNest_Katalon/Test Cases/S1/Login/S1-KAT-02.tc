@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>BVA - Wrong password of 19 characters (maximum - 1) is checked, 4 attempts left</description>
+   <name>S1-KAT-02</name>
+   <tag>S1, Login, BVA</tag>
+   <comment>Expected: error message &quot;Invalid email or password. 4 attempts left&quot;</comment>
+   <testCaseGuid>94c018be-ee6c-46af-9a33-ba111d4c1f79</testCaseGuid>
+</TestCaseEntity>

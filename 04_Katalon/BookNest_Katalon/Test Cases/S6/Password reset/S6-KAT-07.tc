@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - Requesting a code with an invalid email is rejected</description>
+   <name>S6-KAT-07</name>
+   <tag>S6, Password reset, EP</tag>
+   <comment>Expected: error message &quot;Please enter a valid email&quot;</comment>
+   <testCaseGuid>64c865e2-1640-4e7c-a1c5-76ca4f99361d</testCaseGuid>
+</TestCaseEntity>

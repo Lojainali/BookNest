@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - Phone with spaces inside is rejected</description>
+   <name>S2-KAT-05</name>
+   <tag>S2, User profile, EP</tag>
+   <comment>Expected: error message &quot;Phone must be 11 digits and start with 01&quot;</comment>
+   <testCaseGuid>8217d780-5e37-47c6-85b1-02d3a97a821e</testCaseGuid>
+</TestCaseEntity>

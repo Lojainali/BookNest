@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - Comment made only of spaces is rejected</description>
+   <name>S5-KAT-06</name>
+   <tag>S5, Reviews, EP</tag>
+   <comment>Expected: error message &quot;Comment must be 5-200 characters&quot;</comment>
+   <testCaseGuid>40c9678c-efb9-4f60-8f2b-25c7876c4260</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>BVA - Search text of 49 characters (maximum - 1) is accepted</description>
+   <name>S3-KAT-02</name>
+   <tag>S3, Search books, BVA</tag>
+   <comment>Expected: #result-count shows &quot;No books found&quot;</comment>
+   <testCaseGuid>0356473b-7144-49c8-a573-1812c74ed60d</testCaseGuid>
+</TestCaseEntity>

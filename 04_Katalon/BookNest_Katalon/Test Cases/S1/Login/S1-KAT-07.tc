@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>BVA - Empty password (length 0) is rejected</description>
+   <name>S1-KAT-07</name>
+   <tag>S1, Login, BVA</tag>
+   <comment>Expected: error message &quot;Password must be 8-20 characters&quot;</comment>
+   <testCaseGuid>06eb2a8d-6085-4c3c-9bc7-851e74f34680</testCaseGuid>
+</TestCaseEntity>

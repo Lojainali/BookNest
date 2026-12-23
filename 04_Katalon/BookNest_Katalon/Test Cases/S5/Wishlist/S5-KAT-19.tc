@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - Visitor who is not logged in is sent to the login page</description>
+   <name>S5-KAT-19</name>
+   <tag>S5, Wishlist, EP</tag>
+   <comment>Expected: goes to login.html; error message &quot;Please log in first&quot;</comment>
+   <testCaseGuid>a4c606e2-2ab6-4ba4-9703-a4b3a4c153ac</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My cart - BookNest</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav id="navbar"></nav>
+  <main class="container">
+    <div class="card">
+      <h1>My cart</h1>
+      <div id="message" class="message" hidden></div>
+      <p id="cart-empty" class="muted" hidden>Your cart is empty</p>
+
+      <div id="cart-section" hidden>
+        <table>
+          <thead>
+            <tr><th>Book</th><th>Price</th><th>Quantity (1-10)</th><th>Line total</th><th></th></tr>
+          </thead>
+          <tbody id="cart-items"></tbody>
+        </table>
+        <div class="summary">
+          Items: <span id="cart-count">0</span><br>
+          Subtotal: <span id="cart-subtotal">0.00 EGP</span><br>
+          Shipping: <span id="cart-shipping">0.00 EGP</span>
+          <span class="muted">(free from 500 EGP)</span><br>
+          <strong>Total: <span id="cart-total">0.00 EGP</span></strong>
+        </div>
+        <a id="checkout-link" class="button" href="checkout.html">Proceed to checkout</a>
+      </div>
+    </div>
+  </main>
+  <script src="js/common.js"></script>
+  <script src="js/cart.js"></script>
+</body>
+</html>

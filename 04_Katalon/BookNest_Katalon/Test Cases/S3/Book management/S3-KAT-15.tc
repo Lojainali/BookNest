@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>BVA - Title of 100 characters (maximum) is accepted</description>
+   <name>S3-KAT-15</name>
+   <tag>S3, Book management (admin), BVA</tag>
+   <comment>Expected: success message &quot;Book added successfully&quot;</comment>
+   <testCaseGuid>fd681f0b-7574-490a-a7ce-05744d2070b8</testCaseGuid>
+</TestCaseEntity>

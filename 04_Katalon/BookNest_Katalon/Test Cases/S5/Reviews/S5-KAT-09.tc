@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - Another user's review has no Edit or Delete buttons</description>
+   <name>S5-KAT-09</name>
+   <tag>S5, Reviews, EP</tag>
+   <comment>Expected: #review-count shows &quot;1&quot;; 0 x .review-edit; 0 x .review-delete</comment>
+   <testCaseGuid>8a677438-d5ec-4291-835d-f728533446eb</testCaseGuid>
+</TestCaseEntity>

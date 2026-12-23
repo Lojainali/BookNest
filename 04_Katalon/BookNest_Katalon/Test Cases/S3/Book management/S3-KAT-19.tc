@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - Normal user cannot open book management</description>
+   <name>S3-KAT-19</name>
+   <tag>S3, Book management (admin), EP</tag>
+   <comment>Expected: error message &quot;Admins only&quot;</comment>
+   <testCaseGuid>68706967-cd29-4fdb-bb39-c9a94afa001f</testCaseGuid>
+</TestCaseEntity>

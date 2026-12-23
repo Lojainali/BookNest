@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - Phone containing letters is rejected</description>
+   <name>S2-KAT-04</name>
+   <tag>S2, User profile, EP</tag>
+   <comment>Expected: error message &quot;Phone must be 11 digits and start with 01&quot;</comment>
+   <testCaseGuid>c86c9448-1fda-4f57-bf92-6a12b0157393</testCaseGuid>
+</TestCaseEntity>

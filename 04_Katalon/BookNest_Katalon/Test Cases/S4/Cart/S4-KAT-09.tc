@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>BVA - Cart of 500 EGP (boundary) shows free shipping</description>
+   <name>S4-KAT-09</name>
+   <tag>S4, Cart, BVA</tag>
+   <comment>Expected: #cart-shipping shows &quot;0.00 EGP&quot;; #cart-total shows &quot;500.00 EGP&quot;</comment>
+   <testCaseGuid>d04653c6-6cf2-4b02-a1f0-a3b51bd018d5</testCaseGuid>
+</TestCaseEntity>

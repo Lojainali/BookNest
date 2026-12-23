@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>BVA - Removing a book from a full wishlist gives 19 / 20</description>
+   <name>S5-KAT-13</name>
+   <tag>S5, Wishlist, BVA</tag>
+   <comment>Expected: success message &quot;Removed from wishlist&quot;; #wishlist-count shows &quot;19 / 20 books&quot;</comment>
+   <testCaseGuid>63e001c5-8245-47d5-97a9-b90459f194cc</testCaseGuid>
+</TestCaseEntity>

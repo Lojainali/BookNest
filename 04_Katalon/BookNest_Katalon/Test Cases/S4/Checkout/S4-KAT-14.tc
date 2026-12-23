@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>BVA - Phone of 10 digits is rejected</description>
+   <name>S4-KAT-14</name>
+   <tag>S4, Checkout, BVA</tag>
+   <comment>Expected: error message &quot;Phone must be 11 digits and start with 01&quot;</comment>
+   <testCaseGuid>e7f9e43e-5817-42fb-9c8d-fc3fb938e42e</testCaseGuid>
+</TestCaseEntity>

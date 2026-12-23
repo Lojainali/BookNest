@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>BVA - Author of 2 characters is rejected (minimum - 1)</description>
+   <name>S3-KAT-17</name>
+   <tag>S3, Book management (admin), BVA</tag>
+   <comment>Expected: error message &quot;Author must be 3-50 characters&quot;</comment>
+   <testCaseGuid>f5195b72-884a-4a67-96e3-9a2513f48524</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>BVA - Search text of 3 characters (minimum + 1)</description>
+   <name>S3-KAT-01</name>
+   <tag>S3, Search books, BVA</tag>
+   <comment>Expected: #result-count shows &quot;2 books found&quot;</comment>
+   <testCaseGuid>03cc3d25-14dd-41b9-86c7-5b71d15008f8</testCaseGuid>
+</TestCaseEntity>

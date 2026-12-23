@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checkout - BookNest</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav id="navbar"></nav>
+  <main class="container narrow">
+    <div class="card">
+      <h1>Checkout</h1>
+      <div id="message" class="message" hidden></div>
+      <div class="summary">
+        Items: <span id="summary-count">0</span><br>
+        Subtotal: <span id="summary-subtotal">0.00 EGP</span><br>
+        Shipping: <span id="summary-shipping">0.00 EGP</span><br>
+        <strong>Total: <span id="summary-total">0.00 EGP</span></strong>
+      </div>
+
+      <form id="checkout-form" novalidate>
+        <label for="checkout-address">Delivery address</label>
+        <input id="checkout-address" name="address" type="text">
+        <div class="hint">10-100 characters</div>
+
+        <label for="checkout-city">City</label>
+        <select id="checkout-city" name="city">
+          <option value="">Choose a city</option>
+        </select>
+
+        <label for="checkout-phone">Phone</label>
+        <input id="checkout-phone" name="phone" type="text" inputmode="numeric">
+        <div class="hint">11 digits, starts with 01</div>
+
+        <button id="checkout-submit" type="submit">Place order</button>
+      </form>
+    </div>
+  </main>
+  <script src="js/common.js"></script>
+  <script src="js/checkout.js"></script>
+</body>
+</html>

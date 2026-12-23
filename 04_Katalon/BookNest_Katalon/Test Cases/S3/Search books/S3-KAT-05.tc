@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>BVA - Minimum price 0 (lower boundary) is accepted</description>
+   <name>S3-KAT-05</name>
+   <tag>S3, Search books, BVA</tag>
+   <comment>Expected: #result-count shows &quot;24 books found&quot;</comment>
+   <testCaseGuid>78fb3322-4115-4da4-8744-33d9ff411314</testCaseGuid>
+</TestCaseEntity>

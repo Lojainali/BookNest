@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - Full wishlist: adding a book already in it reports a duplicate</description>
+   <name>S5-KAT-14</name>
+   <tag>S5, Wishlist, EP</tag>
+   <comment>Expected: error message &quot;Book is already in your wishlist&quot;</comment>
+   <testCaseGuid>3b535136-d568-4e54-b50d-637552d07d29</testCaseGuid>
+</TestCaseEntity>

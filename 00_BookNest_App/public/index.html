@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BookNest - Search books</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav id="navbar"></nav>
+  <main class="container">
+    <div id="message" class="message" hidden></div>
+    <div class="card">
+      <h1>Find your next book</h1>
+      <form id="search-form" novalidate>
+        <div class="row">
+          <div>
+            <label for="search-text">Title or author</label>
+            <input id="search-text" name="q" type="text" placeholder="e.g. code">
+            <div class="hint">2-50 characters (leave empty to see all books)</div>
+          </div>
+          <div>
+            <label for="search-category">Category</label>
+            <select id="search-category" name="category">
+              <option value="">All categories</option>
+            </select>
+          </div>
+        </div>
+        <div class="row">
+          <div>
+            <label for="search-min">Min price (EGP)</label>
+            <input id="search-min" name="minPrice" type="text" inputmode="decimal">
+          </div>
+          <div>
+            <label for="search-max">Max price (EGP)</label>
+            <input id="search-max" name="maxPrice" type="text" inputmode="decimal">
+          </div>
+        </div>
+        <div class="hint">Prices 0-1000</div>
+        <button id="search-submit" type="submit">Search</button>
+        <button id="search-clear" type="button" class="secondary">Clear</button>
+      </form>
+    </div>
+
+    <p id="result-count" class="muted"></p>
+    <div id="results" class="grid"></div>
+  </main>
+  <script src="js/common.js"></script>
+  <script src="js/search.js"></script>
+</body>
+</html>

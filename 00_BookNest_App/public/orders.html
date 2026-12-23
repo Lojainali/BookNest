@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My orders - BookNest</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav id="navbar"></nav>
+  <main class="container">
+    <div class="card">
+      <h1>My orders</h1>
+      <div id="message" class="message" hidden></div>
+      <p id="orders-empty" class="muted" hidden>You have no orders yet</p>
+      <table id="orders-table" hidden>
+        <thead>
+          <tr><th>Order</th><th>Books</th><th>Total</th><th>Status</th><th></th></tr>
+        </thead>
+        <tbody id="orders-list"></tbody>
+      </table>
+    </div>
+  </main>
+  <script src="js/common.js"></script>
+  <script src="js/orders.js"></script>
+</body>
+</html>

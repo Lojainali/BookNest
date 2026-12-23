@@ -1,0 +1,5 @@
+{
+  "timeout": 60000,
+  "reporter": "mochawesome",
+  "reporter-option": ["reportDir=reports/all", "reportFilename=selenium-report", "quiet=true", "json=true", "html=true"]
+}

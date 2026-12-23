@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - Edit my own review (rating 5 -&gt; 3)</description>
+   <name>S5-KAT-07</name>
+   <tag>S5, Reviews, EP</tag>
+   <comment>Expected: success message &quot;Review updated successfully&quot;; #avg-rating shows &quot;3.5&quot;</comment>
+   <testCaseGuid>59693320-6571-4940-bbe3-1db683aadae4</testCaseGuid>
+</TestCaseEntity>

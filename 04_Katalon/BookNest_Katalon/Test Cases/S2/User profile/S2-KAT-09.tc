@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - Empty name is rejected</description>
+   <name>S2-KAT-09</name>
+   <tag>S2, User profile, EP</tag>
+   <comment>Expected: error message &quot;Name must be 3-30 characters&quot;</comment>
+   <testCaseGuid>0b3118cd-851c-43f0-ada6-2a0a5497c8a7</testCaseGuid>
+</TestCaseEntity>

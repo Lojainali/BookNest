@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>BVA - Stock -1 is rejected (minimum - 1)</description>
+   <name>S3-KAT-12</name>
+   <tag>S3, Book management (admin), BVA</tag>
+   <comment>Expected: error message &quot;Stock must be a whole number between 0 and 500&quot;</comment>
+   <testCaseGuid>56a53b1d-2eb3-4fdc-a64d-3641bdc8bd00</testCaseGuid>
+</TestCaseEntity>

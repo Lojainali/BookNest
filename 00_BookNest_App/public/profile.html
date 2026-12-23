@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My profile - BookNest</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav id="navbar"></nav>
+  <main class="container narrow">
+    <div class="card">
+      <h1>My profile</h1>
+      <div id="message" class="message" hidden></div>
+      <p>Email: <strong id="profile-email"></strong><br>Age: <strong id="profile-age"></strong></p>
+
+      <form id="profile-form" novalidate>
+        <label for="profile-name">Full name</label>
+        <input id="profile-name" name="name" type="text">
+        <div class="hint">3-30 characters</div>
+
+        <label for="profile-phone">Phone</label>
+        <input id="profile-phone" name="phone" type="text" inputmode="numeric">
+        <div class="hint">11 digits, starts with 01</div>
+
+        <label for="profile-bio">Bio</label>
+        <textarea id="profile-bio" name="bio"></textarea>
+        <div class="hint"><span id="bio-counter">0/150</span> characters</div>
+
+        <button id="profile-submit" type="submit">Save changes</button>
+        <button id="profile-remove-bio" type="button" class="secondary">Remove bio</button>
+      </form>
+    </div>
+  </main>
+  <script src="js/common.js"></script>
+  <script src="js/profile.js"></script>
+</body>
+</html>

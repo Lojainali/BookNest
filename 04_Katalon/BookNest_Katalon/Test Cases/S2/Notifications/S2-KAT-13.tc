@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - Decimal limit is rejected</description>
+   <name>S2-KAT-13</name>
+   <tag>S2, Notifications, EP</tag>
+   <comment>Expected: error message &quot;Limit must be a whole number between 1 and 50&quot;</comment>
+   <testCaseGuid>5755b708-6e6c-4443-b791-5764cac4a20d</testCaseGuid>
+</TestCaseEntity>

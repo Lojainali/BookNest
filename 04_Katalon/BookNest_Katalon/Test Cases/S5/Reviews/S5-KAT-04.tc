@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>BVA - Comment of 200 characters (maximum) is accepted</description>
+   <name>S5-KAT-04</name>
+   <tag>S5, Reviews, BVA</tag>
+   <comment>Expected: success message &quot;Review added successfully&quot;</comment>
+   <testCaseGuid>e4e87bc9-7bb3-45cf-a4ab-6ec3d9e8264c</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,282 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+S3 - All cases,Chrome 158.0.8127.107,All Katalon cases of S3,,04-12-2026 15:55:02,04-12-2026 15:57:31,2m - 29.390s,PASSED
+,,,,,,,
+Test Cases/S3/Search books/S3-KAT-01,Chrome 158.0.8127.107,BVA - Search text of 3 characters (minimum + 1),"S3, Search books, BVA",04-12-2026 15:55:02,04-12-2026 15:55:08,6.601s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 15:55:02,04-12-2026 15:55:02,0.236s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 15:55:02,04-12-2026 15:55:05,2.095s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 15:55:05,04-12-2026 15:55:05,0.073s,PASSED
+"BN.openPage(""index.html"")",Chrome 158.0.8127.107,,,04-12-2026 15:55:05,04-12-2026 15:55:05,0.673s,PASSED
+"setText(findTestObject(""Search/search-text""), ""Cod"")",Chrome 158.0.8127.107,,,04-12-2026 15:55:05,04-12-2026 15:55:06,0.689s,PASSED
+"setText(findTestObject(""Search/search-min""), """")",Chrome 158.0.8127.107,,,04-12-2026 15:55:06,04-12-2026 15:55:07,0.740s,PASSED
+"setText(findTestObject(""Search/search-max""), """")",Chrome 158.0.8127.107,,,04-12-2026 15:55:07,04-12-2026 15:55:07,0.601s,PASSED
+"click(findTestObject(""Search/search-submit""))",Chrome 158.0.8127.107,,,04-12-2026 15:55:07,04-12-2026 15:55:08,0.330s,PASSED
+"BN.verifyTextContains(findTestObject(""Search/result-count""), ""2 books found"")",Chrome 158.0.8127.107,,,04-12-2026 15:55:08,04-12-2026 15:55:08,0.516s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 15:55:08,04-12-2026 15:55:08,0.269s,PASSED
+,,,,,,,
+Test Cases/S3/Search books/S3-KAT-02,Chrome 158.0.8127.107,BVA - Search text of 49 characters (maximum - 1) is accepted,"S3, Search books, BVA",04-12-2026 15:55:08,04-12-2026 15:55:13,4.796s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 15:55:08,04-12-2026 15:55:09,0.178s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 15:55:09,04-12-2026 15:55:10,1.012s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 15:55:10,04-12-2026 15:55:10,0.052s,PASSED
+"BN.openPage(""index.html"")",Chrome 158.0.8127.107,,,04-12-2026 15:55:10,04-12-2026 15:55:10,0.579s,PASSED
+"setText(findTestObject(""Search/search-text""), ""z"" * 49)",Chrome 158.0.8127.107,,,04-12-2026 15:55:10,04-12-2026 15:55:11,0.654s,PASSED
+"setText(findTestObject(""Search/search-min""), """")",Chrome 158.0.8127.107,,,04-12-2026 15:55:11,04-12-2026 15:55:12,0.605s,PASSED
+"setText(findTestObject(""Search/search-max""), """")",Chrome 158.0.8127.107,,,04-12-2026 15:55:12,04-12-2026 15:55:12,0.609s,PASSED
+"click(findTestObject(""Search/search-submit""))",Chrome 158.0.8127.107,,,04-12-2026 15:55:12,04-12-2026 15:55:12,0.302s,PASSED
+"BN.verifyTextContains(findTestObject(""Search/result-count""), ""No books found"")",Chrome 158.0.8127.107,,,04-12-2026 15:55:12,04-12-2026 15:55:13,0.477s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 15:55:13,04-12-2026 15:55:13,0.263s,PASSED
+,,,,,,,
+Test Cases/S3/Search books/S3-KAT-03,Chrome 158.0.8127.107,"EP - Filter by category ""Science""","S3, Search books, EP",04-12-2026 15:55:13,04-12-2026 15:55:19,5.386s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 15:55:13,04-12-2026 15:55:13,0.162s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 15:55:13,04-12-2026 15:55:14,0.930s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 15:55:14,04-12-2026 15:55:14,0.055s,PASSED
+"BN.openPage(""index.html"")",Chrome 158.0.8127.107,,,04-12-2026 15:55:14,04-12-2026 15:55:15,0.570s,PASSED
+"setText(findTestObject(""Search/search-text""), """")",Chrome 158.0.8127.107,,,04-12-2026 15:55:15,04-12-2026 15:55:16,0.632s,PASSED
+"selectOptionByValue(findTestObject(""Search/search-category""), ""Science"", false)",Chrome 158.0.8127.107,,,04-12-2026 15:55:16,04-12-2026 15:55:16,0.597s,PASSED
+"setText(findTestObject(""Search/search-min""), """")",Chrome 158.0.8127.107,,,04-12-2026 15:55:16,04-12-2026 15:55:17,0.633s,PASSED
+"setText(findTestObject(""Search/search-max""), """")",Chrome 158.0.8127.107,,,04-12-2026 15:55:17,04-12-2026 15:55:17,0.599s,PASSED
+"click(findTestObject(""Search/search-submit""))",Chrome 158.0.8127.107,,,04-12-2026 15:55:17,04-12-2026 15:55:18,0.309s,PASSED
+"BN.verifyTextContains(findTestObject(""Search/result-count""), ""3 books found"")",Chrome 158.0.8127.107,,,04-12-2026 15:55:18,04-12-2026 15:55:18,0.577s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 15:55:18,04-12-2026 15:55:19,0.265s,PASSED
+,,,,,,,
+Test Cases/S3/Search books/S3-KAT-04,Chrome 158.0.8127.107,"EP - Text and category together (""code"" in Programming)","S3, Search books, EP",04-12-2026 15:55:19,04-12-2026 15:55:24,5.173s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 15:55:19,04-12-2026 15:55:19,0.165s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 15:55:19,04-12-2026 15:55:20,0.914s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 15:55:20,04-12-2026 15:55:20,0.037s,PASSED
+"BN.openPage(""index.html"")",Chrome 158.0.8127.107,,,04-12-2026 15:55:20,04-12-2026 15:55:20,0.583s,PASSED
+"setText(findTestObject(""Search/search-text""), ""code"")",Chrome 158.0.8127.107,,,04-12-2026 15:55:20,04-12-2026 15:55:21,0.634s,PASSED
+"selectOptionByValue(findTestObject(""Search/search-category""), ""Programming"", false)",Chrome 158.0.8127.107,,,04-12-2026 15:55:21,04-12-2026 15:55:22,0.556s,PASSED
+"setText(findTestObject(""Search/search-min""), """")",Chrome 158.0.8127.107,,,04-12-2026 15:55:22,04-12-2026 15:55:22,0.584s,PASSED
+"setText(findTestObject(""Search/search-max""), """")",Chrome 158.0.8127.107,,,04-12-2026 15:55:22,04-12-2026 15:55:23,0.608s,PASSED
+"click(findTestObject(""Search/search-submit""))",Chrome 158.0.8127.107,,,04-12-2026 15:55:23,04-12-2026 15:55:23,0.310s,PASSED
+"BN.verifyTextContains(findTestObject(""Search/result-count""), ""2 books found"")",Chrome 158.0.8127.107,,,04-12-2026 15:55:23,04-12-2026 15:55:24,0.477s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 15:55:24,04-12-2026 15:55:24,0.233s,PASSED
+,,,,,,,
+Test Cases/S3/Search books/S3-KAT-05,Chrome 158.0.8127.107,BVA - Minimum price 0 (lower boundary) is accepted,"S3, Search books, BVA",04-12-2026 15:55:24,04-12-2026 15:55:29,4.791s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 15:55:24,04-12-2026 15:55:24,0.162s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 15:55:24,04-12-2026 15:55:25,0.898s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 15:55:25,04-12-2026 15:55:25,0.053s,PASSED
+"BN.openPage(""index.html"")",Chrome 158.0.8127.107,,,04-12-2026 15:55:25,04-12-2026 15:55:26,0.608s,PASSED
+"setText(findTestObject(""Search/search-text""), """")",Chrome 158.0.8127.107,,,04-12-2026 15:55:26,04-12-2026 15:55:26,0.630s,PASSED
+"setText(findTestObject(""Search/search-min""), ""0"")",Chrome 158.0.8127.107,,,04-12-2026 15:55:26,04-12-2026 15:55:27,0.619s,PASSED
+"setText(findTestObject(""Search/search-max""), """")",Chrome 158.0.8127.107,,,04-12-2026 15:55:27,04-12-2026 15:55:27,0.600s,PASSED
+"click(findTestObject(""Search/search-submit""))",Chrome 158.0.8127.107,,,04-12-2026 15:55:27,04-12-2026 15:55:28,0.331s,PASSED
+"BN.verifyTextContains(findTestObject(""Search/result-count""), ""24 books found"")",Chrome 158.0.8127.107,,,04-12-2026 15:55:28,04-12-2026 15:55:28,0.581s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 15:55:28,04-12-2026 15:55:29,0.251s,PASSED
+,,,,,,,
+Test Cases/S3/Search books/S3-KAT-06,Chrome 158.0.8127.107,BVA - Minimum price 1000 (upper boundary) finds the 1000 EGP book,"S3, Search books, BVA",04-12-2026 15:55:29,04-12-2026 15:55:33,4.740s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 15:55:29,04-12-2026 15:55:29,0.162s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 15:55:29,04-12-2026 15:55:30,0.900s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 15:55:30,04-12-2026 15:55:30,0.059s,PASSED
+"BN.openPage(""index.html"")",Chrome 158.0.8127.107,,,04-12-2026 15:55:30,04-12-2026 15:55:30,0.574s,PASSED
+"setText(findTestObject(""Search/search-text""), """")",Chrome 158.0.8127.107,,,04-12-2026 15:55:30,04-12-2026 15:55:31,0.632s,PASSED
+"setText(findTestObject(""Search/search-min""), ""1000"")",Chrome 158.0.8127.107,,,04-12-2026 15:55:31,04-12-2026 15:55:32,0.636s,PASSED
+"setText(findTestObject(""Search/search-max""), """")",Chrome 158.0.8127.107,,,04-12-2026 15:55:32,04-12-2026 15:55:32,0.583s,PASSED
+"click(findTestObject(""Search/search-submit""))",Chrome 158.0.8127.107,,,04-12-2026 15:55:32,04-12-2026 15:55:32,0.297s,PASSED
+"BN.verifyTextContains(findTestObject(""Search/result-count""), ""1 book found"")",Chrome 158.0.8127.107,,,04-12-2026 15:55:32,04-12-2026 15:55:33,0.571s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 15:55:33,04-12-2026 15:55:33,0.268s,PASSED
+,,,,,,,
+Test Cases/S3/Search books/S3-KAT-07,Chrome 158.0.8127.107,BVA - Price range 499-501 around the 500 EGP book,"S3, Search books, BVA",04-12-2026 15:55:33,04-12-2026 15:55:38,4.697s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 15:55:33,04-12-2026 15:55:34,0.160s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 15:55:34,04-12-2026 15:55:34,0.906s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 15:55:34,04-12-2026 15:55:34,0.046s,PASSED
+"BN.openPage(""index.html"")",Chrome 158.0.8127.107,,,04-12-2026 15:55:34,04-12-2026 15:55:35,0.592s,PASSED
+"setText(findTestObject(""Search/search-text""), """")",Chrome 158.0.8127.107,,,04-12-2026 15:55:35,04-12-2026 15:55:36,0.630s,PASSED
+"setText(findTestObject(""Search/search-min""), ""499"")",Chrome 158.0.8127.107,,,04-12-2026 15:55:36,04-12-2026 15:55:36,0.600s,PASSED
+"setText(findTestObject(""Search/search-max""), ""501"")",Chrome 158.0.8127.107,,,04-12-2026 15:55:36,04-12-2026 15:55:37,0.598s,PASSED
+"click(findTestObject(""Search/search-submit""))",Chrome 158.0.8127.107,,,04-12-2026 15:55:37,04-12-2026 15:55:37,0.315s,PASSED
+"BN.verifyTextContains(findTestObject(""Search/result-count""), ""3 books found"")",Chrome 158.0.8127.107,,,04-12-2026 15:55:37,04-12-2026 15:55:38,0.583s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 15:55:38,04-12-2026 15:55:38,0.218s,PASSED
+,,,,,,,
+Test Cases/S3/Search books/S3-KAT-08,Chrome 158.0.8127.107,EP - Minimum price written as text is rejected,"S3, Search books, EP",04-12-2026 15:55:38,04-12-2026 15:55:43,4.904s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 15:55:38,04-12-2026 15:55:38,0.161s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 15:55:38,04-12-2026 15:55:39,0.870s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 15:55:39,04-12-2026 15:55:39,0.039s,PASSED
+"BN.openPage(""index.html"")",Chrome 158.0.8127.107,,,04-12-2026 15:55:39,04-12-2026 15:55:40,0.690s,PASSED
+"setText(findTestObject(""Search/search-text""), """")",Chrome 158.0.8127.107,,,04-12-2026 15:55:40,04-12-2026 15:55:40,0.649s,PASSED
+"setText(findTestObject(""Search/search-min""), ""abc"")",Chrome 158.0.8127.107,,,04-12-2026 15:55:40,04-12-2026 15:55:41,0.591s,PASSED
+"setText(findTestObject(""Search/search-max""), """")",Chrome 158.0.8127.107,,,04-12-2026 15:55:41,04-12-2026 15:55:42,0.591s,PASSED
+"click(findTestObject(""Search/search-submit""))",Chrome 158.0.8127.107,,,04-12-2026 15:55:42,04-12-2026 15:55:42,0.297s,PASSED
+"BN.verifyMessage(""error"", ""Minimum price must be a number between 0 and 1000"")",Chrome 158.0.8127.107,,,04-12-2026 15:55:42,04-12-2026 15:55:43,0.707s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 15:55:43,04-12-2026 15:55:43,0.251s,PASSED
+,,,,,,,
+Test Cases/S3/Search books/S3-KAT-09,Chrome 158.0.8127.107,EP - Open a book from the search results,"S3, Search books, EP",04-12-2026 15:55:43,04-12-2026 15:55:49,5.999s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 15:55:43,04-12-2026 15:55:43,0.159s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 15:55:43,04-12-2026 15:55:44,0.946s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 15:55:44,04-12-2026 15:55:44,0.031s,PASSED
+"BN.openPage(""index.html"")",Chrome 158.0.8127.107,,,04-12-2026 15:55:44,04-12-2026 15:55:45,0.691s,PASSED
+"setText(findTestObject(""Search/search-text""), ""Hobbit"")",Chrome 158.0.8127.107,,,04-12-2026 15:55:45,04-12-2026 15:55:45,0.638s,PASSED
+"setText(findTestObject(""Search/search-min""), """")",Chrome 158.0.8127.107,,,04-12-2026 15:55:45,04-12-2026 15:55:46,0.594s,PASSED
+"setText(findTestObject(""Search/search-max""), """")",Chrome 158.0.8127.107,,,04-12-2026 15:55:46,04-12-2026 15:55:47,0.586s,PASSED
+"click(findTestObject(""Search/search-submit""))",Chrome 158.0.8127.107,,,04-12-2026 15:55:47,04-12-2026 15:55:47,0.299s,PASSED
+"BN.verifyTextContains(findTestObject(""Search/result-count""), ""1 book found"")",Chrome 158.0.8127.107,,,04-12-2026 15:55:47,04-12-2026 15:55:48,0.576s,PASSED
+"click(findTestObject(""Search/first_result_title""))",Chrome 158.0.8127.107,,,04-12-2026 15:55:48,04-12-2026 15:55:48,0.349s,PASSED
+"BN.verifyUrlContains(""book.html"")",Chrome 158.0.8127.107,,,04-12-2026 15:55:48,04-12-2026 15:55:48,0.023s,PASSED
+"BN.verifyTextContains(findTestObject(""BookDetails/book-title""), ""The Hobbit"")",Chrome 158.0.8127.107,,,04-12-2026 15:55:48,04-12-2026 15:55:48,0.577s,PASSED
+"BN.verifyTextContains(findTestObject(""BookDetails/book-author""), ""J.R.R. Tolkien"")",Chrome 158.0.8127.107,,,04-12-2026 15:55:48,04-12-2026 15:55:49,0.236s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 15:55:49,04-12-2026 15:55:49,0.239s,PASSED
+,,,,,,,
+Test Cases/S3/Search books/S3-KAT-10,Chrome 158.0.8127.107,"EP - Special characters (""C++"") do not break the search","S3, Search books, EP",04-12-2026 15:55:49,04-12-2026 15:55:54,4.759s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 15:55:49,04-12-2026 15:55:49,0.162s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 15:55:49,04-12-2026 15:55:50,0.956s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 15:55:50,04-12-2026 15:55:50,0.047s,PASSED
+"BN.openPage(""index.html"")",Chrome 158.0.8127.107,,,04-12-2026 15:55:50,04-12-2026 15:55:51,0.605s,PASSED
+"setText(findTestObject(""Search/search-text""), ""C++"")",Chrome 158.0.8127.107,,,04-12-2026 15:55:51,04-12-2026 15:55:51,0.633s,PASSED
+"setText(findTestObject(""Search/search-min""), """")",Chrome 158.0.8127.107,,,04-12-2026 15:55:51,04-12-2026 15:55:52,0.598s,PASSED
+"setText(findTestObject(""Search/search-max""), """")",Chrome 158.0.8127.107,,,04-12-2026 15:55:52,04-12-2026 15:55:53,0.580s,PASSED
+"click(findTestObject(""Search/search-submit""))",Chrome 158.0.8127.107,,,04-12-2026 15:55:53,04-12-2026 15:55:53,0.297s,PASSED
+"BN.verifyTextContains(findTestObject(""Search/result-count""), ""No books found"")",Chrome 158.0.8127.107,,,04-12-2026 15:55:53,04-12-2026 15:55:53,0.566s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 15:55:53,04-12-2026 15:55:54,0.266s,PASSED
+,,,,,,,
+Test Cases/S3/Book management/S3-KAT-11,Chrome 158.0.8127.107,BVA - Stock 0 (minimum) is accepted,"S3, Book management (admin), BVA",04-12-2026 15:55:54,04-12-2026 15:56:04,10.271s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 15:55:54,04-12-2026 15:55:54,0.162s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 15:55:54,04-12-2026 15:55:55,0.883s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 15:55:55,04-12-2026 15:55:55,0.043s,PASSED
+"BN.loginAs(""admin@booknest.test"", ""Admin1234"")",Chrome 158.0.8127.107,,,04-12-2026 15:55:55,04-12-2026 15:55:57,2.382s,PASSED
+"BN.openPage(""admin.html"")",Chrome 158.0.8127.107,,,04-12-2026 15:55:57,04-12-2026 15:55:58,0.928s,PASSED
+"setText(findTestObject(""Admin/admin-title""), ""Domain-Driven Design"")",Chrome 158.0.8127.107,,,04-12-2026 15:55:58,04-12-2026 15:55:59,0.610s,PASSED
+"setText(findTestObject(""Admin/admin-author""), ""Eric Evans"")",Chrome 158.0.8127.107,,,04-12-2026 15:55:59,04-12-2026 15:55:59,0.589s,PASSED
+"selectOptionByValue(findTestObject(""Admin/admin-category""), ""Programming"", false)",Chrome 158.0.8127.107,,,04-12-2026 15:55:59,04-12-2026 15:56:00,0.542s,PASSED
+"setText(findTestObject(""Admin/admin-price""), ""480"")",Chrome 158.0.8127.107,,,04-12-2026 15:56:00,04-12-2026 15:56:00,0.592s,PASSED
+"setText(findTestObject(""Admin/admin-stock""), ""0"")",Chrome 158.0.8127.107,,,04-12-2026 15:56:00,04-12-2026 15:56:01,0.587s,PASSED
+"setText(findTestObject(""Admin/admin-description""), """")",Chrome 158.0.8127.107,,,04-12-2026 15:56:01,04-12-2026 15:56:02,0.597s,PASSED
+"click(findTestObject(""Admin/admin-submit""))",Chrome 158.0.8127.107,,,04-12-2026 15:56:02,04-12-2026 15:56:02,0.299s,PASSED
+"BN.verifyMessage(""success"", ""Book added successfully"")",Chrome 158.0.8127.107,,,04-12-2026 15:56:02,04-12-2026 15:56:04,1.768s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 15:56:04,04-12-2026 15:56:04,0.240s,PASSED
+,,,,,,,
+Test Cases/S3/Book management/S3-KAT-12,Chrome 158.0.8127.107,BVA - Stock -1 is rejected (minimum - 1),"S3, Book management (admin), BVA",04-12-2026 15:56:04,04-12-2026 15:56:14,10.041s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 15:56:04,04-12-2026 15:56:04,0.161s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 15:56:04,04-12-2026 15:56:05,0.914s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 15:56:05,04-12-2026 15:56:05,0.046s,PASSED
+"BN.loginAs(""admin@booknest.test"", ""Admin1234"")",Chrome 158.0.8127.107,,,04-12-2026 15:56:05,04-12-2026 15:56:08,3.087s,PASSED
+"BN.openPage(""admin.html"")",Chrome 158.0.8127.107,,,04-12-2026 15:56:08,04-12-2026 15:56:09,0.819s,PASSED
+"setText(findTestObject(""Admin/admin-title""), ""Domain-Driven Design"")",Chrome 158.0.8127.107,,,04-12-2026 15:56:09,04-12-2026 15:56:10,0.602s,PASSED
+"setText(findTestObject(""Admin/admin-author""), ""Eric Evans"")",Chrome 158.0.8127.107,,,04-12-2026 15:56:10,04-12-2026 15:56:10,0.606s,PASSED
+"selectOptionByValue(findTestObject(""Admin/admin-category""), ""Programming"", false)",Chrome 158.0.8127.107,,,04-12-2026 15:56:10,04-12-2026 15:56:11,0.546s,PASSED
+"setText(findTestObject(""Admin/admin-price""), ""480"")",Chrome 158.0.8127.107,,,04-12-2026 15:56:11,04-12-2026 15:56:11,0.599s,PASSED
+"setText(findTestObject(""Admin/admin-stock""), ""-1"")",Chrome 158.0.8127.107,,,04-12-2026 15:56:11,04-12-2026 15:56:12,0.581s,PASSED
+"setText(findTestObject(""Admin/admin-description""), """")",Chrome 158.0.8127.107,,,04-12-2026 15:56:12,04-12-2026 15:56:13,0.586s,PASSED
+"click(findTestObject(""Admin/admin-submit""))",Chrome 158.0.8127.107,,,04-12-2026 15:56:13,04-12-2026 15:56:13,0.301s,PASSED
+"BN.verifyMessage(""error"", ""Stock must be a whole number between 0 and 500"")",Chrome 158.0.8127.107,,,04-12-2026 15:56:13,04-12-2026 15:56:14,0.903s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 15:56:14,04-12-2026 15:56:14,0.237s,PASSED
+,,,,,,,
+Test Cases/S3/Book management/S3-KAT-13,Chrome 158.0.8127.107,BVA - Stock 500 (maximum) is accepted,"S3, Book management (admin), BVA",04-12-2026 15:56:14,04-12-2026 15:56:25,10.779s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 15:56:14,04-12-2026 15:56:14,0.175s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 15:56:14,04-12-2026 15:56:15,0.921s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 15:56:15,04-12-2026 15:56:15,0.046s,PASSED
+"BN.loginAs(""admin@booknest.test"", ""Admin1234"")",Chrome 158.0.8127.107,,,04-12-2026 15:56:15,04-12-2026 15:56:18,3.039s,PASSED
+"BN.openPage(""admin.html"")",Chrome 158.0.8127.107,,,04-12-2026 15:56:18,04-12-2026 15:56:19,0.721s,PASSED
+"setText(findTestObject(""Admin/admin-title""), ""Domain-Driven Design"")",Chrome 158.0.8127.107,,,04-12-2026 15:56:19,04-12-2026 15:56:20,0.614s,PASSED
+"setText(findTestObject(""Admin/admin-author""), ""Eric Evans"")",Chrome 158.0.8127.107,,,04-12-2026 15:56:20,04-12-2026 15:56:20,0.612s,PASSED
+"selectOptionByValue(findTestObject(""Admin/admin-category""), ""Programming"", false)",Chrome 158.0.8127.107,,,04-12-2026 15:56:20,04-12-2026 15:56:21,0.540s,PASSED
+"setText(findTestObject(""Admin/admin-price""), ""480"")",Chrome 158.0.8127.107,,,04-12-2026 15:56:21,04-12-2026 15:56:21,0.589s,PASSED
+"setText(findTestObject(""Admin/admin-stock""), ""500"")",Chrome 158.0.8127.107,,,04-12-2026 15:56:21,04-12-2026 15:56:22,0.592s,PASSED
+"setText(findTestObject(""Admin/admin-description""), """")",Chrome 158.0.8127.107,,,04-12-2026 15:56:22,04-12-2026 15:56:22,0.589s,PASSED
+"click(findTestObject(""Admin/admin-submit""))",Chrome 158.0.8127.107,,,04-12-2026 15:56:22,04-12-2026 15:56:23,0.299s,PASSED
+"BN.verifyMessage(""success"", ""Book added successfully"")",Chrome 158.0.8127.107,,,04-12-2026 15:56:23,04-12-2026 15:56:25,1.737s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 15:56:25,04-12-2026 15:56:25,0.260s,PASSED
+,,,,,,,
+Test Cases/S3/Book management/S3-KAT-14,Chrome 158.0.8127.107,EP - Decimal stock is rejected,"S3, Book management (admin), EP",04-12-2026 15:56:25,04-12-2026 15:56:34,9.355s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 15:56:25,04-12-2026 15:56:25,0.164s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 15:56:25,04-12-2026 15:56:26,0.895s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 15:56:26,04-12-2026 15:56:26,0.043s,PASSED
+"BN.loginAs(""admin@booknest.test"", ""Admin1234"")",Chrome 158.0.8127.107,,,04-12-2026 15:56:26,04-12-2026 15:56:28,2.340s,PASSED
+"BN.openPage(""admin.html"")",Chrome 158.0.8127.107,,,04-12-2026 15:56:28,04-12-2026 15:56:29,0.927s,PASSED
+"setText(findTestObject(""Admin/admin-title""), ""Domain-Driven Design"")",Chrome 158.0.8127.107,,,04-12-2026 15:56:29,04-12-2026 15:56:30,0.605s,PASSED
+"setText(findTestObject(""Admin/admin-author""), ""Eric Evans"")",Chrome 158.0.8127.107,,,04-12-2026 15:56:30,04-12-2026 15:56:30,0.597s,PASSED
+"selectOptionByValue(findTestObject(""Admin/admin-category""), ""Programming"", false)",Chrome 158.0.8127.107,,,04-12-2026 15:56:30,04-12-2026 15:56:31,0.538s,PASSED
+"setText(findTestObject(""Admin/admin-price""), ""480"")",Chrome 158.0.8127.107,,,04-12-2026 15:56:31,04-12-2026 15:56:32,0.593s,PASSED
+"setText(findTestObject(""Admin/admin-stock""), ""2.5"")",Chrome 158.0.8127.107,,,04-12-2026 15:56:32,04-12-2026 15:56:32,0.583s,PASSED
+"setText(findTestObject(""Admin/admin-description""), """")",Chrome 158.0.8127.107,,,04-12-2026 15:56:32,04-12-2026 15:56:33,0.578s,PASSED
+"click(findTestObject(""Admin/admin-submit""))",Chrome 158.0.8127.107,,,04-12-2026 15:56:33,04-12-2026 15:56:33,0.292s,PASSED
+"BN.verifyMessage(""error"", ""Stock must be a whole number between 0 and 500"")",Chrome 158.0.8127.107,,,04-12-2026 15:56:33,04-12-2026 15:56:34,0.914s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 15:56:34,04-12-2026 15:56:34,0.236s,PASSED
+,,,,,,,
+Test Cases/S3/Book management/S3-KAT-15,Chrome 158.0.8127.107,BVA - Title of 100 characters (maximum) is accepted,"S3, Book management (admin), BVA",04-12-2026 15:56:34,04-12-2026 15:56:45,10.871s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 15:56:34,04-12-2026 15:56:34,0.167s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 15:56:34,04-12-2026 15:56:35,0.903s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 15:56:35,04-12-2026 15:56:35,0.050s,PASSED
+"BN.loginAs(""admin@booknest.test"", ""Admin1234"")",Chrome 158.0.8127.107,,,04-12-2026 15:56:35,04-12-2026 15:56:38,3.109s,PASSED
+"BN.openPage(""admin.html"")",Chrome 158.0.8127.107,,,04-12-2026 15:56:38,04-12-2026 15:56:39,0.715s,PASSED
+"setText(findTestObject(""Admin/admin-title""), ""T"" * 100)",Chrome 158.0.8127.107,,,04-12-2026 15:56:39,04-12-2026 15:56:40,0.667s,PASSED
+"setText(findTestObject(""Admin/admin-author""), ""Eric Evans"")",Chrome 158.0.8127.107,,,04-12-2026 15:56:40,04-12-2026 15:56:40,0.598s,PASSED
+"selectOptionByValue(findTestObject(""Admin/admin-category""), ""Programming"", false)",Chrome 158.0.8127.107,,,04-12-2026 15:56:40,04-12-2026 15:56:41,0.536s,PASSED
+"setText(findTestObject(""Admin/admin-price""), ""480"")",Chrome 158.0.8127.107,,,04-12-2026 15:56:41,04-12-2026 15:56:42,0.588s,PASSED
+"setText(findTestObject(""Admin/admin-stock""), ""9"")",Chrome 158.0.8127.107,,,04-12-2026 15:56:42,04-12-2026 15:56:42,0.592s,PASSED
+"setText(findTestObject(""Admin/admin-description""), """")",Chrome 158.0.8127.107,,,04-12-2026 15:56:42,04-12-2026 15:56:43,0.603s,PASSED
+"click(findTestObject(""Admin/admin-submit""))",Chrome 158.0.8127.107,,,04-12-2026 15:56:43,04-12-2026 15:56:43,0.319s,PASSED
+"BN.verifyMessage(""success"", ""Book added successfully"")",Chrome 158.0.8127.107,,,04-12-2026 15:56:43,04-12-2026 15:56:45,1.739s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 15:56:45,04-12-2026 15:56:45,0.242s,PASSED
+,,,,,,,
+Test Cases/S3/Book management/S3-KAT-16,Chrome 158.0.8127.107,BVA - Title of 101 characters is rejected (maximum + 1),"S3, Book management (admin), BVA",04-12-2026 15:56:45,04-12-2026 15:56:55,9.898s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 15:56:45,04-12-2026 15:56:45,0.197s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 15:56:45,04-12-2026 15:56:46,0.833s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 15:56:46,04-12-2026 15:56:46,0.045s,PASSED
+"BN.loginAs(""admin@booknest.test"", ""Admin1234"")",Chrome 158.0.8127.107,,,04-12-2026 15:56:46,04-12-2026 15:56:49,3.060s,PASSED
+"BN.openPage(""admin.html"")",Chrome 158.0.8127.107,,,04-12-2026 15:56:49,04-12-2026 15:56:50,0.709s,PASSED
+"setText(findTestObject(""Admin/admin-title""), ""T"" * 101)",Chrome 158.0.8127.107,,,04-12-2026 15:56:50,04-12-2026 15:56:51,0.666s,PASSED
+"setText(findTestObject(""Admin/admin-author""), ""Eric Evans"")",Chrome 158.0.8127.107,,,04-12-2026 15:56:51,04-12-2026 15:56:51,0.593s,PASSED
+"selectOptionByValue(findTestObject(""Admin/admin-category""), ""Programming"", false)",Chrome 158.0.8127.107,,,04-12-2026 15:56:51,04-12-2026 15:56:52,0.534s,PASSED
+"setText(findTestObject(""Admin/admin-price""), ""480"")",Chrome 158.0.8127.107,,,04-12-2026 15:56:52,04-12-2026 15:56:52,0.584s,PASSED
+"setText(findTestObject(""Admin/admin-stock""), ""9"")",Chrome 158.0.8127.107,,,04-12-2026 15:56:52,04-12-2026 15:56:53,0.583s,PASSED
+"setText(findTestObject(""Admin/admin-description""), """")",Chrome 158.0.8127.107,,,04-12-2026 15:56:53,04-12-2026 15:56:53,0.581s,PASSED
+"click(findTestObject(""Admin/admin-submit""))",Chrome 158.0.8127.107,,,04-12-2026 15:56:53,04-12-2026 15:56:54,0.295s,PASSED
+"BN.verifyMessage(""error"", ""Title must be 3-100 characters"")",Chrome 158.0.8127.107,,,04-12-2026 15:56:54,04-12-2026 15:56:55,0.919s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 15:56:55,04-12-2026 15:56:55,0.251s,PASSED
+,,,,,,,
+Test Cases/S3/Book management/S3-KAT-17,Chrome 158.0.8127.107,BVA - Author of 2 characters is rejected (minimum - 1),"S3, Book management (admin), BVA",04-12-2026 15:56:55,04-12-2026 15:57:05,9.826s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 15:56:55,04-12-2026 15:56:55,0.165s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 15:56:55,04-12-2026 15:56:56,0.823s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 15:56:56,04-12-2026 15:56:56,0.054s,PASSED
+"BN.loginAs(""admin@booknest.test"", ""Admin1234"")",Chrome 158.0.8127.107,,,04-12-2026 15:56:56,04-12-2026 15:56:59,3.061s,PASSED
+"BN.openPage(""admin.html"")",Chrome 158.0.8127.107,,,04-12-2026 15:56:59,04-12-2026 15:57:00,0.713s,PASSED
+"setText(findTestObject(""Admin/admin-title""), ""Domain-Driven Design"")",Chrome 158.0.8127.107,,,04-12-2026 15:57:00,04-12-2026 15:57:00,0.610s,PASSED
+"setText(findTestObject(""Admin/admin-author""), ""Al"")",Chrome 158.0.8127.107,,,04-12-2026 15:57:00,04-12-2026 15:57:01,0.601s,PASSED
+"selectOptionByValue(findTestObject(""Admin/admin-category""), ""Programming"", false)",Chrome 158.0.8127.107,,,04-12-2026 15:57:01,04-12-2026 15:57:02,0.542s,PASSED
+"setText(findTestObject(""Admin/admin-price""), ""480"")",Chrome 158.0.8127.107,,,04-12-2026 15:57:02,04-12-2026 15:57:02,0.580s,PASSED
+"setText(findTestObject(""Admin/admin-stock""), ""9"")",Chrome 158.0.8127.107,,,04-12-2026 15:57:02,04-12-2026 15:57:03,0.591s,PASSED
+"setText(findTestObject(""Admin/admin-description""), """")",Chrome 158.0.8127.107,,,04-12-2026 15:57:03,04-12-2026 15:57:03,0.582s,PASSED
+"click(findTestObject(""Admin/admin-submit""))",Chrome 158.0.8127.107,,,04-12-2026 15:57:03,04-12-2026 15:57:04,0.298s,PASSED
+"BN.verifyMessage(""error"", ""Author must be 3-50 characters"")",Chrome 158.0.8127.107,,,04-12-2026 15:57:04,04-12-2026 15:57:05,0.925s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 15:57:05,04-12-2026 15:57:05,0.238s,PASSED
+,,,,,,,
+Test Cases/S3/Book management/S3-KAT-18,Chrome 158.0.8127.107,EP - No category chosen is rejected,"S3, Book management (admin), EP",04-12-2026 15:57:05,04-12-2026 15:57:15,9.773s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 15:57:05,04-12-2026 15:57:05,0.167s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 15:57:05,04-12-2026 15:57:06,0.848s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 15:57:06,04-12-2026 15:57:06,0.042s,PASSED
+"BN.loginAs(""admin@booknest.test"", ""Admin1234"")",Chrome 158.0.8127.107,,,04-12-2026 15:57:06,04-12-2026 15:57:09,3.015s,PASSED
+"BN.openPage(""admin.html"")",Chrome 158.0.8127.107,,,04-12-2026 15:57:09,04-12-2026 15:57:10,0.709s,PASSED
+"setText(findTestObject(""Admin/admin-title""), ""Domain-Driven Design"")",Chrome 158.0.8127.107,,,04-12-2026 15:57:10,04-12-2026 15:57:10,0.613s,PASSED
+"setText(findTestObject(""Admin/admin-author""), ""Eric Evans"")",Chrome 158.0.8127.107,,,04-12-2026 15:57:10,04-12-2026 15:57:11,0.598s,PASSED
+"selectOptionByValue(findTestObject(""Admin/admin-category""), """", false)",Chrome 158.0.8127.107,,,04-12-2026 15:57:11,04-12-2026 15:57:11,0.519s,PASSED
+"setText(findTestObject(""Admin/admin-price""), ""480"")",Chrome 158.0.8127.107,,,04-12-2026 15:57:11,04-12-2026 15:57:12,0.602s,PASSED
+"setText(findTestObject(""Admin/admin-stock""), ""9"")",Chrome 158.0.8127.107,,,04-12-2026 15:57:12,04-12-2026 15:57:12,0.586s,PASSED
+"setText(findTestObject(""Admin/admin-description""), """")",Chrome 158.0.8127.107,,,04-12-2026 15:57:12,04-12-2026 15:57:13,0.583s,PASSED
+"click(findTestObject(""Admin/admin-submit""))",Chrome 158.0.8127.107,,,04-12-2026 15:57:13,04-12-2026 15:57:13,0.298s,PASSED
+"BN.verifyMessage(""error"", ""Please choose a valid category"")",Chrome 158.0.8127.107,,,04-12-2026 15:57:13,04-12-2026 15:57:14,0.908s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 15:57:14,04-12-2026 15:57:15,0.240s,PASSED
+,,,,,,,
+Test Cases/S3/Book management/S3-KAT-19,Chrome 158.0.8127.107,EP - Normal user cannot open book management,"S3, Book management (admin), EP",04-12-2026 15:57:15,04-12-2026 15:57:20,5.622s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 15:57:15,04-12-2026 15:57:15,0.185s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 15:57:15,04-12-2026 15:57:16,0.875s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 15:57:16,04-12-2026 15:57:16,0.045s,PASSED
+"BN.loginAs(""sara@booknest.test"", ""Sara1234"")",Chrome 158.0.8127.107,,,04-12-2026 15:57:16,04-12-2026 15:57:19,3.061s,PASSED
+"BN.openPage(""admin.html"")",Chrome 158.0.8127.107,,,04-12-2026 15:57:19,04-12-2026 15:57:19,0.702s,PASSED
+"BN.verifyMessage(""error"", ""Admins only"")",Chrome 158.0.8127.107,,,04-12-2026 15:57:19,04-12-2026 15:57:20,0.482s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 15:57:20,04-12-2026 15:57:20,0.239s,PASSED
+,,,,,,,
+Test Cases/S3/Book management/S3-KAT-20,Chrome 158.0.8127.107,EP - Decimal price 99.99 is accepted and shown,"S3, Book management (admin), EP",04-12-2026 15:57:20,04-12-2026 15:57:31,10.887s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 15:57:20,04-12-2026 15:57:20,0.158s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 15:57:20,04-12-2026 15:57:21,0.856s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 15:57:21,04-12-2026 15:57:21,0.041s,PASSED
+"BN.loginAs(""admin@booknest.test"", ""Admin1234"")",Chrome 158.0.8127.107,,,04-12-2026 15:57:21,04-12-2026 15:57:24,3.047s,PASSED
+"BN.openPage(""admin.html"")",Chrome 158.0.8127.107,,,04-12-2026 15:57:24,04-12-2026 15:57:25,0.707s,PASSED
+"setText(findTestObject(""Admin/admin-title""), ""Domain-Driven Design"")",Chrome 158.0.8127.107,,,04-12-2026 15:57:25,04-12-2026 15:57:26,0.605s,PASSED
+"setText(findTestObject(""Admin/admin-author""), ""Eric Evans"")",Chrome 158.0.8127.107,,,04-12-2026 15:57:26,04-12-2026 15:57:26,0.586s,PASSED
+"selectOptionByValue(findTestObject(""Admin/admin-category""), ""Programming"", false)",Chrome 158.0.8127.107,,,04-12-2026 15:57:26,04-12-2026 15:57:27,0.528s,PASSED
+"setText(findTestObject(""Admin/admin-price""), ""99.99"")",Chrome 158.0.8127.107,,,04-12-2026 15:57:27,04-12-2026 15:57:27,0.590s,PASSED
+"setText(findTestObject(""Admin/admin-stock""), ""9"")",Chrome 158.0.8127.107,,,04-12-2026 15:57:27,04-12-2026 15:57:28,0.590s,PASSED
+"setText(findTestObject(""Admin/admin-description""), """")",Chrome 158.0.8127.107,,,04-12-2026 15:57:28,04-12-2026 15:57:28,0.568s,PASSED
+"click(findTestObject(""Admin/admin-submit""))",Chrome 158.0.8127.107,,,04-12-2026 15:57:28,04-12-2026 15:57:29,0.303s,PASSED
+"BN.verifyMessage(""success"", ""Book added successfully"")",Chrome 158.0.8127.107,,,04-12-2026 15:57:29,04-12-2026 15:57:31,1.735s,PASSED
+"BN.verifyTextContains(findTestObject(""Admin/admin-books""), ""99.99 EGP"")",Chrome 158.0.8127.107,,,04-12-2026 15:57:31,04-12-2026 15:57:31,0.262s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 15:57:31,04-12-2026 15:57:31,0.249s,PASSED

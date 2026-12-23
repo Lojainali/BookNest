@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - SQL-injection text in the email field is rejected</description>
+   <name>S1-KAT-09</name>
+   <tag>S1, Login, EP</tag>
+   <comment>Expected: error message &quot;Please enter a valid email&quot;</comment>
+   <testCaseGuid>87ced654-75b7-429f-b32b-a3030226177f</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>BVA - Phone of exactly 11 digits is accepted</description>
+   <name>S2-KAT-03</name>
+   <tag>S2, User profile, BVA</tag>
+   <comment>Expected: success message &quot;Profile updated successfully&quot;</comment>
+   <testCaseGuid>c9f261e0-88f1-44c9-ae13-7e2c4241676f</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - Marking one notification as read lowers the unread count</description>
+   <name>S2-KAT-16</name>
+   <tag>S2, Notifications, EP</tag>
+   <comment>Expected: success message &quot;Notification marked as read&quot;; #notif-unread shows &quot;49 unread&quot;</comment>
+   <testCaseGuid>8a5fb435-6d56-4cfe-af05-c0a7f1d0edb4</testCaseGuid>
+</TestCaseEntity>

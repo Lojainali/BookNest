@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - A book added on its page appears on the wishlist page</description>
+   <name>S5-KAT-16</name>
+   <tag>S5, Wishlist, EP</tag>
+   <comment>Expected: #wishlist-count shows &quot;3 / 20 books&quot;; #wishlist-items shows &quot;A Brief History of Time&quot;</comment>
+   <testCaseGuid>69a525cc-d40a-4acc-a9d5-ef1082e701ac</testCaseGuid>
+</TestCaseEntity>

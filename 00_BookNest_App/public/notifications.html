@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Notifications - BookNest</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav id="navbar"></nav>
+  <main class="container narrow">
+    <div class="card">
+      <h1>Notifications</h1>
+      <div id="message" class="message" hidden></div>
+      <p><strong id="notif-unread">0 unread</strong> &middot; <span id="notif-shown" class="muted"></span></p>
+
+      <form id="notif-form" novalidate>
+        <div class="row">
+          <div>
+            <label for="notif-limit">How many to show (1-50)</label>
+            <input id="notif-limit" name="limit" type="text" inputmode="numeric" value="10">
+          </div>
+        </div>
+        <button id="notif-load" type="submit">Show</button>
+        <button id="notif-read-all" type="button" class="secondary">Mark all as read</button>
+      </form>
+
+      <p id="notif-empty" class="muted" hidden>You have no notifications</p>
+      <div id="notif-list"></div>
+    </div>
+  </main>
+  <script src="js/common.js"></script>
+  <script src="js/notifications.js"></script>
+</body>
+</html>

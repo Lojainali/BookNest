@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - Decimal price 99.99 is accepted and shown</description>
+   <name>S3-KAT-20</name>
+   <tag>S3, Book management (admin), EP</tag>
+   <comment>Expected: success message &quot;Book added successfully&quot;; #admin-books shows &quot;99.99 EGP&quot;</comment>
+   <testCaseGuid>9e4a60a1-da08-46b5-84ff-abcfcd02905b</testCaseGuid>
+</TestCaseEntity>

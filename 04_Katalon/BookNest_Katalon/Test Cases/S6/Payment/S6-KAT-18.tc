@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - Card number containing letters is rejected</description>
+   <name>S6-KAT-18</name>
+   <tag>S6, Payment, EP</tag>
+   <comment>Expected: error message &quot;Card number must be exactly 16 digits&quot;</comment>
+   <testCaseGuid>2b593396-62c9-4bf5-b662-ee6aa5d9996e</testCaseGuid>
+</TestCaseEntity>

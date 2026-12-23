@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - Age written as text is rejected</description>
+   <name>S1-KAT-14</name>
+   <tag>S1, Signup, EP</tag>
+   <comment>Expected: error message &quot;Age must be a whole number between 18 and 99&quot;</comment>
+   <testCaseGuid>c46e8040-3ac6-428b-90a2-7d44b2a54188</testCaseGuid>
+</TestCaseEntity>

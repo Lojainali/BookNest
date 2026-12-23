@@ -1,0 +1,24 @@
+{
+  "name": "booknest-api-tests",
+  "version": "1.0.0",
+  "description": "CS442 - API tests for BookNest: Jest (fetch) + Postman collection",
+  "scripts": {
+    "test": "jest",
+    "test:S1": "jest tests/S1",
+    "test:S2": "jest tests/S2",
+    "test:S3": "jest tests/S3",
+    "test:S4": "jest tests/S4",
+    "test:S5": "jest tests/S5",
+    "test:S6": "jest tests/S6",
+    "postman": "newman run postman/BookNest.postman_collection.json -r cli,htmlextra --reporter-htmlextra-export reports/postman/postman-report.html"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "jest": "^30.5.2",
+    "jest-html-reporter": "^4.4.3",
+    "newman": "^6.2.3",
+    "newman-reporter-htmlextra": "^1.23.1"
+  }
+}

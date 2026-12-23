@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>BVA - New password of 20 characters (maximum) is accepted</description>
+   <name>S6-KAT-02</name>
+   <tag>S6, Password reset, BVA</tag>
+   <comment>Expected: goes to login.html; success message &quot;Password has been reset&quot;</comment>
+   <testCaseGuid>e66531b8-8d4c-44d0-a2db-242ace13587a</testCaseGuid>
+</TestCaseEntity>

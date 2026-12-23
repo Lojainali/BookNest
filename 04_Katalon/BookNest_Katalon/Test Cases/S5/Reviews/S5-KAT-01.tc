@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>BVA - Rating 2 (minimum + 1) is accepted</description>
+   <name>S5-KAT-01</name>
+   <tag>S5, Reviews, BVA</tag>
+   <comment>Expected: success message &quot;Review added successfully&quot;; #avg-rating shows &quot;2&quot;</comment>
+   <testCaseGuid>ffafcf9d-7008-4af8-8c00-5a3e2c69d5a0</testCaseGuid>
+</TestCaseEntity>

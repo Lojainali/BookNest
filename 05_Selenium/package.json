@@ -1,0 +1,22 @@
+{
+  "name": "booknest-selenium-tests",
+  "version": "1.0.0",
+  "description": "CS442 - Selenium WebDriver (JavaScript) tests for the BookNest website",
+  "scripts": {
+    "test": "mocha \"tests/**/*.test.js\"",
+    "test:S1": "mocha \"tests/S1/*.test.js\" --reporter-options reportDir=reports/S1,reportFilename=S1-selenium-report",
+    "test:S2": "mocha \"tests/S2/*.test.js\" --reporter-options reportDir=reports/S2,reportFilename=S2-selenium-report",
+    "test:S3": "mocha \"tests/S3/*.test.js\" --reporter-options reportDir=reports/S3,reportFilename=S3-selenium-report",
+    "test:S4": "mocha \"tests/S4/*.test.js\" --reporter-options reportDir=reports/S4,reportFilename=S4-selenium-report",
+    "test:S5": "mocha \"tests/S5/*.test.js\" --reporter-options reportDir=reports/S5,reportFilename=S5-selenium-report",
+    "test:S6": "mocha \"tests/S6/*.test.js\" --reporter-options reportDir=reports/S6,reportFilename=S6-selenium-report"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "mocha": "^12.0.3",
+    "mochawesome": "^8.1.1",
+    "selenium-webdriver": "^4.51.0"
+  }
+}

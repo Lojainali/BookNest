@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - Deleting a notification lowers the total</description>
+   <name>S2-KAT-17</name>
+   <tag>S2, Notifications, EP</tag>
+   <comment>Expected: success message &quot;Notification deleted&quot;; #notif-shown shows &quot;Showing 10 of 54&quot;</comment>
+   <testCaseGuid>934c8fe6-ae60-475f-a533-52ed7ec8727c</testCaseGuid>
+</TestCaseEntity>

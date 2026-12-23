@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - Negative limit is rejected</description>
+   <name>S2-KAT-15</name>
+   <tag>S2, Notifications, EP</tag>
+   <comment>Expected: error message &quot;Limit must be a whole number between 1 and 50&quot;</comment>
+   <testCaseGuid>147abf4c-95ec-4c06-81a9-d4099910a382</testCaseGuid>
+</TestCaseEntity>

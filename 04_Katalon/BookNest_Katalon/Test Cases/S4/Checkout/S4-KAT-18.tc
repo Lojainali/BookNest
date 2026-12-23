@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - The new order appears as pending in My orders</description>
+   <name>S4-KAT-18</name>
+   <tag>S4, Checkout, EP</tag>
+   <comment>Expected: 4 x [data-testid='order-row']; 2 x .order-status.pending</comment>
+   <testCaseGuid>aa1e667a-12a1-4258-add5-4c50297a079e</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>BVA - Adding 8 to 2 copies already in the cart reaches exactly 10</description>
+   <name>S4-KAT-06</name>
+   <tag>S4, Cart, BVA</tag>
+   <comment>Expected: success message &quot;Cart now has 10 item(s)&quot;</comment>
+   <testCaseGuid>bed92881-c34e-4d5d-ba3f-6cd4b27a643c</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>BVA - After removing one, a new book can be added again (20 / 20)</description>
+   <name>S5-KAT-15</name>
+   <tag>S5, Wishlist, BVA</tag>
+   <comment>Expected: success message &quot;Added to wishlist (20/20)&quot;</comment>
+   <testCaseGuid>7c8feb1c-46b5-4372-8ce0-eec936160590</testCaseGuid>
+</TestCaseEntity>

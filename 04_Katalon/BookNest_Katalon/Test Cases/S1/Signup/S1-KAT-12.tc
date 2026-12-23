@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>BVA - Age 98 (maximum - 1) is accepted</description>
+   <name>S1-KAT-12</name>
+   <tag>S1, Signup, BVA</tag>
+   <comment>Expected: goes to login.html; success message &quot;Account created successfully&quot;</comment>
+   <testCaseGuid>02e83d5c-3ed8-4ee0-be61-aee0cea2116d</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - Open a book from the search results</description>
+   <name>S3-KAT-09</name>
+   <tag>S3, Search books, EP</tag>
+   <comment>Expected: goes to book.html; #book-title shows &quot;The Hobbit&quot;; #book-author shows &quot;J.R.R. Tolkien&quot;</comment>
+   <testCaseGuid>05565fe5-d557-4c3c-b554-0e8c75c50296</testCaseGuid>
+</TestCaseEntity>

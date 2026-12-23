@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - Address made only of spaces is rejected</description>
+   <name>S4-KAT-13</name>
+   <tag>S4, Checkout, EP</tag>
+   <comment>Expected: error message &quot;Address must be 10-100 characters&quot;</comment>
+   <testCaseGuid>67d752e5-4e16-4aa0-ad4e-3b172d3ce999</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>BVA - Expiry month 1 (minimum) is accepted</description>
+   <name>S6-KAT-11</name>
+   <tag>S6, Payment, BVA</tag>
+   <comment>Expected: success message &quot;Payment successful&quot;</comment>
+   <testCaseGuid>36918c5c-fe2f-4553-b88d-a369c5a64abe</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,251 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+S1 - All cases,Chrome 158.0.8127.107,All Katalon cases of S1,,04-12-2026 17:14:57,04-12-2026 17:16:36,1m - 39.529s,PASSED
+,,,,,,,
+Test Cases/S1/Login/S1-KAT-01,Chrome 158.0.8127.107,BVA - Login with a 9-character password (minimum + 1),"S1, Login, BVA",04-12-2026 17:14:57,04-12-2026 17:15:04,7.354s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:14:57,04-12-2026 17:14:57,0.243s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:14:57,04-12-2026 17:15:00,2.745s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:15:00,04-12-2026 17:15:00,0.052s,PASSED
+"BN.openPage(""login.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:00,04-12-2026 17:15:01,0.623s,PASSED
+"setText(findTestObject(""Login/login-email""), ""admin@booknest.test"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:01,04-12-2026 17:15:02,0.684s,PASSED
+"setText(findTestObject(""Login/login-password""), ""Admin1234"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:02,04-12-2026 17:15:02,0.593s,PASSED
+"click(findTestObject(""Login/login-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:15:02,04-12-2026 17:15:02,0.308s,PASSED
+"BN.verifyUrlContains(""index.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:02,04-12-2026 17:15:03,0.323s,PASSED
+"BN.verifyMessage(""success"", ""Login successful"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:03,04-12-2026 17:15:04,0.956s,PASSED
+"BN.verifyTextContains(findTestObject(""Common/nav-user""), ""Hi, Admin User"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:04,04-12-2026 17:15:04,0.242s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:15:04,04-12-2026 17:15:04,0.276s,PASSED
+,,,,,,,
+Test Cases/S1/Login/S1-KAT-02,Chrome 158.0.8127.107,"BVA - Wrong password of 19 characters (maximum - 1) is checked, 4 attempts left","S1, Login, BVA",04-12-2026 17:15:04,04-12-2026 17:15:09,4.348s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:15:04,04-12-2026 17:15:04,0.164s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:15:04,04-12-2026 17:15:05,0.899s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:15:05,04-12-2026 17:15:05,0.040s,PASSED
+"BN.openPage(""login.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:05,04-12-2026 17:15:06,0.558s,PASSED
+"setText(findTestObject(""Login/login-email""), ""omar@booknest.test"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:06,04-12-2026 17:15:07,0.613s,PASSED
+"setText(findTestObject(""Login/login-password""), ""Omar2026Omar2026Oma"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:07,04-12-2026 17:15:07,0.589s,PASSED
+"click(findTestObject(""Login/login-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:15:07,04-12-2026 17:15:08,0.305s,PASSED
+"BN.verifyMessage(""error"", ""Invalid email or password. 4 attempts left"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:08,04-12-2026 17:15:08,0.917s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:15:08,04-12-2026 17:15:09,0.206s,PASSED
+,,,,,,,
+Test Cases/S1/Login/S1-KAT-03,Chrome 158.0.8127.107,EP - Email typed in capital letters still logs in,"S1, Login, EP",04-12-2026 17:15:09,04-12-2026 17:15:13,4.481s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:15:09,04-12-2026 17:15:09,0.158s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:15:09,04-12-2026 17:15:10,0.804s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:15:10,04-12-2026 17:15:10,0.039s,PASSED
+"BN.openPage(""login.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:10,04-12-2026 17:15:10,0.546s,PASSED
+"setText(findTestObject(""Login/login-email""), ""SARA@BOOKNEST.TEST"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:10,04-12-2026 17:15:11,0.597s,PASSED
+"setText(findTestObject(""Login/login-password""), ""Sara1234"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:11,04-12-2026 17:15:11,0.586s,PASSED
+"click(findTestObject(""Login/login-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:15:11,04-12-2026 17:15:12,0.291s,PASSED
+"BN.verifyUrlContains(""index.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:12,04-12-2026 17:15:12,0.286s,PASSED
+"BN.verifyMessage(""success"", ""Login successful"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:12,04-12-2026 17:15:13,0.909s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:15:13,04-12-2026 17:15:13,0.221s,PASSED
+,,,,,,,
+Test Cases/S1/Login/S1-KAT-04,Chrome 158.0.8127.107,EP - Locked account cannot log in even with the right password,"S1, Login, EP",04-12-2026 17:15:13,04-12-2026 17:15:17,4.084s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:15:13,04-12-2026 17:15:13,0.159s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:15:13,04-12-2026 17:15:14,0.796s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:15:14,04-12-2026 17:15:14,0.040s,PASSED
+"BN.openPage(""login.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:14,04-12-2026 17:15:15,0.573s,PASSED
+"setText(findTestObject(""Login/login-email""), ""locked@booknest.test"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:15,04-12-2026 17:15:15,0.593s,PASSED
+"setText(findTestObject(""Login/login-password""), ""Locked123"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:15,04-12-2026 17:15:16,0.568s,PASSED
+"click(findTestObject(""Login/login-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:15:16,04-12-2026 17:15:16,0.288s,PASSED
+"BN.verifyMessage(""error"", ""Account locked after 5 failed attempts"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:16,04-12-2026 17:15:17,0.821s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:15:17,04-12-2026 17:15:17,0.205s,PASSED
+,,,,,,,
+Test Cases/S1/Login/S1-KAT-05,Chrome 158.0.8127.107,EP - Spaces around the email are ignored,"S1, Login, EP",04-12-2026 17:15:17,04-12-2026 17:15:22,4.415s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:15:17,04-12-2026 17:15:17,0.161s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:15:17,04-12-2026 17:15:18,0.763s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:15:18,04-12-2026 17:15:18,0.047s,PASSED
+"BN.openPage(""login.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:18,04-12-2026 17:15:19,0.542s,PASSED
+"setText(findTestObject(""Login/login-email""), ""  sara@booknest.test  "")",Chrome 158.0.8127.107,,,04-12-2026 17:15:19,04-12-2026 17:15:19,0.585s,PASSED
+"setText(findTestObject(""Login/login-password""), ""Sara1234"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:19,04-12-2026 17:15:20,0.583s,PASSED
+"click(findTestObject(""Login/login-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:15:20,04-12-2026 17:15:20,0.288s,PASSED
+"BN.verifyUrlContains(""index.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:20,04-12-2026 17:15:20,0.278s,PASSED
+"BN.verifyMessage(""success"", ""Login successful"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:20,04-12-2026 17:15:21,0.920s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:15:21,04-12-2026 17:15:22,0.208s,PASSED
+,,,,,,,
+Test Cases/S1/Login/S1-KAT-06,Chrome 158.0.8127.107,"EP - Email with no domain after ""@"" is rejected","S1, Login, EP",04-12-2026 17:15:22,04-12-2026 17:15:26,3.916s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:15:22,04-12-2026 17:15:22,0.164s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:15:22,04-12-2026 17:15:23,0.752s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:15:23,04-12-2026 17:15:23,0.045s,PASSED
+"BN.openPage(""login.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:23,04-12-2026 17:15:23,0.560s,PASSED
+"setText(findTestObject(""Login/login-email""), ""sara@"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:23,04-12-2026 17:15:24,0.579s,PASSED
+"setText(findTestObject(""Login/login-password""), ""Sara1234"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:24,04-12-2026 17:15:24,0.572s,PASSED
+"click(findTestObject(""Login/login-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:15:24,04-12-2026 17:15:25,0.285s,PASSED
+"BN.verifyMessage(""error"", ""Please enter a valid email"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:25,04-12-2026 17:15:25,0.693s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:15:25,04-12-2026 17:15:26,0.222s,PASSED
+,,,,,,,
+Test Cases/S1/Login/S1-KAT-07,Chrome 158.0.8127.107,BVA - Empty password (length 0) is rejected,"S1, Login, BVA",04-12-2026 17:15:26,04-12-2026 17:15:29,3.878s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:15:26,04-12-2026 17:15:26,0.167s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:15:26,04-12-2026 17:15:26,0.724s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:15:26,04-12-2026 17:15:26,0.027s,PASSED
+"BN.openPage(""login.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:26,04-12-2026 17:15:27,0.547s,PASSED
+"setText(findTestObject(""Login/login-email""), ""sara@booknest.test"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:27,04-12-2026 17:15:28,0.591s,PASSED
+"setText(findTestObject(""Login/login-password""), """")",Chrome 158.0.8127.107,,,04-12-2026 17:15:28,04-12-2026 17:15:28,0.558s,PASSED
+"click(findTestObject(""Login/login-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:15:28,04-12-2026 17:15:28,0.302s,PASSED
+"BN.verifyMessage(""error"", ""Password must be 8-20 characters"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:28,04-12-2026 17:15:29,0.699s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:15:29,04-12-2026 17:15:29,0.222s,PASSED
+,,,,,,,
+Test Cases/S1/Login/S1-KAT-08,Chrome 158.0.8127.107,BVA - Correct password after 3 failed logins logs in,"S1, Login, BVA",04-12-2026 17:15:29,04-12-2026 17:15:34,4.474s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:15:29,04-12-2026 17:15:30,0.159s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:15:30,04-12-2026 17:15:30,0.831s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:15:30,04-12-2026 17:15:30,0.044s,PASSED
+"BN.openPage(""login.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:30,04-12-2026 17:15:31,0.545s,PASSED
+"setText(findTestObject(""Login/login-email""), ""three@booknest.test"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:31,04-12-2026 17:15:32,0.591s,PASSED
+"setText(findTestObject(""Login/login-password""), ""Three1234"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:32,04-12-2026 17:15:32,0.573s,PASSED
+"click(findTestObject(""Login/login-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:15:32,04-12-2026 17:15:32,0.290s,PASSED
+"BN.verifyUrlContains(""index.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:32,04-12-2026 17:15:33,0.274s,PASSED
+"BN.verifyMessage(""success"", ""Login successful"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:33,04-12-2026 17:15:34,0.907s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:15:34,04-12-2026 17:15:34,0.221s,PASSED
+,,,,,,,
+Test Cases/S1/Login/S1-KAT-09,Chrome 158.0.8127.107,EP - SQL-injection text in the email field is rejected,"S1, Login, EP",04-12-2026 17:15:34,04-12-2026 17:15:38,3.955s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:15:34,04-12-2026 17:15:34,0.163s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:15:34,04-12-2026 17:15:35,0.756s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:15:35,04-12-2026 17:15:35,0.041s,PASSED
+"BN.openPage(""login.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:35,04-12-2026 17:15:35,0.557s,PASSED
+"setText(findTestObject(""Login/login-email""), ""' OR 1=1 --"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:35,04-12-2026 17:15:36,0.604s,PASSED
+"setText(findTestObject(""Login/login-password""), ""Anything1"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:36,04-12-2026 17:15:37,0.574s,PASSED
+"click(findTestObject(""Login/login-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:15:37,04-12-2026 17:15:37,0.293s,PASSED
+"BN.verifyMessage(""error"", ""Please enter a valid email"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:37,04-12-2026 17:15:38,0.689s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:15:38,04-12-2026 17:15:38,0.239s,PASSED
+,,,,,,,
+Test Cases/S1/Login/S1-KAT-10,Chrome 158.0.8127.107,EP - Logged-in user logs out,"S1, Login, EP",04-12-2026 17:15:38,04-12-2026 17:15:45,6.967s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:15:38,04-12-2026 17:15:38,0.159s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:15:38,04-12-2026 17:15:39,0.812s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:15:39,04-12-2026 17:15:39,0.036s,PASSED
+"BN.loginAs(""sara@booknest.test"", ""Sara1234"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:39,04-12-2026 17:15:42,2.946s,PASSED
+"BN.openPage(""index.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:42,04-12-2026 17:15:43,0.704s,PASSED
+"click(findTestObject(""Common/nav-logout""))",Chrome 158.0.8127.107,,,04-12-2026 17:15:43,04-12-2026 17:15:43,0.284s,PASSED
+"BN.verifyMessage(""success"", ""Logged out successfully"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:43,04-12-2026 17:15:44,1.547s,PASSED
+"BN.verifyTextContains(findTestObject(""Common/nav-login""), ""Log in"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:44,04-12-2026 17:15:45,0.237s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:15:45,04-12-2026 17:15:45,0.207s,PASSED
+,,,,,,,
+Test Cases/S1/Signup/S1-KAT-11,Chrome 158.0.8127.107,BVA - Age 19 (minimum + 1) is accepted,"S1, Signup, BVA",04-12-2026 17:15:45,04-12-2026 17:15:50,5.280s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:15:45,04-12-2026 17:15:45,0.162s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:15:45,04-12-2026 17:15:46,0.760s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:15:46,04-12-2026 17:15:46,0.042s,PASSED
+"BN.openPage(""signup.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:46,04-12-2026 17:15:46,0.547s,PASSED
+"setText(findTestObject(""Signup/signup-name""), ""Nour Adel"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:46,04-12-2026 17:15:47,0.589s,PASSED
+"setText(findTestObject(""Signup/signup-email""), ""nour19@booknest.test"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:47,04-12-2026 17:15:48,0.573s,PASSED
+"setText(findTestObject(""Signup/signup-password""), ""Nour1234"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:48,04-12-2026 17:15:48,0.555s,PASSED
+"setText(findTestObject(""Signup/signup-age""), ""19"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:48,04-12-2026 17:15:49,0.554s,PASSED
+"click(findTestObject(""Signup/signup-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:15:49,04-12-2026 17:15:49,0.285s,PASSED
+"BN.verifyUrlContains(""login.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:49,04-12-2026 17:15:49,0.275s,PASSED
+"BN.verifyMessage(""success"", ""Account created successfully"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:49,04-12-2026 17:15:50,0.691s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:15:50,04-12-2026 17:15:50,0.206s,PASSED
+,,,,,,,
+Test Cases/S1/Signup/S1-KAT-12,Chrome 158.0.8127.107,BVA - Age 98 (maximum - 1) is accepted,"S1, Signup, BVA",04-12-2026 17:15:50,04-12-2026 17:15:55,5.318s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:15:50,04-12-2026 17:15:50,0.157s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:15:50,04-12-2026 17:15:51,0.772s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:15:51,04-12-2026 17:15:51,0.042s,PASSED
+"BN.openPage(""signup.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:51,04-12-2026 17:15:52,0.587s,PASSED
+"setText(findTestObject(""Signup/signup-name""), ""Hassan Fathy"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:52,04-12-2026 17:15:52,0.580s,PASSED
+"setText(findTestObject(""Signup/signup-email""), ""hassan98@booknest.test"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:52,04-12-2026 17:15:53,0.574s,PASSED
+"setText(findTestObject(""Signup/signup-password""), ""Hassan123"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:53,04-12-2026 17:15:53,0.548s,PASSED
+"setText(findTestObject(""Signup/signup-age""), ""98"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:53,04-12-2026 17:15:54,0.548s,PASSED
+"click(findTestObject(""Signup/signup-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:15:54,04-12-2026 17:15:54,0.281s,PASSED
+"BN.verifyUrlContains(""login.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:54,04-12-2026 17:15:55,0.278s,PASSED
+"BN.verifyMessage(""success"", ""Account created successfully"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:55,04-12-2026 17:15:55,0.690s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:15:55,04-12-2026 17:15:55,0.222s,PASSED
+,,,,,,,
+Test Cases/S1/Signup/S1-KAT-13,Chrome 158.0.8127.107,BVA - Age 99 (maximum) is accepted,"S1, Signup, BVA",04-12-2026 17:15:55,04-12-2026 17:16:01,5.390s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:15:55,04-12-2026 17:15:56,0.160s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:15:56,04-12-2026 17:15:56,0.876s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:15:56,04-12-2026 17:15:57,0.032s,PASSED
+"BN.openPage(""signup.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:57,04-12-2026 17:15:57,0.543s,PASSED
+"setText(findTestObject(""Signup/signup-name""), ""Fatma Ali"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:57,04-12-2026 17:15:58,0.580s,PASSED
+"setText(findTestObject(""Signup/signup-email""), ""fatma99@booknest.test"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:58,04-12-2026 17:15:58,0.571s,PASSED
+"setText(findTestObject(""Signup/signup-password""), ""Fatma123"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:58,04-12-2026 17:15:59,0.546s,PASSED
+"setText(findTestObject(""Signup/signup-age""), ""99"")",Chrome 158.0.8127.107,,,04-12-2026 17:15:59,04-12-2026 17:15:59,0.553s,PASSED
+"click(findTestObject(""Signup/signup-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:15:59,04-12-2026 17:16:00,0.282s,PASSED
+"BN.verifyUrlContains(""login.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:16:00,04-12-2026 17:16:00,0.278s,PASSED
+"BN.verifyMessage(""success"", ""Account created successfully"")",Chrome 158.0.8127.107,,,04-12-2026 17:16:00,04-12-2026 17:16:01,0.693s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:16:01,04-12-2026 17:16:01,0.237s,PASSED
+,,,,,,,
+Test Cases/S1/Signup/S1-KAT-14,Chrome 158.0.8127.107,EP - Age written as text is rejected,"S1, Signup, EP",04-12-2026 17:16:01,04-12-2026 17:16:06,5.052s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:16:01,04-12-2026 17:16:01,0.159s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:16:01,04-12-2026 17:16:02,0.806s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:16:02,04-12-2026 17:16:02,0.039s,PASSED
+"BN.openPage(""signup.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:16:02,04-12-2026 17:16:02,0.541s,PASSED
+"setText(findTestObject(""Signup/signup-name""), ""Text Age"")",Chrome 158.0.8127.107,,,04-12-2026 17:16:02,04-12-2026 17:16:03,0.573s,PASSED
+"setText(findTestObject(""Signup/signup-email""), ""textage@booknest.test"")",Chrome 158.0.8127.107,,,04-12-2026 17:16:03,04-12-2026 17:16:04,0.564s,PASSED
+"setText(findTestObject(""Signup/signup-password""), ""Text1234"")",Chrome 158.0.8127.107,,,04-12-2026 17:16:04,04-12-2026 17:16:04,0.549s,PASSED
+"setText(findTestObject(""Signup/signup-age""), ""twenty"")",Chrome 158.0.8127.107,,,04-12-2026 17:16:04,04-12-2026 17:16:05,0.560s,PASSED
+"click(findTestObject(""Signup/signup-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:16:05,04-12-2026 17:16:05,0.293s,PASSED
+"BN.verifyMessage(""error"", ""Age must be a whole number between 18 and 99"")",Chrome 158.0.8127.107,,,04-12-2026 17:16:05,04-12-2026 17:16:06,0.692s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:16:06,04-12-2026 17:16:06,0.239s,PASSED
+,,,,,,,
+Test Cases/S1/Signup/S1-KAT-15,Chrome 158.0.8127.107,EP - Decimal age is rejected,"S1, Signup, EP",04-12-2026 17:16:06,04-12-2026 17:16:11,5.048s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:16:06,04-12-2026 17:16:06,0.157s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:16:06,04-12-2026 17:16:07,0.785s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:16:07,04-12-2026 17:16:07,0.045s,PASSED
+"BN.openPage(""signup.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:16:07,04-12-2026 17:16:07,0.556s,PASSED
+"setText(findTestObject(""Signup/signup-name""), ""Decimal Age"")",Chrome 158.0.8127.107,,,04-12-2026 17:16:07,04-12-2026 17:16:08,0.586s,PASSED
+"setText(findTestObject(""Signup/signup-email""), ""decimal@booknest.test"")",Chrome 158.0.8127.107,,,04-12-2026 17:16:08,04-12-2026 17:16:09,0.578s,PASSED
+"setText(findTestObject(""Signup/signup-password""), ""Deci1234"")",Chrome 158.0.8127.107,,,04-12-2026 17:16:09,04-12-2026 17:16:09,0.549s,PASSED
+"setText(findTestObject(""Signup/signup-age""), ""25.5"")",Chrome 158.0.8127.107,,,04-12-2026 17:16:09,04-12-2026 17:16:10,0.562s,PASSED
+"click(findTestObject(""Signup/signup-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:16:10,04-12-2026 17:16:10,0.294s,PASSED
+"BN.verifyMessage(""error"", ""Age must be a whole number between 18 and 99"")",Chrome 158.0.8127.107,,,04-12-2026 17:16:10,04-12-2026 17:16:11,0.695s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:16:11,04-12-2026 17:16:11,0.205s,PASSED
+,,,,,,,
+Test Cases/S1/Signup/S1-KAT-16,Chrome 158.0.8127.107,BVA - Password of 7 characters is rejected (minimum - 1),"S1, Signup, BVA",04-12-2026 17:16:11,04-12-2026 17:16:16,5.036s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:16:11,04-12-2026 17:16:11,0.167s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:16:11,04-12-2026 17:16:12,0.789s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:16:12,04-12-2026 17:16:12,0.032s,PASSED
+"BN.openPage(""signup.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:16:12,04-12-2026 17:16:12,0.559s,PASSED
+"setText(findTestObject(""Signup/signup-name""), ""Short Pass"")",Chrome 158.0.8127.107,,,04-12-2026 17:16:12,04-12-2026 17:16:13,0.577s,PASSED
+"setText(findTestObject(""Signup/signup-email""), ""short@booknest.test"")",Chrome 158.0.8127.107,,,04-12-2026 17:16:13,04-12-2026 17:16:14,0.564s,PASSED
+"setText(findTestObject(""Signup/signup-password""), ""Abcd123"")",Chrome 158.0.8127.107,,,04-12-2026 17:16:14,04-12-2026 17:16:14,0.550s,PASSED
+"setText(findTestObject(""Signup/signup-age""), ""25"")",Chrome 158.0.8127.107,,,04-12-2026 17:16:14,04-12-2026 17:16:15,0.550s,PASSED
+"click(findTestObject(""Signup/signup-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:16:15,04-12-2026 17:16:15,0.285s,PASSED
+"BN.verifyMessage(""error"", ""Password must be 8-20 characters"")",Chrome 158.0.8127.107,,,04-12-2026 17:16:15,04-12-2026 17:16:16,0.688s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:16:16,04-12-2026 17:16:16,0.237s,PASSED
+,,,,,,,
+Test Cases/S1/Signup/S1-KAT-17,Chrome 158.0.8127.107,BVA - Password of 20 characters is accepted (maximum),"S1, Signup, BVA",04-12-2026 17:16:16,04-12-2026 17:16:21,5.353s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:16:16,04-12-2026 17:16:16,0.159s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:16:16,04-12-2026 17:16:17,0.827s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:16:17,04-12-2026 17:16:17,0.041s,PASSED
+"BN.openPage(""signup.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:16:17,04-12-2026 17:16:18,0.558s,PASSED
+"setText(findTestObject(""Signup/signup-name""), ""Long Pass"")",Chrome 158.0.8127.107,,,04-12-2026 17:16:18,04-12-2026 17:16:18,0.580s,PASSED
+"setText(findTestObject(""Signup/signup-email""), ""long20@booknest.test"")",Chrome 158.0.8127.107,,,04-12-2026 17:16:18,04-12-2026 17:16:19,0.570s,PASSED
+"setText(findTestObject(""Signup/signup-password""), ""Abcdefghij1234567890"")",Chrome 158.0.8127.107,,,04-12-2026 17:16:19,04-12-2026 17:16:19,0.551s,PASSED
+"setText(findTestObject(""Signup/signup-age""), ""25"")",Chrome 158.0.8127.107,,,04-12-2026 17:16:19,04-12-2026 17:16:20,0.556s,PASSED
+"click(findTestObject(""Signup/signup-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:16:20,04-12-2026 17:16:20,0.280s,PASSED
+"BN.verifyUrlContains(""login.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:16:20,04-12-2026 17:16:20,0.277s,PASSED
+"BN.verifyMessage(""success"", ""Account created successfully"")",Chrome 158.0.8127.107,,,04-12-2026 17:16:20,04-12-2026 17:16:21,0.693s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:16:21,04-12-2026 17:16:21,0.223s,PASSED
+,,,,,,,
+Test Cases/S1/Signup/S1-KAT-18,Chrome 158.0.8127.107,BVA - Password of 21 characters is rejected (maximum + 1),"S1, Signup, BVA",04-12-2026 17:16:21,04-12-2026 17:16:26,5.006s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:16:21,04-12-2026 17:16:22,0.176s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:16:22,04-12-2026 17:16:22,0.742s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:16:22,04-12-2026 17:16:22,0.040s,PASSED
+"BN.openPage(""signup.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:16:22,04-12-2026 17:16:23,0.555s,PASSED
+"setText(findTestObject(""Signup/signup-name""), ""Too Long"")",Chrome 158.0.8127.107,,,04-12-2026 17:16:23,04-12-2026 17:16:23,0.579s,PASSED
+"setText(findTestObject(""Signup/signup-email""), ""long21@booknest.test"")",Chrome 158.0.8127.107,,,04-12-2026 17:16:23,04-12-2026 17:16:24,0.570s,PASSED
+"setText(findTestObject(""Signup/signup-password""), ""Abcdefghij12345678901"")",Chrome 158.0.8127.107,,,04-12-2026 17:16:24,04-12-2026 17:16:25,0.552s,PASSED
+"setText(findTestObject(""Signup/signup-age""), ""25"")",Chrome 158.0.8127.107,,,04-12-2026 17:16:25,04-12-2026 17:16:25,0.558s,PASSED
+"click(findTestObject(""Signup/signup-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:16:25,04-12-2026 17:16:25,0.283s,PASSED
+"BN.verifyMessage(""error"", ""Password must be 8-20 characters"")",Chrome 158.0.8127.107,,,04-12-2026 17:16:25,04-12-2026 17:16:26,0.702s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:16:26,04-12-2026 17:16:26,0.209s,PASSED
+,,,,,,,
+Test Cases/S1/Signup/S1-KAT-19,Chrome 158.0.8127.107,"EP - Email without a domain ending ("".com"") is rejected","S1, Signup, EP",04-12-2026 17:16:26,04-12-2026 17:16:31,5.011s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:16:26,04-12-2026 17:16:27,0.161s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:16:27,04-12-2026 17:16:27,0.817s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:16:27,04-12-2026 17:16:27,0.034s,PASSED
+"BN.openPage(""signup.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:16:27,04-12-2026 17:16:28,0.538s,PASSED
+"setText(findTestObject(""Signup/signup-name""), ""Mona Site"")",Chrome 158.0.8127.107,,,04-12-2026 17:16:28,04-12-2026 17:16:28,0.573s,PASSED
+"setText(findTestObject(""Signup/signup-email""), ""mona@site"")",Chrome 158.0.8127.107,,,04-12-2026 17:16:28,04-12-2026 17:16:29,0.563s,PASSED
+"setText(findTestObject(""Signup/signup-password""), ""Mona1234"")",Chrome 158.0.8127.107,,,04-12-2026 17:16:29,04-12-2026 17:16:30,0.549s,PASSED
+"setText(findTestObject(""Signup/signup-age""), ""25"")",Chrome 158.0.8127.107,,,04-12-2026 17:16:30,04-12-2026 17:16:30,0.548s,PASSED
+"click(findTestObject(""Signup/signup-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:16:30,04-12-2026 17:16:30,0.280s,PASSED
+"BN.verifyMessage(""error"", ""Please enter a valid email"")",Chrome 158.0.8127.107,,,04-12-2026 17:16:30,04-12-2026 17:16:31,0.692s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:16:31,04-12-2026 17:16:31,0.220s,PASSED
+,,,,,,,
+Test Cases/S1/Signup/S1-KAT-20,Chrome 158.0.8127.107,EP - Name made only of spaces is rejected,"S1, Signup, EP",04-12-2026 17:16:31,04-12-2026 17:16:36,4.960s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 17:16:31,04-12-2026 17:16:32,0.156s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 17:16:32,04-12-2026 17:16:32,0.765s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 17:16:32,04-12-2026 17:16:32,0.033s,PASSED
+"BN.openPage(""signup.html"")",Chrome 158.0.8127.107,,,04-12-2026 17:16:32,04-12-2026 17:16:33,0.543s,PASSED
+"setText(findTestObject(""Signup/signup-name""), ""   "")",Chrome 158.0.8127.107,,,04-12-2026 17:16:33,04-12-2026 17:16:33,0.574s,PASSED
+"setText(findTestObject(""Signup/signup-email""), ""spaces@booknest.test"")",Chrome 158.0.8127.107,,,04-12-2026 17:16:33,04-12-2026 17:16:34,0.571s,PASSED
+"setText(findTestObject(""Signup/signup-password""), ""Space123"")",Chrome 158.0.8127.107,,,04-12-2026 17:16:34,04-12-2026 17:16:35,0.544s,PASSED
+"setText(findTestObject(""Signup/signup-age""), ""25"")",Chrome 158.0.8127.107,,,04-12-2026 17:16:35,04-12-2026 17:16:35,0.546s,PASSED
+"click(findTestObject(""Signup/signup-submit""))",Chrome 158.0.8127.107,,,04-12-2026 17:16:35,04-12-2026 17:16:35,0.280s,PASSED
+"BN.verifyMessage(""error"", ""Name must be 3-30 characters"")",Chrome 158.0.8127.107,,,04-12-2026 17:16:35,04-12-2026 17:16:36,0.687s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 17:16:36,04-12-2026 17:16:36,0.206s,PASSED

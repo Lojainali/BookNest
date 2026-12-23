@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - Average rating and number of reviews are shown to visitors</description>
+   <name>S5-KAT-10</name>
+   <tag>S5, Reviews, EP</tag>
+   <comment>Expected: #avg-rating shows &quot;4.5&quot;; #review-count shows &quot;2&quot;</comment>
+   <testCaseGuid>09684c56-878e-4153-ac7a-13392111c6ae</testCaseGuid>
+</TestCaseEntity>

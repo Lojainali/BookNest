@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - Password reset unlocks a locked account</description>
+   <name>S6-KAT-09</name>
+   <tag>S6, Password reset, EP</tag>
+   <comment>Expected: goes to index.html; success message &quot;Login successful&quot;</comment>
+   <testCaseGuid>16d4bf20-006b-4764-928b-84ee40f2ff97</testCaseGuid>
+</TestCaseEntity>

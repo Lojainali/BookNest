@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>BVA - New password of 21 characters is rejected (maximum + 1)</description>
+   <name>S6-KAT-03</name>
+   <tag>S6, Password reset, BVA</tag>
+   <comment>Expected: error message &quot;Password must be 8-20 characters&quot;</comment>
+   <testCaseGuid>bf28c872-6165-4c5e-afd3-7c564692edff</testCaseGuid>
+</TestCaseEntity>

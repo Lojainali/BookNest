@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - Text and category together (&quot;code&quot; in Programming)</description>
+   <name>S3-KAT-04</name>
+   <tag>S3, Search books, EP</tag>
+   <comment>Expected: #result-count shows &quot;2 books found&quot;</comment>
+   <testCaseGuid>bbff42e4-9da3-49f8-8db7-f2d3b6ee3aa3</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - Decimal stock is rejected</description>
+   <name>S3-KAT-14</name>
+   <tag>S3, Book management (admin), EP</tag>
+   <comment>Expected: error message &quot;Stock must be a whole number between 0 and 500&quot;</comment>
+   <testCaseGuid>498e1b75-653a-408c-994e-833e327c7ce0</testCaseGuid>
+</TestCaseEntity>

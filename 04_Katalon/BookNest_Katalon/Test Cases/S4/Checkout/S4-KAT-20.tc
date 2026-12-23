@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - A paid order has no Cancel button, a pending one has</description>
+   <name>S4-KAT-20</name>
+   <tag>S4, Checkout, EP</tag>
+   <comment>Expected: 0 x [data-order-id='c00000000000000000000002'] .order-cancel; 1 x [data-order-id='c00000000000000000000001'] .order-cancel</comment>
+   <testCaseGuid>8a2ca9c3-721b-4272-882c-12695664e656</testCaseGuid>
+</TestCaseEntity>

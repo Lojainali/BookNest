@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - Email with no domain after &quot;@&quot; is rejected</description>
+   <name>S1-KAT-06</name>
+   <tag>S1, Login, EP</tag>
+   <comment>Expected: error message &quot;Please enter a valid email&quot;</comment>
+   <testCaseGuid>c4f6eab5-ecaf-4506-b8ed-926e718918f0</testCaseGuid>
+</TestCaseEntity>

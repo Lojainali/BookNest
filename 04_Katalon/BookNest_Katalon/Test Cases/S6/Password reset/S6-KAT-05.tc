@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - Reset code containing a letter is rejected</description>
+   <name>S6-KAT-05</name>
+   <tag>S6, Password reset, EP</tag>
+   <comment>Expected: error message &quot;Reset code must be exactly 6 digits&quot;</comment>
+   <testCaseGuid>04c5ce7b-813a-486c-b154-c879da7c6730</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign up - BookNest</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav id="navbar"></nav>
+  <main class="container narrow">
+    <div class="card">
+      <h1>Create an account</h1>
+      <div id="message" class="message" hidden></div>
+      <form id="signup-form" novalidate>
+        <label for="signup-name">Full name</label>
+        <input id="signup-name" name="name" type="text">
+        <div class="hint">3-30 characters</div>
+
+        <label for="signup-email">Email</label>
+        <input id="signup-email" name="email" type="text">
+
+        <label for="signup-password">Password</label>
+        <input id="signup-password" name="password" type="password">
+        <div class="hint">8-20 characters, letters and numbers</div>
+
+        <label for="signup-age">Age</label>
+        <input id="signup-age" name="age" type="text" inputmode="numeric">
+        <div class="hint">18-99</div>
+
+        <button id="signup-submit" type="submit">Sign up</button>
+      </form>
+      <p class="muted">Already have an account? <a id="link-login" href="login.html">Log in</a></p>
+    </div>
+  </main>
+  <script src="js/common.js"></script>
+  <script src="js/signup.js"></script>
+</body>
+</html>

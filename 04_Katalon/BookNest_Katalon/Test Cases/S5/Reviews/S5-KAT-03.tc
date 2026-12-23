@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - Rating written as text is rejected</description>
+   <name>S5-KAT-03</name>
+   <tag>S5, Reviews, EP</tag>
+   <comment>Expected: error message &quot;Rating must be a whole number between 1 and 5&quot;</comment>
+   <testCaseGuid>9b5ef17b-8aad-4466-ab03-f597752cb459</testCaseGuid>
+</TestCaseEntity>

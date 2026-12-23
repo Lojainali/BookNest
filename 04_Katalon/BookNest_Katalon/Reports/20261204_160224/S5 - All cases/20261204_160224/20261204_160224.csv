@@ -1,0 +1,234 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+S5 - All cases,Chrome 158.0.8127.107,All Katalon cases of S5,,04-12-2026 16:02:28,04-12-2026 16:04:51,2m - 22.991s,PASSED
+,,,,,,,
+Test Cases/S5/Reviews/S5-KAT-01,Chrome 158.0.8127.107,BVA - Rating 2 (minimum + 1) is accepted,"S5, Reviews, BVA",04-12-2026 16:02:28,04-12-2026 16:02:38,10.112s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 16:02:29,04-12-2026 16:02:29,0.234s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 16:02:29,04-12-2026 16:02:31,2.237s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 16:02:31,04-12-2026 16:02:31,0.062s,PASSED
+"BN.loginAs(""sara@booknest.test"", ""Sara1234"")",Chrome 158.0.8127.107,,,04-12-2026 16:02:31,04-12-2026 16:02:34,2.452s,PASSED
+"BN.openPage(""book.html?id=b00000000000000000000002"")",Chrome 158.0.8127.107,,,04-12-2026 16:02:34,04-12-2026 16:02:34,0.941s,PASSED
+"setText(findTestObject(""BookDetails/review-rating""), ""2"")",Chrome 158.0.8127.107,,,04-12-2026 16:02:34,04-12-2026 16:02:35,0.620s,PASSED
+"setText(findTestObject(""BookDetails/review-comment""), ""Not bad overall."")",Chrome 158.0.8127.107,,,04-12-2026 16:02:35,04-12-2026 16:02:36,0.617s,PASSED
+"click(findTestObject(""BookDetails/review-submit""))",Chrome 158.0.8127.107,,,04-12-2026 16:02:36,04-12-2026 16:02:36,0.309s,PASSED
+"BN.verifyMessage(""success"", ""Review added successfully"")",Chrome 158.0.8127.107,,,04-12-2026 16:02:36,04-12-2026 16:02:38,1.737s,PASSED
+"BN.verifyTextContains(findTestObject(""BookDetails/avg-rating""), ""2"")",Chrome 158.0.8127.107,,,04-12-2026 16:02:38,04-12-2026 16:02:38,0.257s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 16:02:38,04-12-2026 16:02:38,0.278s,PASSED
+,,,,,,,
+Test Cases/S5/Reviews/S5-KAT-02,Chrome 158.0.8127.107,EP - Decimal rating 4.5 is rejected,"S5, Reviews, EP",04-12-2026 16:02:38,04-12-2026 16:02:45,7.045s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 16:02:38,04-12-2026 16:02:39,0.162s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 16:02:39,04-12-2026 16:02:39,0.913s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 16:02:39,04-12-2026 16:02:39,0.046s,PASSED
+"BN.loginAs(""sara@booknest.test"", ""Sara1234"")",Chrome 158.0.8127.107,,,04-12-2026 16:02:39,04-12-2026 16:02:42,2.424s,PASSED
+"BN.openPage(""book.html?id=b00000000000000000000002"")",Chrome 158.0.8127.107,,,04-12-2026 16:02:42,04-12-2026 16:02:43,0.931s,PASSED
+"setText(findTestObject(""BookDetails/review-rating""), ""4.5"")",Chrome 158.0.8127.107,,,04-12-2026 16:02:43,04-12-2026 16:02:43,0.605s,PASSED
+"setText(findTestObject(""BookDetails/review-comment""), ""Almost perfect."")",Chrome 158.0.8127.107,,,04-12-2026 16:02:43,04-12-2026 16:02:44,0.598s,PASSED
+"click(findTestObject(""BookDetails/review-submit""))",Chrome 158.0.8127.107,,,04-12-2026 16:02:44,04-12-2026 16:02:44,0.309s,PASSED
+"BN.verifyMessage(""error"", ""Rating must be a whole number between 1 and 5"")",Chrome 158.0.8127.107,,,04-12-2026 16:02:44,04-12-2026 16:02:45,0.712s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 16:02:45,04-12-2026 16:02:45,0.280s,PASSED
+,,,,,,,
+Test Cases/S5/Reviews/S5-KAT-03,Chrome 158.0.8127.107,EP - Rating written as text is rejected,"S5, Reviews, EP",04-12-2026 16:02:45,04-12-2026 16:02:53,7.574s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 16:02:45,04-12-2026 16:02:46,0.172s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 16:02:46,04-12-2026 16:02:46,0.915s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 16:02:46,04-12-2026 16:02:47,0.059s,PASSED
+"BN.loginAs(""sara@booknest.test"", ""Sara1234"")",Chrome 158.0.8127.107,,,04-12-2026 16:02:47,04-12-2026 16:02:50,3.141s,PASSED
+"BN.openPage(""book.html?id=b00000000000000000000002"")",Chrome 158.0.8127.107,,,04-12-2026 16:02:50,04-12-2026 16:02:50,0.701s,PASSED
+"setText(findTestObject(""BookDetails/review-rating""), ""five"")",Chrome 158.0.8127.107,,,04-12-2026 16:02:50,04-12-2026 16:02:51,0.600s,PASSED
+"setText(findTestObject(""BookDetails/review-comment""), ""Five stars from me."")",Chrome 158.0.8127.107,,,04-12-2026 16:02:51,04-12-2026 16:02:52,0.612s,PASSED
+"click(findTestObject(""BookDetails/review-submit""))",Chrome 158.0.8127.107,,,04-12-2026 16:02:52,04-12-2026 16:02:52,0.306s,PASSED
+"BN.verifyMessage(""error"", ""Rating must be a whole number between 1 and 5"")",Chrome 158.0.8127.107,,,04-12-2026 16:02:52,04-12-2026 16:02:53,0.724s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 16:02:53,04-12-2026 16:02:53,0.280s,PASSED
+,,,,,,,
+Test Cases/S5/Reviews/S5-KAT-04,Chrome 158.0.8127.107,BVA - Comment of 200 characters (maximum) is accepted,"S5, Reviews, BVA",04-12-2026 16:02:53,04-12-2026 16:03:01,8.075s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 16:02:53,04-12-2026 16:02:53,0.161s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 16:02:53,04-12-2026 16:02:54,0.899s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 16:02:54,04-12-2026 16:02:54,0.046s,PASSED
+"BN.loginAs(""sara@booknest.test"", ""Sara1234"")",Chrome 158.0.8127.107,,,04-12-2026 16:02:54,04-12-2026 16:02:56,2.422s,PASSED
+"BN.openPage(""book.html?id=b00000000000000000000002"")",Chrome 158.0.8127.107,,,04-12-2026 16:02:56,04-12-2026 16:02:57,0.929s,PASSED
+"setText(findTestObject(""BookDetails/review-rating""), ""4"")",Chrome 158.0.8127.107,,,04-12-2026 16:02:57,04-12-2026 16:02:58,0.603s,PASSED
+"setText(findTestObject(""BookDetails/review-comment""), ""c"" * 200)",Chrome 158.0.8127.107,,,04-12-2026 16:02:58,04-12-2026 16:02:59,0.724s,PASSED
+"click(findTestObject(""BookDetails/review-submit""))",Chrome 158.0.8127.107,,,04-12-2026 16:02:59,04-12-2026 16:02:59,0.296s,PASSED
+"BN.verifyMessage(""success"", ""Review added successfully"")",Chrome 158.0.8127.107,,,04-12-2026 16:02:59,04-12-2026 16:03:01,1.645s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 16:03:01,04-12-2026 16:03:01,0.287s,PASSED
+,,,,,,,
+Test Cases/S5/Reviews/S5-KAT-05,Chrome 158.0.8127.107,BVA - Comment of 6 characters (minimum + 1) is accepted,"S5, Reviews, BVA",04-12-2026 16:03:01,04-12-2026 16:03:09,8.370s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 16:03:01,04-12-2026 16:03:01,0.164s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 16:03:01,04-12-2026 16:03:02,0.852s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 16:03:02,04-12-2026 16:03:02,0.046s,PASSED
+"BN.loginAs(""sara@booknest.test"", ""Sara1234"")",Chrome 158.0.8127.107,,,04-12-2026 16:03:02,04-12-2026 16:03:05,3.072s,PASSED
+"BN.openPage(""book.html?id=b00000000000000000000002"")",Chrome 158.0.8127.107,,,04-12-2026 16:03:05,04-12-2026 16:03:06,0.712s,PASSED
+"setText(findTestObject(""BookDetails/review-rating""), ""3"")",Chrome 158.0.8127.107,,,04-12-2026 16:03:06,04-12-2026 16:03:06,0.592s,PASSED
+"setText(findTestObject(""BookDetails/review-comment""), ""Superb"")",Chrome 158.0.8127.107,,,04-12-2026 16:03:06,04-12-2026 16:03:07,0.653s,PASSED
+"click(findTestObject(""BookDetails/review-submit""))",Chrome 158.0.8127.107,,,04-12-2026 16:03:07,04-12-2026 16:03:07,0.317s,PASSED
+"BN.verifyMessage(""success"", ""Review added successfully"")",Chrome 158.0.8127.107,,,04-12-2026 16:03:07,04-12-2026 16:03:09,1.641s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 16:03:09,04-12-2026 16:03:09,0.272s,PASSED
+,,,,,,,
+Test Cases/S5/Reviews/S5-KAT-06,Chrome 158.0.8127.107,EP - Comment made only of spaces is rejected,"S5, Reviews, EP",04-12-2026 16:03:09,04-12-2026 16:03:17,7.426s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 16:03:09,04-12-2026 16:03:10,0.159s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 16:03:10,04-12-2026 16:03:10,0.888s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 16:03:10,04-12-2026 16:03:10,0.034s,PASSED
+"BN.loginAs(""sara@booknest.test"", ""Sara1234"")",Chrome 158.0.8127.107,,,04-12-2026 16:03:10,04-12-2026 16:03:14,3.085s,PASSED
+"BN.openPage(""book.html?id=b00000000000000000000002"")",Chrome 158.0.8127.107,,,04-12-2026 16:03:14,04-12-2026 16:03:14,0.703s,PASSED
+"setText(findTestObject(""BookDetails/review-rating""), ""3"")",Chrome 158.0.8127.107,,,04-12-2026 16:03:14,04-12-2026 16:03:15,0.597s,PASSED
+"setText(findTestObject(""BookDetails/review-comment""), ""        "")",Chrome 158.0.8127.107,,,04-12-2026 16:03:15,04-12-2026 16:03:15,0.618s,PASSED
+"click(findTestObject(""BookDetails/review-submit""))",Chrome 158.0.8127.107,,,04-12-2026 16:03:15,04-12-2026 16:03:16,0.308s,PASSED
+"BN.verifyMessage(""error"", ""Comment must be 5-200 characters"")",Chrome 158.0.8127.107,,,04-12-2026 16:03:16,04-12-2026 16:03:16,0.703s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 16:03:16,04-12-2026 16:03:17,0.284s,PASSED
+,,,,,,,
+Test Cases/S5/Reviews/S5-KAT-07,Chrome 158.0.8127.107,EP - Edit my own review (rating 5 -> 3),"S5, Reviews, EP",04-12-2026 16:03:17,04-12-2026 16:03:25,8.652s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 16:03:17,04-12-2026 16:03:17,0.159s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 16:03:17,04-12-2026 16:03:18,0.861s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 16:03:18,04-12-2026 16:03:18,0.030s,PASSED
+"BN.loginAs(""sara@booknest.test"", ""Sara1234"")",Chrome 158.0.8127.107,,,04-12-2026 16:03:18,04-12-2026 16:03:20,2.401s,PASSED
+"BN.openPage(""book.html?id=b00000000000000000000001"")",Chrome 158.0.8127.107,,,04-12-2026 16:03:20,04-12-2026 16:03:21,0.943s,PASSED
+"click(findTestObject(""BookDetails/my_review_edit""))",Chrome 158.0.8127.107,,,04-12-2026 16:03:21,04-12-2026 16:03:22,0.307s,PASSED
+"setText(findTestObject(""BookDetails/review-rating""), ""3"")",Chrome 158.0.8127.107,,,04-12-2026 16:03:22,04-12-2026 16:03:22,0.811s,PASSED
+"setText(findTestObject(""BookDetails/review-comment""), ""Good but long."")",Chrome 158.0.8127.107,,,04-12-2026 16:03:22,04-12-2026 16:03:23,0.629s,PASSED
+"click(findTestObject(""BookDetails/review-submit""))",Chrome 158.0.8127.107,,,04-12-2026 16:03:23,04-12-2026 16:03:23,0.302s,PASSED
+"BN.verifyMessage(""success"", ""Review updated successfully"")",Chrome 158.0.8127.107,,,04-12-2026 16:03:23,04-12-2026 16:03:25,1.652s,PASSED
+"BN.verifyTextContains(findTestObject(""BookDetails/avg-rating""), ""3.5"")",Chrome 158.0.8127.107,,,04-12-2026 16:03:25,04-12-2026 16:03:25,0.239s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 16:03:25,04-12-2026 16:03:25,0.269s,PASSED
+,,,,,,,
+Test Cases/S5/Reviews/S5-KAT-08,Chrome 158.0.8127.107,EP - Delete my own review,"S5, Reviews, EP",04-12-2026 16:03:25,04-12-2026 16:03:33,7.327s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 16:03:25,04-12-2026 16:03:26,0.163s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 16:03:26,04-12-2026 16:03:27,0.850s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 16:03:27,04-12-2026 16:03:27,0.041s,PASSED
+"BN.loginAs(""sara@booknest.test"", ""Sara1234"")",Chrome 158.0.8127.107,,,04-12-2026 16:03:27,04-12-2026 16:03:30,3.061s,PASSED
+"BN.openPage(""book.html?id=b00000000000000000000001"")",Chrome 158.0.8127.107,,,04-12-2026 16:03:30,04-12-2026 16:03:30,0.710s,PASSED
+"click(findTestObject(""BookDetails/my_review_delete""))",Chrome 158.0.8127.107,,,04-12-2026 16:03:30,04-12-2026 16:03:31,0.305s,PASSED
+"BN.verifyMessage(""success"", ""Review deleted successfully"")",Chrome 158.0.8127.107,,,04-12-2026 16:03:31,04-12-2026 16:03:32,1.643s,PASSED
+"BN.verifyTextContains(findTestObject(""BookDetails/review-count""), ""1"")",Chrome 158.0.8127.107,,,04-12-2026 16:03:32,04-12-2026 16:03:32,0.235s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 16:03:32,04-12-2026 16:03:33,0.268s,PASSED
+,,,,,,,
+Test Cases/S5/Reviews/S5-KAT-09,Chrome 158.0.8127.107,EP - Another user's review has no Edit or Delete buttons,"S5, Reviews, EP",04-12-2026 16:03:33,04-12-2026 16:03:42,9.169s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 16:03:33,04-12-2026 16:03:33,0.163s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 16:03:33,04-12-2026 16:03:34,0.894s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 16:03:34,04-12-2026 16:03:34,0.049s,PASSED
+"BN.loginAs(""sara@booknest.test"", ""Sara1234"")",Chrome 158.0.8127.107,,,04-12-2026 16:03:34,04-12-2026 16:03:36,2.365s,PASSED
+"BN.openPage(""book.html?id=b00000000000000000000003"")",Chrome 158.0.8127.107,,,04-12-2026 16:03:36,04-12-2026 16:03:37,0.931s,PASSED
+"BN.verifyTextContains(findTestObject(""BookDetails/review-count""), ""1"")",Chrome 158.0.8127.107,,,04-12-2026 16:03:37,04-12-2026 16:03:37,0.250s,PASSED
+"BN.verifyCount("".review-edit"", 0)",Chrome 158.0.8127.107,,,04-12-2026 16:03:37,04-12-2026 16:03:40,2.117s,PASSED
+"BN.verifyCount("".review-delete"", 0)",Chrome 158.0.8127.107,,,04-12-2026 16:03:40,04-12-2026 16:03:42,2.077s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 16:03:42,04-12-2026 16:03:42,0.279s,PASSED
+,,,,,,,
+Test Cases/S5/Reviews/S5-KAT-10,Chrome 158.0.8127.107,EP - Average rating and number of reviews are shown to visitors,"S5, Reviews, EP",04-12-2026 16:03:42,04-12-2026 16:03:45,2.594s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 16:03:42,04-12-2026 16:03:42,0.166s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 16:03:42,04-12-2026 16:03:43,0.862s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 16:03:43,04-12-2026 16:03:43,0.041s,PASSED
+"BN.openPage(""book.html?id=b00000000000000000000001"")",Chrome 158.0.8127.107,,,04-12-2026 16:03:43,04-12-2026 16:03:44,0.778s,PASSED
+"BN.verifyTextContains(findTestObject(""BookDetails/avg-rating""), ""4.5"")",Chrome 158.0.8127.107,,,04-12-2026 16:03:44,04-12-2026 16:03:44,0.242s,PASSED
+"BN.verifyTextContains(findTestObject(""BookDetails/review-count""), ""2"")",Chrome 158.0.8127.107,,,04-12-2026 16:03:44,04-12-2026 16:03:44,0.242s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 16:03:44,04-12-2026 16:03:45,0.220s,PASSED
+,,,,,,,
+Test Cases/S5/Wishlist/S5-KAT-11,Chrome 158.0.8127.107,BVA - Wishlist with 19 books (maximum - 1) shows 19 / 20,"S5, Wishlist, BVA",04-12-2026 16:03:45,04-12-2026 16:03:50,5.763s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 16:03:45,04-12-2026 16:03:45,0.160s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 16:03:45,04-12-2026 16:03:46,0.958s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 16:03:46,04-12-2026 16:03:46,0.049s,PASSED
+"BN.loginAs(""wish19@booknest.test"", ""Wish1234"")",Chrome 158.0.8127.107,,,04-12-2026 16:03:46,04-12-2026 16:03:49,3.110s,PASSED
+"BN.openPage(""wishlist.html"")",Chrome 158.0.8127.107,,,04-12-2026 16:03:49,04-12-2026 16:03:50,0.723s,PASSED
+"BN.verifyTextContains(findTestObject(""Wishlist/wishlist-count""), ""19 / 20 books"")",Chrome 158.0.8127.107,,,04-12-2026 16:03:50,04-12-2026 16:03:50,0.246s,PASSED
+"BN.verifyCount(""[data-testid='wishlist-item']"", 19)",Chrome 158.0.8127.107,,,04-12-2026 16:03:50,04-12-2026 16:03:50,0.231s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 16:03:50,04-12-2026 16:03:50,0.244s,PASSED
+,,,,,,,
+Test Cases/S5/Wishlist/S5-KAT-12,Chrome 158.0.8127.107,"BVA - Full wishlist (20 books, maximum) shows 20 / 20","S5, Wishlist, BVA",04-12-2026 16:03:50,04-12-2026 16:03:56,5.368s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 16:03:50,04-12-2026 16:03:51,0.165s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 16:03:51,04-12-2026 16:03:51,0.882s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 16:03:51,04-12-2026 16:03:51,0.049s,PASSED
+"BN.loginAs(""wish20@booknest.test"", ""Wish1234"")",Chrome 158.0.8127.107,,,04-12-2026 16:03:51,04-12-2026 16:03:54,3.047s,PASSED
+"BN.openPage(""wishlist.html"")",Chrome 158.0.8127.107,,,04-12-2026 16:03:54,04-12-2026 16:03:55,0.710s,PASSED
+"BN.verifyTextContains(findTestObject(""Wishlist/wishlist-count""), ""20 / 20 books"")",Chrome 158.0.8127.107,,,04-12-2026 16:03:55,04-12-2026 16:03:55,0.252s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 16:03:55,04-12-2026 16:03:56,0.220s,PASSED
+,,,,,,,
+Test Cases/S5/Wishlist/S5-KAT-13,Chrome 158.0.8127.107,BVA - Removing a book from a full wishlist gives 19 / 20,"S5, Wishlist, BVA",04-12-2026 16:03:56,04-12-2026 16:04:03,7.400s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 16:03:56,04-12-2026 16:03:56,0.162s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 16:03:56,04-12-2026 16:03:57,0.859s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 16:03:57,04-12-2026 16:03:57,0.036s,PASSED
+"BN.loginAs(""wish20@booknest.test"", ""Wish1234"")",Chrome 158.0.8127.107,,,04-12-2026 16:03:57,04-12-2026 16:04:00,3.095s,PASSED
+"BN.openPage(""wishlist.html"")",Chrome 158.0.8127.107,,,04-12-2026 16:04:00,04-12-2026 16:04:01,0.703s,PASSED
+"click(findTestObject(""Wishlist/wishlist-item-wishlist-remove"", [""id"":""b00000000000000000000001""]))",Chrome 158.0.8127.107,,,04-12-2026 16:04:01,04-12-2026 16:04:01,0.319s,PASSED
+"BN.verifyMessage(""success"", ""Removed from wishlist"")",Chrome 158.0.8127.107,,,04-12-2026 16:04:01,04-12-2026 16:04:03,1.662s,PASSED
+"BN.verifyTextContains(findTestObject(""Wishlist/wishlist-count""), ""19 / 20 books"")",Chrome 158.0.8127.107,,,04-12-2026 16:04:03,04-12-2026 16:04:03,0.239s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 16:04:03,04-12-2026 16:04:03,0.270s,PASSED
+,,,,,,,
+Test Cases/S5/Wishlist/S5-KAT-14,Chrome 158.0.8127.107,EP - Full wishlist: adding a book already in it reports a duplicate,"S5, Wishlist, EP",04-12-2026 16:04:03,04-12-2026 16:04:09,6.138s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 16:04:03,04-12-2026 16:04:03,0.156s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 16:04:03,04-12-2026 16:04:04,0.925s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 16:04:04,04-12-2026 16:04:04,0.040s,PASSED
+"BN.loginAs(""wish20@booknest.test"", ""Wish1234"")",Chrome 158.0.8127.107,,,04-12-2026 16:04:04,04-12-2026 16:04:07,3.031s,PASSED
+"BN.openPage(""book.html?id=b00000000000000000000001"")",Chrome 158.0.8127.107,,,04-12-2026 16:04:07,04-12-2026 16:04:08,0.707s,PASSED
+"click(findTestObject(""BookDetails/add-to-wishlist""))",Chrome 158.0.8127.107,,,04-12-2026 16:04:08,04-12-2026 16:04:08,0.308s,PASSED
+"BN.verifyMessage(""error"", ""Book is already in your wishlist"")",Chrome 158.0.8127.107,,,04-12-2026 16:04:08,04-12-2026 16:04:09,0.694s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 16:04:09,04-12-2026 16:04:09,0.236s,PASSED
+,,,,,,,
+Test Cases/S5/Wishlist/S5-KAT-15,Chrome 158.0.8127.107,"BVA - After removing one, a new book can be added again (20 / 20)","S5, Wishlist, BVA",04-12-2026 16:04:09,04-12-2026 16:04:18,9.069s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 16:04:09,04-12-2026 16:04:09,0.165s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 16:04:09,04-12-2026 16:04:10,0.952s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 16:04:10,04-12-2026 16:04:10,0.045s,PASSED
+"BN.loginAs(""wish20@booknest.test"", ""Wish1234"")",Chrome 158.0.8127.107,,,04-12-2026 16:04:10,04-12-2026 16:04:14,3.122s,PASSED
+"BN.openPage(""wishlist.html"")",Chrome 158.0.8127.107,,,04-12-2026 16:04:14,04-12-2026 16:04:14,0.706s,PASSED
+"click(findTestObject(""Wishlist/wishlist-item-wishlist-remove"", [""id"":""b00000000000000000000001""]))",Chrome 158.0.8127.107,,,04-12-2026 16:04:14,04-12-2026 16:04:15,0.300s,PASSED
+BN.waitForMessage(),Chrome 158.0.8127.107,,,04-12-2026 16:04:15,04-12-2026 16:04:15,0.908s,PASSED
+"BN.openPage(""book.html?id=b00000000000000000000021"")",Chrome 158.0.8127.107,,,04-12-2026 16:04:15,04-12-2026 16:04:16,0.711s,PASSED
+"click(findTestObject(""BookDetails/add-to-wishlist""))",Chrome 158.0.8127.107,,,04-12-2026 16:04:16,04-12-2026 16:04:16,0.308s,PASSED
+"BN.verifyMessage(""success"", ""Added to wishlist (20/20)"")",Chrome 158.0.8127.107,,,04-12-2026 16:04:16,04-12-2026 16:04:18,1.538s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 16:04:18,04-12-2026 16:04:18,0.271s,PASSED
+,,,,,,,
+Test Cases/S5/Wishlist/S5-KAT-16,Chrome 158.0.8127.107,EP - A book added on its page appears on the wishlist page,"S5, Wishlist, EP",04-12-2026 16:04:18,04-12-2026 16:04:25,6.958s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 16:04:18,04-12-2026 16:04:18,0.163s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 16:04:18,04-12-2026 16:04:19,0.892s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 16:04:19,04-12-2026 16:04:19,0.033s,PASSED
+"BN.loginAs(""sara@booknest.test"", ""Sara1234"")",Chrome 158.0.8127.107,,,04-12-2026 16:04:19,04-12-2026 16:04:22,2.367s,PASSED
+"BN.openPage(""book.html?id=b00000000000000000000007"")",Chrome 158.0.8127.107,,,04-12-2026 16:04:22,04-12-2026 16:04:23,0.916s,PASSED
+"click(findTestObject(""BookDetails/add-to-wishlist""))",Chrome 158.0.8127.107,,,04-12-2026 16:04:23,04-12-2026 16:04:23,0.307s,PASSED
+BN.waitForMessage(),Chrome 158.0.8127.107,,,04-12-2026 16:04:23,04-12-2026 16:04:24,0.803s,PASSED
+"BN.openPage(""wishlist.html"")",Chrome 158.0.8127.107,,,04-12-2026 16:04:24,04-12-2026 16:04:25,0.699s,PASSED
+"BN.verifyTextContains(findTestObject(""Wishlist/wishlist-count""), ""3 / 20 books"")",Chrome 158.0.8127.107,,,04-12-2026 16:04:25,04-12-2026 16:04:25,0.248s,PASSED
+"BN.verifyTextContains(findTestObject(""Wishlist/wishlist-items""), ""A Brief History of Time"")",Chrome 158.0.8127.107,,,04-12-2026 16:04:25,04-12-2026 16:04:25,0.252s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 16:04:25,04-12-2026 16:04:25,0.237s,PASSED
+,,,,,,,
+Test Cases/S5/Wishlist/S5-KAT-17,Chrome 158.0.8127.107,EP - Removing every book shows the empty message,"S5, Wishlist, EP",04-12-2026 16:04:25,04-12-2026 16:04:33,7.578s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 16:04:25,04-12-2026 16:04:25,0.164s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 16:04:25,04-12-2026 16:04:26,0.989s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 16:04:26,04-12-2026 16:04:26,0.040s,PASSED
+"BN.loginAs(""sara@booknest.test"", ""Sara1234"")",Chrome 158.0.8127.107,,,04-12-2026 16:04:26,04-12-2026 16:04:29,2.402s,PASSED
+"BN.openPage(""wishlist.html"")",Chrome 158.0.8127.107,,,04-12-2026 16:04:29,04-12-2026 16:04:30,0.925s,PASSED
+"click(findTestObject(""Wishlist/wishlist-item-wishlist-remove"", [""id"":""b00000000000000000000002""]))",Chrome 158.0.8127.107,,,04-12-2026 16:04:30,04-12-2026 16:04:30,0.309s,PASSED
+"BN.verifyTextContains(findTestObject(""Wishlist/wishlist-count""), ""1 / 20 books"")",Chrome 158.0.8127.107,,,04-12-2026 16:04:30,04-12-2026 16:04:31,0.961s,PASSED
+"click(findTestObject(""Wishlist/wishlist-item-wishlist-remove"", [""id"":""b00000000000000000000004""]))",Chrome 158.0.8127.107,,,04-12-2026 16:04:31,04-12-2026 16:04:31,0.330s,PASSED
+"BN.verifyMessage(""success"", ""Removed from wishlist"")",Chrome 158.0.8127.107,,,04-12-2026 16:04:31,04-12-2026 16:04:32,0.936s,PASSED
+"BN.verifyTextContains(findTestObject(""Wishlist/wishlist-empty""), ""Your wishlist is empty"")",Chrome 158.0.8127.107,,,04-12-2026 16:04:32,04-12-2026 16:04:33,0.238s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 16:04:33,04-12-2026 16:04:33,0.239s,PASSED
+,,,,,,,
+Test Cases/S5/Wishlist/S5-KAT-18,Chrome 158.0.8127.107,EP - Moving a book that is already in the cart adds one more copy,"S5, Wishlist, EP",04-12-2026 16:04:33,04-12-2026 16:04:43,10.079s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 16:04:33,04-12-2026 16:04:33,0.164s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 16:04:33,04-12-2026 16:04:34,0.868s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 16:04:34,04-12-2026 16:04:34,0.045s,PASSED
+"BN.loginAs(""sara@booknest.test"", ""Sara1234"")",Chrome 158.0.8127.107,,,04-12-2026 16:04:34,04-12-2026 16:04:37,3.061s,PASSED
+"BN.openPage(""book.html?id=b00000000000000000000002"")",Chrome 158.0.8127.107,,,04-12-2026 16:04:37,04-12-2026 16:04:38,0.706s,PASSED
+"setText(findTestObject(""BookDetails/cart-qty""), ""1"")",Chrome 158.0.8127.107,,,04-12-2026 16:04:38,04-12-2026 16:04:38,0.594s,PASSED
+"click(findTestObject(""BookDetails/add-to-cart""))",Chrome 158.0.8127.107,,,04-12-2026 16:04:38,04-12-2026 16:04:39,0.298s,PASSED
+BN.waitForMessage(),Chrome 158.0.8127.107,,,04-12-2026 16:04:39,04-12-2026 16:04:40,1.037s,PASSED
+"BN.openPage(""wishlist.html"")",Chrome 158.0.8127.107,,,04-12-2026 16:04:40,04-12-2026 16:04:40,0.712s,PASSED
+"click(findTestObject(""Wishlist/wishlist-item-wishlist-move"", [""id"":""b00000000000000000000002""]))",Chrome 158.0.8127.107,,,04-12-2026 16:04:40,04-12-2026 16:04:41,0.300s,PASSED
+"BN.verifyMessage(""success"", ""Moved to cart"")",Chrome 158.0.8127.107,,,04-12-2026 16:04:41,04-12-2026 16:04:42,1.760s,PASSED
+"BN.verifyTextContains(findTestObject(""Common/nav-cart-count""), ""4"")",Chrome 158.0.8127.107,,,04-12-2026 16:04:42,04-12-2026 16:04:43,0.237s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 16:04:43,04-12-2026 16:04:43,0.256s,PASSED
+,,,,,,,
+Test Cases/S5/Wishlist/S5-KAT-19,Chrome 158.0.8127.107,EP - Visitor who is not logged in is sent to the login page,"S5, Wishlist, EP",04-12-2026 16:04:43,04-12-2026 16:04:45,2.350s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 16:04:43,04-12-2026 16:04:43,0.160s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 16:04:43,04-12-2026 16:04:44,0.881s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 16:04:44,04-12-2026 16:04:44,0.047s,PASSED
+"navigateToUrl(BN.url(""wishlist.html""))",Chrome 158.0.8127.107,,,04-12-2026 16:04:44,04-12-2026 16:04:44,0.193s,PASSED
+"BN.verifyUrlContains(""login.html"")",Chrome 158.0.8127.107,,,04-12-2026 16:04:44,04-12-2026 16:04:44,0.036s,PASSED
+"BN.verifyMessage(""error"", ""Please log in first"")",Chrome 158.0.8127.107,,,04-12-2026 16:04:44,04-12-2026 16:04:45,0.730s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 16:04:45,04-12-2026 16:04:45,0.265s,PASSED
+,,,,,,,
+Test Cases/S5/Wishlist/S5-KAT-20,Chrome 158.0.8127.107,EP - Clicking a wishlist title opens the book page,"S5, Wishlist, EP",04-12-2026 16:04:45,04-12-2026 16:04:51,5.737s,PASSED
+BN.resetData(),Chrome 158.0.8127.107,,,04-12-2026 16:04:45,04-12-2026 16:04:45,0.163s,PASSED
+"openBrowser("""")",Chrome 158.0.8127.107,,,04-12-2026 16:04:45,04-12-2026 16:04:46,0.853s,PASSED
+maximizeWindow(),Chrome 158.0.8127.107,,,04-12-2026 16:04:46,04-12-2026 16:04:46,0.031s,PASSED
+"BN.loginAs(""sara@booknest.test"", ""Sara1234"")",Chrome 158.0.8127.107,,,04-12-2026 16:04:46,04-12-2026 16:04:49,2.403s,PASSED
+"BN.openPage(""wishlist.html"")",Chrome 158.0.8127.107,,,04-12-2026 16:04:49,04-12-2026 16:04:50,0.940s,PASSED
+"click(findTestObject(""Wishlist/wishlist-item-wishlist-title"", [""id"":""b00000000000000000000004""]))",Chrome 158.0.8127.107,,,04-12-2026 16:04:50,04-12-2026 16:04:50,0.347s,PASSED
+"BN.verifyUrlContains(""book.html"")",Chrome 158.0.8127.107,,,04-12-2026 16:04:50,04-12-2026 16:04:50,0.014s,PASSED
+"BN.verifyTextContains(findTestObject(""BookDetails/book-title""), ""Sapiens"")",Chrome 158.0.8127.107,,,04-12-2026 16:04:50,04-12-2026 16:04:51,0.675s,PASSED
+closeBrowser(),Chrome 158.0.8127.107,,,04-12-2026 16:04:51,04-12-2026 16:04:51,0.249s,PASSED

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - Mark all as read with 50 unread notifications</description>
+   <name>S2-KAT-18</name>
+   <tag>S2, Notifications, EP</tag>
+   <comment>Expected: success message &quot;All notifications marked as read (50 updated)&quot;; #notif-unread shows &quot;0 unread&quot;</comment>
+   <testCaseGuid>ca8bd927-c92d-4349-ac1b-469861e443e3</testCaseGuid>
+</TestCaseEntity>

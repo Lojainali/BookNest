@@ -1,0 +1,1422 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="S5 - All cases" time="142.964" tests="20" passed="20" failures="0" errors="0" incompleted="0" skipped="0">
+   <testsuite name="S5 - All cases" tests="20" passed="20" failures="0" errors="0" incompleted="0" skipped="0" time="142.964" timestamp="2026-12-04T14:02:28.532Z" hostname="Khaled - DESKTOP-61MCMK3" id="Test Suites/S5 - All cases" status="PASSED">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="D:\\UserFolders\\Documents\\BookNest_Katalon\\Reports\\20261204_160224\\S5 - All cases\\20261204_160224"/>
+         <property name="logFiles" value="D:\\UserFolders\\Documents\\BookNest_Katalon\\Reports\\20261204_160224\\S5 - All cases\\20261204_160224\\console0.log, D:\\UserFolders\\Documents\\BookNest_Katalon\\Reports\\20261204_160224\\S5 - All cases\\20261204_160224\\execution0.log"/>
+         <property name="attachments" value=""/>
+         <property name="executionBindingVariables" value="[]"/>
+         <property name="hostName" value="Khaled - DESKTOP-61MCMK3"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="11.7.0"/>
+         <property name="browser" value="Chrome 158.0.8127.107"/>
+         <property name="userFullName" value="Eslam Mohamed Mahmoud Abdelghany Mohamed"/>
+         <property name="hostAddress" value="10.138.204.25"/>
+         <property name="sessionId" value="7967f645e75608bbd90cb8faf7fa42f1"/>
+         <property name="projectName" value="BookNest_Katalon"/>
+         <property name="seleniumVersion" value="4.46.0"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 11"/>
+      </properties>
+      <testcase name="Test Cases/S5/Reviews/S5-KAT-01" time="10.112" classname="Test Cases/S5/Reviews/S5-KAT-01" status="PASSED" tag="S5, Reviews, BVA">
+         <system-out><![CDATA[04-12-2026T16:02:28 - [TEST_CASE][PASSED] - Test Cases/S5/Reviews/S5-KAT-01: Test Cases/S5/Reviews/S5-KAT-01
+
+04-12-2026T16:02:29 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T16:02:29 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T16:02:29 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T16:02:29 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T16:02:29 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T16:02:29 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T16:02:29 - [MESSAGE][WARNING] - The "Wait for network requests to finish" option is deprecated and can slow down execution. Smart Wait already waits for the target element to be ready.
+
+04-12-2026T16:02:29 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T16:02:31 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T16:02:31 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T16:02:31 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T16:02:31 - [TEST_STEP][PASSED] - BN.loginAs("sara@booknest.test", "Sara1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T16:02:31 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T16:02:32 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:02:32 - [MESSAGE][PASSED] - Text 'sara@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T16:02:33 - [MESSAGE][PASSED] - Text 'Sara1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T16:02:33 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T16:02:34 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T16:02:34 - [TEST_STEP][PASSED] - BN.openPage("book.html?id=b00000000000000000000002"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:02:34 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/book.html?id=b00000000000000000000002' successfully
+
+04-12-2026T16:02:34 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:02:34 - [TEST_STEP][PASSED] - setText(findTestObject("BookDetails/review-rating"), "2"): Text '2' is set on object 'Object Repository/BookDetails/review-rating'
+
+04-12-2026T16:02:35 - [MESSAGE][PASSED] - Text '2' is set on object 'Object Repository/BookDetails/review-rating'
+
+04-12-2026T16:02:35 - [TEST_STEP][PASSED] - setText(findTestObject("BookDetails/review-comment"), "Not bad overall."): Text 'Not bad overall.' is set on object 'Object Repository/BookDetails/review-comment'
+
+04-12-2026T16:02:36 - [MESSAGE][PASSED] - Text 'Not bad overall.' is set on object 'Object Repository/BookDetails/review-comment'
+
+04-12-2026T16:02:36 - [TEST_STEP][PASSED] - click(findTestObject("BookDetails/review-submit")): Object: 'Object Repository/BookDetails/review-submit' is clicked on
+
+04-12-2026T16:02:36 - [MESSAGE][PASSED] - Object: 'Object Repository/BookDetails/review-submit' is clicked on
+
+04-12-2026T16:02:36 - [TEST_STEP][PASSED] - BN.verifyMessage("success", "Review added successfully"): Message is correct: Review added successfully
+
+04-12-2026T16:02:36 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: ''
+
+04-12-2026T16:02:37 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Review added successfully'
+
+04-12-2026T16:02:37 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'success'
+
+04-12-2026T16:02:38 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Review added successfully'
+
+04-12-2026T16:02:38 - [MESSAGE][PASSED] - Message is correct: Review added successfully
+
+04-12-2026T16:02:38 - [TEST_STEP][PASSED] - BN.verifyTextContains(findTestObject("BookDetails/avg-rating"), "2"): Text is correct: 2
+
+04-12-2026T16:02:38 - [MESSAGE][PASSED] - Text of object 'Object Repository/BookDetails/avg-rating' is: '2'
+
+04-12-2026T16:02:38 - [MESSAGE][PASSED] - Text is correct: 2
+
+04-12-2026T16:02:38 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T16:02:38 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S5/Reviews/S5-KAT-02" time="7.045" classname="Test Cases/S5/Reviews/S5-KAT-02" status="PASSED" tag="S5, Reviews, EP">
+         <system-out><![CDATA[04-12-2026T16:02:38 - [TEST_CASE][PASSED] - Test Cases/S5/Reviews/S5-KAT-02: Test Cases/S5/Reviews/S5-KAT-02
+
+04-12-2026T16:02:38 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T16:02:39 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T16:02:39 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T16:02:39 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T16:02:39 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T16:02:39 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T16:02:39 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T16:02:39 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T16:02:39 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T16:02:39 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T16:02:39 - [TEST_STEP][PASSED] - BN.loginAs("sara@booknest.test", "Sara1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T16:02:40 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T16:02:40 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:02:41 - [MESSAGE][PASSED] - Text 'sara@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T16:02:41 - [MESSAGE][PASSED] - Text 'Sara1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T16:02:42 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T16:02:42 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T16:02:42 - [TEST_STEP][PASSED] - BN.openPage("book.html?id=b00000000000000000000002"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:02:42 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/book.html?id=b00000000000000000000002' successfully
+
+04-12-2026T16:02:43 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:02:43 - [TEST_STEP][PASSED] - setText(findTestObject("BookDetails/review-rating"), "4.5"): Text '4.5' is set on object 'Object Repository/BookDetails/review-rating'
+
+04-12-2026T16:02:43 - [MESSAGE][PASSED] - Text '4.5' is set on object 'Object Repository/BookDetails/review-rating'
+
+04-12-2026T16:02:43 - [TEST_STEP][PASSED] - setText(findTestObject("BookDetails/review-comment"), "Almost perfect."): Text 'Almost perfect.' is set on object 'Object Repository/BookDetails/review-comment'
+
+04-12-2026T16:02:44 - [MESSAGE][PASSED] - Text 'Almost perfect.' is set on object 'Object Repository/BookDetails/review-comment'
+
+04-12-2026T16:02:44 - [TEST_STEP][PASSED] - click(findTestObject("BookDetails/review-submit")): Object: 'Object Repository/BookDetails/review-submit' is clicked on
+
+04-12-2026T16:02:44 - [MESSAGE][PASSED] - Object: 'Object Repository/BookDetails/review-submit' is clicked on
+
+04-12-2026T16:02:44 - [TEST_STEP][PASSED] - BN.verifyMessage("error", "Rating must be a whole number between 1 and 5"): Message is correct: Rating must be a whole number between 1 and 5
+
+04-12-2026T16:02:45 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'error'
+
+04-12-2026T16:02:45 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Rating must be a whole number between 1 and 5'
+
+04-12-2026T16:02:45 - [MESSAGE][PASSED] - Message is correct: Rating must be a whole number between 1 and 5
+
+04-12-2026T16:02:45 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T16:02:45 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S5/Reviews/S5-KAT-03" time="7.574" classname="Test Cases/S5/Reviews/S5-KAT-03" status="PASSED" tag="S5, Reviews, EP">
+         <system-out><![CDATA[04-12-2026T16:02:45 - [TEST_CASE][PASSED] - Test Cases/S5/Reviews/S5-KAT-03: Test Cases/S5/Reviews/S5-KAT-03
+
+04-12-2026T16:02:45 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T16:02:46 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T16:02:46 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T16:02:46 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T16:02:46 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T16:02:46 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T16:02:46 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T16:02:46 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T16:02:46 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T16:02:47 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T16:02:47 - [TEST_STEP][PASSED] - BN.loginAs("sara@booknest.test", "Sara1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T16:02:47 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T16:02:47 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:02:48 - [MESSAGE][PASSED] - Text 'sara@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T16:02:48 - [MESSAGE][PASSED] - Text 'Sara1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T16:02:49 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T16:02:50 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T16:02:50 - [TEST_STEP][PASSED] - BN.openPage("book.html?id=b00000000000000000000002"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:02:50 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/book.html?id=b00000000000000000000002' successfully
+
+04-12-2026T16:02:50 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:02:50 - [TEST_STEP][PASSED] - setText(findTestObject("BookDetails/review-rating"), "five"): Text 'five' is set on object 'Object Repository/BookDetails/review-rating'
+
+04-12-2026T16:02:51 - [MESSAGE][PASSED] - Text 'five' is set on object 'Object Repository/BookDetails/review-rating'
+
+04-12-2026T16:02:51 - [TEST_STEP][PASSED] - setText(findTestObject("BookDetails/review-comment"), "Five stars from me."): Text 'Five stars from me.' is set on object 'Object Repository/BookDetails/review-comment'
+
+04-12-2026T16:02:52 - [MESSAGE][PASSED] - Text 'Five stars from me.' is set on object 'Object Repository/BookDetails/review-comment'
+
+04-12-2026T16:02:52 - [TEST_STEP][PASSED] - click(findTestObject("BookDetails/review-submit")): Object: 'Object Repository/BookDetails/review-submit' is clicked on
+
+04-12-2026T16:02:52 - [MESSAGE][PASSED] - Object: 'Object Repository/BookDetails/review-submit' is clicked on
+
+04-12-2026T16:02:52 - [TEST_STEP][PASSED] - BN.verifyMessage("error", "Rating must be a whole number between 1 and 5"): Message is correct: Rating must be a whole number between 1 and 5
+
+04-12-2026T16:02:52 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'error'
+
+04-12-2026T16:02:53 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Rating must be a whole number between 1 and 5'
+
+04-12-2026T16:02:53 - [MESSAGE][PASSED] - Message is correct: Rating must be a whole number between 1 and 5
+
+04-12-2026T16:02:53 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T16:02:53 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S5/Reviews/S5-KAT-04" time="8.075" classname="Test Cases/S5/Reviews/S5-KAT-04" status="PASSED" tag="S5, Reviews, BVA">
+         <system-out><![CDATA[04-12-2026T16:02:53 - [TEST_CASE][PASSED] - Test Cases/S5/Reviews/S5-KAT-04: Test Cases/S5/Reviews/S5-KAT-04
+
+04-12-2026T16:02:53 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T16:02:53 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T16:02:53 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T16:02:53 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T16:02:53 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T16:02:53 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T16:02:53 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T16:02:54 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T16:02:54 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T16:02:54 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T16:02:54 - [TEST_STEP][PASSED] - BN.loginAs("sara@booknest.test", "Sara1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T16:02:54 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T16:02:55 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:02:55 - [MESSAGE][PASSED] - Text 'sara@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T16:02:56 - [MESSAGE][PASSED] - Text 'Sara1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T16:02:56 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T16:02:56 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T16:02:56 - [TEST_STEP][PASSED] - BN.openPage("book.html?id=b00000000000000000000002"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:02:57 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/book.html?id=b00000000000000000000002' successfully
+
+04-12-2026T16:02:57 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:02:57 - [TEST_STEP][PASSED] - setText(findTestObject("BookDetails/review-rating"), "4"): Text '4' is set on object 'Object Repository/BookDetails/review-rating'
+
+04-12-2026T16:02:58 - [MESSAGE][PASSED] - Text '4' is set on object 'Object Repository/BookDetails/review-rating'
+
+04-12-2026T16:02:58 - [TEST_STEP][PASSED] - setText(findTestObject("BookDetails/review-comment"), "c" * 200): Text 'cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc' is set on object 'Object Repository/BookDetails/review-comment'
+
+04-12-2026T16:02:59 - [MESSAGE][PASSED] - Text 'cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc' is set on object 'Object Repository/BookDetails/review-comment'
+
+04-12-2026T16:02:59 - [TEST_STEP][PASSED] - click(findTestObject("BookDetails/review-submit")): Object: 'Object Repository/BookDetails/review-submit' is clicked on
+
+04-12-2026T16:02:59 - [MESSAGE][PASSED] - Object: 'Object Repository/BookDetails/review-submit' is clicked on
+
+04-12-2026T16:02:59 - [TEST_STEP][PASSED] - BN.verifyMessage("success", "Review added successfully"): Message is correct: Review added successfully
+
+04-12-2026T16:02:59 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: ''
+
+04-12-2026T16:03:00 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Review added successfully'
+
+04-12-2026T16:03:00 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'success'
+
+04-12-2026T16:03:01 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Review added successfully'
+
+04-12-2026T16:03:01 - [MESSAGE][PASSED] - Message is correct: Review added successfully
+
+04-12-2026T16:03:01 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T16:03:01 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S5/Reviews/S5-KAT-05" time="8.37" classname="Test Cases/S5/Reviews/S5-KAT-05" status="PASSED" tag="S5, Reviews, BVA">
+         <system-out><![CDATA[04-12-2026T16:03:01 - [TEST_CASE][PASSED] - Test Cases/S5/Reviews/S5-KAT-05: Test Cases/S5/Reviews/S5-KAT-05
+
+04-12-2026T16:03:01 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T16:03:01 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T16:03:01 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T16:03:01 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T16:03:01 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T16:03:01 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T16:03:01 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T16:03:02 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T16:03:02 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T16:03:02 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T16:03:02 - [TEST_STEP][PASSED] - BN.loginAs("sara@booknest.test", "Sara1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T16:03:02 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T16:03:03 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:03:03 - [MESSAGE][PASSED] - Text 'sara@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T16:03:04 - [MESSAGE][PASSED] - Text 'Sara1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T16:03:04 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T16:03:05 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T16:03:05 - [TEST_STEP][PASSED] - BN.openPage("book.html?id=b00000000000000000000002"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:03:05 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/book.html?id=b00000000000000000000002' successfully
+
+04-12-2026T16:03:06 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:03:06 - [TEST_STEP][PASSED] - setText(findTestObject("BookDetails/review-rating"), "3"): Text '3' is set on object 'Object Repository/BookDetails/review-rating'
+
+04-12-2026T16:03:06 - [MESSAGE][PASSED] - Text '3' is set on object 'Object Repository/BookDetails/review-rating'
+
+04-12-2026T16:03:06 - [TEST_STEP][PASSED] - setText(findTestObject("BookDetails/review-comment"), "Superb"): Text 'Superb' is set on object 'Object Repository/BookDetails/review-comment'
+
+04-12-2026T16:03:07 - [MESSAGE][PASSED] - Text 'Superb' is set on object 'Object Repository/BookDetails/review-comment'
+
+04-12-2026T16:03:07 - [TEST_STEP][PASSED] - click(findTestObject("BookDetails/review-submit")): Object: 'Object Repository/BookDetails/review-submit' is clicked on
+
+04-12-2026T16:03:07 - [MESSAGE][PASSED] - Object: 'Object Repository/BookDetails/review-submit' is clicked on
+
+04-12-2026T16:03:07 - [TEST_STEP][PASSED] - BN.verifyMessage("success", "Review added successfully"): Message is correct: Review added successfully
+
+04-12-2026T16:03:08 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: ''
+
+04-12-2026T16:03:08 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Review added successfully'
+
+04-12-2026T16:03:09 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'success'
+
+04-12-2026T16:03:09 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Review added successfully'
+
+04-12-2026T16:03:09 - [MESSAGE][PASSED] - Message is correct: Review added successfully
+
+04-12-2026T16:03:09 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T16:03:09 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S5/Reviews/S5-KAT-06" time="7.426" classname="Test Cases/S5/Reviews/S5-KAT-06" status="PASSED" tag="S5, Reviews, EP">
+         <system-out><![CDATA[04-12-2026T16:03:09 - [TEST_CASE][PASSED] - Test Cases/S5/Reviews/S5-KAT-06: Test Cases/S5/Reviews/S5-KAT-06
+
+04-12-2026T16:03:09 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T16:03:10 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T16:03:10 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T16:03:10 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T16:03:10 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T16:03:10 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T16:03:10 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T16:03:10 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T16:03:10 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T16:03:10 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T16:03:10 - [TEST_STEP][PASSED] - BN.loginAs("sara@booknest.test", "Sara1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T16:03:11 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T16:03:11 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:03:12 - [MESSAGE][PASSED] - Text 'sara@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T16:03:12 - [MESSAGE][PASSED] - Text 'Sara1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T16:03:13 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T16:03:14 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T16:03:14 - [TEST_STEP][PASSED] - BN.openPage("book.html?id=b00000000000000000000002"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:03:14 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/book.html?id=b00000000000000000000002' successfully
+
+04-12-2026T16:03:14 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:03:14 - [TEST_STEP][PASSED] - setText(findTestObject("BookDetails/review-rating"), "3"): Text '3' is set on object 'Object Repository/BookDetails/review-rating'
+
+04-12-2026T16:03:15 - [MESSAGE][PASSED] - Text '3' is set on object 'Object Repository/BookDetails/review-rating'
+
+04-12-2026T16:03:15 - [TEST_STEP][PASSED] - setText(findTestObject("BookDetails/review-comment"), "        "): Text '        ' is set on object 'Object Repository/BookDetails/review-comment'
+
+04-12-2026T16:03:15 - [MESSAGE][PASSED] - Text '        ' is set on object 'Object Repository/BookDetails/review-comment'
+
+04-12-2026T16:03:15 - [TEST_STEP][PASSED] - click(findTestObject("BookDetails/review-submit")): Object: 'Object Repository/BookDetails/review-submit' is clicked on
+
+04-12-2026T16:03:16 - [MESSAGE][PASSED] - Object: 'Object Repository/BookDetails/review-submit' is clicked on
+
+04-12-2026T16:03:16 - [TEST_STEP][PASSED] - BN.verifyMessage("error", "Comment must be 5-200 characters"): Message is correct: Comment must be 5-200 characters
+
+04-12-2026T16:03:16 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'error'
+
+04-12-2026T16:03:16 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Comment must be 5-200 characters'
+
+04-12-2026T16:03:16 - [MESSAGE][PASSED] - Message is correct: Comment must be 5-200 characters
+
+04-12-2026T16:03:16 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T16:03:17 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S5/Reviews/S5-KAT-07" time="8.652" classname="Test Cases/S5/Reviews/S5-KAT-07" status="PASSED" tag="S5, Reviews, EP">
+         <system-out><![CDATA[04-12-2026T16:03:17 - [TEST_CASE][PASSED] - Test Cases/S5/Reviews/S5-KAT-07: Test Cases/S5/Reviews/S5-KAT-07
+
+04-12-2026T16:03:17 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T16:03:17 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T16:03:17 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T16:03:17 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T16:03:17 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T16:03:17 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T16:03:17 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T16:03:18 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T16:03:18 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T16:03:18 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T16:03:18 - [TEST_STEP][PASSED] - BN.loginAs("sara@booknest.test", "Sara1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T16:03:18 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T16:03:18 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:03:19 - [MESSAGE][PASSED] - Text 'sara@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T16:03:20 - [MESSAGE][PASSED] - Text 'Sara1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T16:03:20 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T16:03:20 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T16:03:20 - [TEST_STEP][PASSED] - BN.openPage("book.html?id=b00000000000000000000001"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:03:20 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/book.html?id=b00000000000000000000001' successfully
+
+04-12-2026T16:03:21 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:03:21 - [TEST_STEP][PASSED] - click(findTestObject("BookDetails/my_review_edit")): Object: 'Object Repository/BookDetails/my_review_edit' is clicked on
+
+04-12-2026T16:03:22 - [MESSAGE][PASSED] - Object: 'Object Repository/BookDetails/my_review_edit' is clicked on
+
+04-12-2026T16:03:22 - [TEST_STEP][PASSED] - setText(findTestObject("BookDetails/review-rating"), "3"): Text '3' is set on object 'Object Repository/BookDetails/review-rating'
+
+04-12-2026T16:03:22 - [MESSAGE][PASSED] - Text '3' is set on object 'Object Repository/BookDetails/review-rating'
+
+04-12-2026T16:03:22 - [TEST_STEP][PASSED] - setText(findTestObject("BookDetails/review-comment"), "Good but long."): Text 'Good but long.' is set on object 'Object Repository/BookDetails/review-comment'
+
+04-12-2026T16:03:23 - [MESSAGE][PASSED] - Text 'Good but long.' is set on object 'Object Repository/BookDetails/review-comment'
+
+04-12-2026T16:03:23 - [TEST_STEP][PASSED] - click(findTestObject("BookDetails/review-submit")): Object: 'Object Repository/BookDetails/review-submit' is clicked on
+
+04-12-2026T16:03:23 - [MESSAGE][PASSED] - Object: 'Object Repository/BookDetails/review-submit' is clicked on
+
+04-12-2026T16:03:23 - [TEST_STEP][PASSED] - BN.verifyMessage("success", "Review updated successfully"): Message is correct: Review updated successfully
+
+04-12-2026T16:03:24 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: ''
+
+04-12-2026T16:03:24 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Review updated successfully'
+
+04-12-2026T16:03:25 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'success'
+
+04-12-2026T16:03:25 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Review updated successfully'
+
+04-12-2026T16:03:25 - [MESSAGE][PASSED] - Message is correct: Review updated successfully
+
+04-12-2026T16:03:25 - [TEST_STEP][PASSED] - BN.verifyTextContains(findTestObject("BookDetails/avg-rating"), "3.5"): Text is correct: 3.5
+
+04-12-2026T16:03:25 - [MESSAGE][PASSED] - Text of object 'Object Repository/BookDetails/avg-rating' is: '3.5'
+
+04-12-2026T16:03:25 - [MESSAGE][PASSED] - Text is correct: 3.5
+
+04-12-2026T16:03:25 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T16:03:25 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S5/Reviews/S5-KAT-08" time="7.327" classname="Test Cases/S5/Reviews/S5-KAT-08" status="PASSED" tag="S5, Reviews, EP">
+         <system-out><![CDATA[04-12-2026T16:03:25 - [TEST_CASE][PASSED] - Test Cases/S5/Reviews/S5-KAT-08: Test Cases/S5/Reviews/S5-KAT-08
+
+04-12-2026T16:03:25 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T16:03:26 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T16:03:26 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T16:03:26 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T16:03:26 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T16:03:26 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T16:03:26 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T16:03:27 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T16:03:27 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T16:03:27 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T16:03:27 - [TEST_STEP][PASSED] - BN.loginAs("sara@booknest.test", "Sara1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T16:03:27 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T16:03:27 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:03:28 - [MESSAGE][PASSED] - Text 'sara@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T16:03:28 - [MESSAGE][PASSED] - Text 'Sara1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T16:03:29 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T16:03:30 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T16:03:30 - [TEST_STEP][PASSED] - BN.openPage("book.html?id=b00000000000000000000001"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:03:30 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/book.html?id=b00000000000000000000001' successfully
+
+04-12-2026T16:03:30 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:03:30 - [TEST_STEP][PASSED] - click(findTestObject("BookDetails/my_review_delete")): Object: 'Object Repository/BookDetails/my_review_delete' is clicked on
+
+04-12-2026T16:03:31 - [MESSAGE][PASSED] - Object: 'Object Repository/BookDetails/my_review_delete' is clicked on
+
+04-12-2026T16:03:31 - [TEST_STEP][PASSED] - BN.verifyMessage("success", "Review deleted successfully"): Message is correct: Review deleted successfully
+
+04-12-2026T16:03:31 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: ''
+
+04-12-2026T16:03:32 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Review deleted successfully'
+
+04-12-2026T16:03:32 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'success'
+
+04-12-2026T16:03:32 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Review deleted successfully'
+
+04-12-2026T16:03:32 - [MESSAGE][PASSED] - Message is correct: Review deleted successfully
+
+04-12-2026T16:03:32 - [TEST_STEP][PASSED] - BN.verifyTextContains(findTestObject("BookDetails/review-count"), "1"): Text is correct: 1
+
+04-12-2026T16:03:32 - [MESSAGE][PASSED] - Text of object 'Object Repository/BookDetails/review-count' is: '1'
+
+04-12-2026T16:03:32 - [MESSAGE][PASSED] - Text is correct: 1
+
+04-12-2026T16:03:32 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T16:03:33 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S5/Reviews/S5-KAT-09" time="9.169" classname="Test Cases/S5/Reviews/S5-KAT-09" status="PASSED" tag="S5, Reviews, EP">
+         <system-out><![CDATA[04-12-2026T16:03:33 - [TEST_CASE][PASSED] - Test Cases/S5/Reviews/S5-KAT-09: Test Cases/S5/Reviews/S5-KAT-09
+
+04-12-2026T16:03:33 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T16:03:33 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T16:03:33 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T16:03:33 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T16:03:33 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T16:03:33 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T16:03:33 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T16:03:34 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T16:03:34 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T16:03:34 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T16:03:34 - [TEST_STEP][PASSED] - BN.loginAs("sara@booknest.test", "Sara1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T16:03:34 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T16:03:34 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:03:35 - [MESSAGE][PASSED] - Text 'sara@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T16:03:36 - [MESSAGE][PASSED] - Text 'Sara1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T16:03:36 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T16:03:36 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T16:03:36 - [TEST_STEP][PASSED] - BN.openPage("book.html?id=b00000000000000000000003"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:03:36 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/book.html?id=b00000000000000000000003' successfully
+
+04-12-2026T16:03:37 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:03:37 - [TEST_STEP][PASSED] - BN.verifyTextContains(findTestObject("BookDetails/review-count"), "1"): Text is correct: 1
+
+04-12-2026T16:03:37 - [MESSAGE][PASSED] - Text of object 'Object Repository/BookDetails/review-count' is: '1'
+
+04-12-2026T16:03:37 - [MESSAGE][PASSED] - Text is correct: 1
+
+04-12-2026T16:03:37 - [TEST_STEP][PASSED] - BN.verifyCount(".review-edit", 0): .review-edit found 0 time(s)
+
+04-12-2026T16:03:40 - [MESSAGE][INFO] - Unable to find the element located by 'By.cssSelector: .review-edit'. Please recheck the objects properties to make sure the desired element is located. 
+
+04-12-2026T16:03:40 - [MESSAGE][PASSED] - Found web elements by test object .review-edit
+
+04-12-2026T16:03:40 - [MESSAGE][PASSED] - .review-edit found 0 time(s)
+
+04-12-2026T16:03:40 - [TEST_STEP][PASSED] - BN.verifyCount(".review-delete", 0): .review-delete found 0 time(s)
+
+04-12-2026T16:03:42 - [MESSAGE][INFO] - Unable to find the element located by 'By.cssSelector: .review-delete'. Please recheck the objects properties to make sure the desired element is located. 
+
+04-12-2026T16:03:42 - [MESSAGE][PASSED] - Found web elements by test object .review-delete
+
+04-12-2026T16:03:42 - [MESSAGE][PASSED] - .review-delete found 0 time(s)
+
+04-12-2026T16:03:42 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T16:03:42 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S5/Reviews/S5-KAT-10" time="2.594" classname="Test Cases/S5/Reviews/S5-KAT-10" status="PASSED" tag="S5, Reviews, EP">
+         <system-out><![CDATA[04-12-2026T16:03:42 - [TEST_CASE][PASSED] - Test Cases/S5/Reviews/S5-KAT-10: Test Cases/S5/Reviews/S5-KAT-10
+
+04-12-2026T16:03:42 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T16:03:42 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T16:03:42 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T16:03:42 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T16:03:42 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T16:03:42 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T16:03:42 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T16:03:43 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T16:03:43 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T16:03:43 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T16:03:43 - [TEST_STEP][PASSED] - BN.openPage("book.html?id=b00000000000000000000001"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:03:43 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/book.html?id=b00000000000000000000001' successfully
+
+04-12-2026T16:03:44 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:03:44 - [TEST_STEP][PASSED] - BN.verifyTextContains(findTestObject("BookDetails/avg-rating"), "4.5"): Text is correct: 4.5
+
+04-12-2026T16:03:44 - [MESSAGE][PASSED] - Text of object 'Object Repository/BookDetails/avg-rating' is: '4.5'
+
+04-12-2026T16:03:44 - [MESSAGE][PASSED] - Text is correct: 4.5
+
+04-12-2026T16:03:44 - [TEST_STEP][PASSED] - BN.verifyTextContains(findTestObject("BookDetails/review-count"), "2"): Text is correct: 2
+
+04-12-2026T16:03:44 - [MESSAGE][PASSED] - Text of object 'Object Repository/BookDetails/review-count' is: '2'
+
+04-12-2026T16:03:44 - [MESSAGE][PASSED] - Text is correct: 2
+
+04-12-2026T16:03:44 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T16:03:45 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S5/Wishlist/S5-KAT-11" time="5.763" classname="Test Cases/S5/Wishlist/S5-KAT-11" status="PASSED" tag="S5, Wishlist, BVA">
+         <system-out><![CDATA[04-12-2026T16:03:45 - [TEST_CASE][PASSED] - Test Cases/S5/Wishlist/S5-KAT-11: Test Cases/S5/Wishlist/S5-KAT-11
+
+04-12-2026T16:03:45 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T16:03:45 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T16:03:45 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T16:03:45 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T16:03:45 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T16:03:45 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T16:03:45 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T16:03:46 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T16:03:46 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T16:03:46 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T16:03:46 - [TEST_STEP][PASSED] - BN.loginAs("wish19@booknest.test", "Wish1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T16:03:46 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T16:03:46 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:03:47 - [MESSAGE][PASSED] - Text 'wish19@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T16:03:48 - [MESSAGE][PASSED] - Text 'Wish1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T16:03:48 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T16:03:49 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T16:03:49 - [TEST_STEP][PASSED] - BN.openPage("wishlist.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:03:49 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/wishlist.html' successfully
+
+04-12-2026T16:03:50 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:03:50 - [TEST_STEP][PASSED] - BN.verifyTextContains(findTestObject("Wishlist/wishlist-count"), "19 / 20 books"): Text is correct: 19 / 20 books
+
+04-12-2026T16:03:50 - [MESSAGE][PASSED] - Text of object 'Object Repository/Wishlist/wishlist-count' is: '19 / 20 books'
+
+04-12-2026T16:03:50 - [MESSAGE][PASSED] - Text is correct: 19 / 20 books
+
+04-12-2026T16:03:50 - [TEST_STEP][PASSED] - BN.verifyCount("[data-testid='wishlist-item']", 19): [data-testid='wishlist-item'] found 19 time(s)
+
+04-12-2026T16:03:50 - [MESSAGE][PASSED] - Found web elements by test object [data-testid='wishlist-item']
+
+04-12-2026T16:03:50 - [MESSAGE][PASSED] - [data-testid='wishlist-item'] found 19 time(s)
+
+04-12-2026T16:03:50 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T16:03:50 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S5/Wishlist/S5-KAT-12" time="5.368" classname="Test Cases/S5/Wishlist/S5-KAT-12" status="PASSED" tag="S5, Wishlist, BVA">
+         <system-out><![CDATA[04-12-2026T16:03:50 - [TEST_CASE][PASSED] - Test Cases/S5/Wishlist/S5-KAT-12: Test Cases/S5/Wishlist/S5-KAT-12
+
+04-12-2026T16:03:50 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T16:03:51 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T16:03:51 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T16:03:51 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T16:03:51 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T16:03:51 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T16:03:51 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T16:03:51 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T16:03:51 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T16:03:51 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T16:03:51 - [TEST_STEP][PASSED] - BN.loginAs("wish20@booknest.test", "Wish1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T16:03:52 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T16:03:52 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:03:53 - [MESSAGE][PASSED] - Text 'wish20@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T16:03:53 - [MESSAGE][PASSED] - Text 'Wish1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T16:03:54 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T16:03:54 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T16:03:54 - [TEST_STEP][PASSED] - BN.openPage("wishlist.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:03:55 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/wishlist.html' successfully
+
+04-12-2026T16:03:55 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:03:55 - [TEST_STEP][PASSED] - BN.verifyTextContains(findTestObject("Wishlist/wishlist-count"), "20 / 20 books"): Text is correct: 20 / 20 books
+
+04-12-2026T16:03:55 - [MESSAGE][PASSED] - Text of object 'Object Repository/Wishlist/wishlist-count' is: '20 / 20 books'
+
+04-12-2026T16:03:55 - [MESSAGE][PASSED] - Text is correct: 20 / 20 books
+
+04-12-2026T16:03:55 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T16:03:56 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S5/Wishlist/S5-KAT-13" time="7.4" classname="Test Cases/S5/Wishlist/S5-KAT-13" status="PASSED" tag="S5, Wishlist, BVA">
+         <system-out><![CDATA[04-12-2026T16:03:56 - [TEST_CASE][PASSED] - Test Cases/S5/Wishlist/S5-KAT-13: Test Cases/S5/Wishlist/S5-KAT-13
+
+04-12-2026T16:03:56 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T16:03:56 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T16:03:56 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T16:03:56 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T16:03:56 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T16:03:56 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T16:03:56 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T16:03:57 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T16:03:57 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T16:03:57 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T16:03:57 - [TEST_STEP][PASSED] - BN.loginAs("wish20@booknest.test", "Wish1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T16:03:57 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T16:03:57 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:03:58 - [MESSAGE][PASSED] - Text 'wish20@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T16:03:59 - [MESSAGE][PASSED] - Text 'Wish1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T16:03:59 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T16:04:00 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T16:04:00 - [TEST_STEP][PASSED] - BN.openPage("wishlist.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:04:00 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/wishlist.html' successfully
+
+04-12-2026T16:04:01 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:04:01 - [TEST_STEP][PASSED] - click(findTestObject("Wishlist/wishlist-item-wishlist-remove", ["id":"b00000000000000000000001"])): Object: 'Object Repository/Wishlist/wishlist-item-wishlist-remove' is clicked on
+
+04-12-2026T16:04:01 - [MESSAGE][PASSED] - Object: 'Object Repository/Wishlist/wishlist-item-wishlist-remove' is clicked on
+
+04-12-2026T16:04:01 - [TEST_STEP][PASSED] - BN.verifyMessage("success", "Removed from wishlist"): Message is correct: Removed from wishlist
+
+04-12-2026T16:04:01 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: ''
+
+04-12-2026T16:04:02 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Removed from wishlist'
+
+04-12-2026T16:04:02 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'success'
+
+04-12-2026T16:04:03 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Removed from wishlist'
+
+04-12-2026T16:04:03 - [MESSAGE][PASSED] - Message is correct: Removed from wishlist
+
+04-12-2026T16:04:03 - [TEST_STEP][PASSED] - BN.verifyTextContains(findTestObject("Wishlist/wishlist-count"), "19 / 20 books"): Text is correct: 19 / 20 books
+
+04-12-2026T16:04:03 - [MESSAGE][PASSED] - Text of object 'Object Repository/Wishlist/wishlist-count' is: '19 / 20 books'
+
+04-12-2026T16:04:03 - [MESSAGE][PASSED] - Text is correct: 19 / 20 books
+
+04-12-2026T16:04:03 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T16:04:03 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S5/Wishlist/S5-KAT-14" time="6.138" classname="Test Cases/S5/Wishlist/S5-KAT-14" status="PASSED" tag="S5, Wishlist, EP">
+         <system-out><![CDATA[04-12-2026T16:04:03 - [TEST_CASE][PASSED] - Test Cases/S5/Wishlist/S5-KAT-14: Test Cases/S5/Wishlist/S5-KAT-14
+
+04-12-2026T16:04:03 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T16:04:03 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T16:04:03 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T16:04:03 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T16:04:03 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T16:04:03 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T16:04:03 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T16:04:04 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T16:04:04 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T16:04:04 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T16:04:04 - [TEST_STEP][PASSED] - BN.loginAs("wish20@booknest.test", "Wish1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T16:04:04 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T16:04:05 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:04:05 - [MESSAGE][PASSED] - Text 'wish20@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T16:04:06 - [MESSAGE][PASSED] - Text 'Wish1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T16:04:06 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T16:04:07 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T16:04:07 - [TEST_STEP][PASSED] - BN.openPage("book.html?id=b00000000000000000000001"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:04:07 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/book.html?id=b00000000000000000000001' successfully
+
+04-12-2026T16:04:08 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:04:08 - [TEST_STEP][PASSED] - click(findTestObject("BookDetails/add-to-wishlist")): Object: 'Object Repository/BookDetails/add-to-wishlist' is clicked on
+
+04-12-2026T16:04:08 - [MESSAGE][PASSED] - Object: 'Object Repository/BookDetails/add-to-wishlist' is clicked on
+
+04-12-2026T16:04:08 - [TEST_STEP][PASSED] - BN.verifyMessage("error", "Book is already in your wishlist"): Message is correct: Book is already in your wishlist
+
+04-12-2026T16:04:09 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'error'
+
+04-12-2026T16:04:09 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Book is already in your wishlist'
+
+04-12-2026T16:04:09 - [MESSAGE][PASSED] - Message is correct: Book is already in your wishlist
+
+04-12-2026T16:04:09 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T16:04:09 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S5/Wishlist/S5-KAT-15" time="9.069" classname="Test Cases/S5/Wishlist/S5-KAT-15" status="PASSED" tag="S5, Wishlist, BVA">
+         <system-out><![CDATA[04-12-2026T16:04:09 - [TEST_CASE][PASSED] - Test Cases/S5/Wishlist/S5-KAT-15: Test Cases/S5/Wishlist/S5-KAT-15
+
+04-12-2026T16:04:09 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T16:04:09 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T16:04:09 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T16:04:09 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T16:04:09 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T16:04:09 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T16:04:09 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T16:04:10 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T16:04:10 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T16:04:10 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T16:04:10 - [TEST_STEP][PASSED] - BN.loginAs("wish20@booknest.test", "Wish1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T16:04:11 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T16:04:11 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:04:12 - [MESSAGE][PASSED] - Text 'wish20@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T16:04:12 - [MESSAGE][PASSED] - Text 'Wish1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T16:04:13 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T16:04:14 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T16:04:14 - [TEST_STEP][PASSED] - BN.openPage("wishlist.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:04:14 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/wishlist.html' successfully
+
+04-12-2026T16:04:14 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:04:14 - [TEST_STEP][PASSED] - click(findTestObject("Wishlist/wishlist-item-wishlist-remove", ["id":"b00000000000000000000001"])): Object: 'Object Repository/Wishlist/wishlist-item-wishlist-remove' is clicked on
+
+04-12-2026T16:04:15 - [MESSAGE][PASSED] - Object: 'Object Repository/Wishlist/wishlist-item-wishlist-remove' is clicked on
+
+04-12-2026T16:04:15 - [TEST_STEP][PASSED] - BN.waitForMessage(): Object 'Object Repository/Common/message-shown' is present
+
+04-12-2026T16:04:15 - [MESSAGE][PASSED] - Object 'Object Repository/Common/message-shown' is present
+
+04-12-2026T16:04:15 - [TEST_STEP][PASSED] - BN.openPage("book.html?id=b00000000000000000000021"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:04:15 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/book.html?id=b00000000000000000000021' successfully
+
+04-12-2026T16:04:16 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:04:16 - [TEST_STEP][PASSED] - click(findTestObject("BookDetails/add-to-wishlist")): Object: 'Object Repository/BookDetails/add-to-wishlist' is clicked on
+
+04-12-2026T16:04:16 - [MESSAGE][PASSED] - Object: 'Object Repository/BookDetails/add-to-wishlist' is clicked on
+
+04-12-2026T16:04:16 - [TEST_STEP][PASSED] - BN.verifyMessage("success", "Added to wishlist (20/20)"): Message is correct: Added to wishlist (20/20)
+
+04-12-2026T16:04:17 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: ''
+
+04-12-2026T16:04:17 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Added to wishlist (20/20)'
+
+04-12-2026T16:04:18 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'success'
+
+04-12-2026T16:04:18 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Added to wishlist (20/20)'
+
+04-12-2026T16:04:18 - [MESSAGE][PASSED] - Message is correct: Added to wishlist (20/20)
+
+04-12-2026T16:04:18 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T16:04:18 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S5/Wishlist/S5-KAT-16" time="6.958" classname="Test Cases/S5/Wishlist/S5-KAT-16" status="PASSED" tag="S5, Wishlist, EP">
+         <system-out><![CDATA[04-12-2026T16:04:18 - [TEST_CASE][PASSED] - Test Cases/S5/Wishlist/S5-KAT-16: Test Cases/S5/Wishlist/S5-KAT-16
+
+04-12-2026T16:04:18 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T16:04:18 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T16:04:18 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T16:04:18 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T16:04:18 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T16:04:18 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T16:04:18 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T16:04:19 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T16:04:19 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T16:04:19 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T16:04:19 - [TEST_STEP][PASSED] - BN.loginAs("sara@booknest.test", "Sara1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T16:04:20 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T16:04:20 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:04:21 - [MESSAGE][PASSED] - Text 'sara@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T16:04:21 - [MESSAGE][PASSED] - Text 'Sara1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T16:04:21 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T16:04:22 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T16:04:22 - [TEST_STEP][PASSED] - BN.openPage("book.html?id=b00000000000000000000007"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:04:22 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/book.html?id=b00000000000000000000007' successfully
+
+04-12-2026T16:04:23 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:04:23 - [TEST_STEP][PASSED] - click(findTestObject("BookDetails/add-to-wishlist")): Object: 'Object Repository/BookDetails/add-to-wishlist' is clicked on
+
+04-12-2026T16:04:23 - [MESSAGE][PASSED] - Object: 'Object Repository/BookDetails/add-to-wishlist' is clicked on
+
+04-12-2026T16:04:23 - [TEST_STEP][PASSED] - BN.waitForMessage(): Object 'Object Repository/Common/message-shown' is present
+
+04-12-2026T16:04:24 - [MESSAGE][PASSED] - Object 'Object Repository/Common/message-shown' is present
+
+04-12-2026T16:04:24 - [TEST_STEP][PASSED] - BN.openPage("wishlist.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:04:24 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/wishlist.html' successfully
+
+04-12-2026T16:04:25 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:04:25 - [TEST_STEP][PASSED] - BN.verifyTextContains(findTestObject("Wishlist/wishlist-count"), "3 / 20 books"): Text is correct: 3 / 20 books
+
+04-12-2026T16:04:25 - [MESSAGE][PASSED] - Text of object 'Object Repository/Wishlist/wishlist-count' is: '3 / 20 books'
+
+04-12-2026T16:04:25 - [MESSAGE][PASSED] - Text is correct: 3 / 20 books
+
+04-12-2026T16:04:25 - [TEST_STEP][PASSED] - BN.verifyTextContains(findTestObject("Wishlist/wishlist-items"), "A Brief History of Time"): Text is correct: The Pragmatic Programmer
+420.00 EGP
+Move to cart Remove
+Sapiens
+260.00 EGP
+Move to cart Remove
+A Brief History of Time
+210.00 EGP
+Move to cart Remove
+
+04-12-2026T16:04:25 - [MESSAGE][PASSED] - Text of object 'Object Repository/Wishlist/wishlist-items' is: 'The Pragmatic Programmer
+420.00 EGP
+Move to cart Remove
+Sapiens
+260.00 EGP
+Move to cart Remove
+A Brief History of Time
+210.00 EGP
+Move to cart Remove'
+
+04-12-2026T16:04:25 - [MESSAGE][PASSED] - Text is correct: The Pragmatic Programmer
+420.00 EGP
+Move to cart Remove
+Sapiens
+260.00 EGP
+Move to cart Remove
+A Brief History of Time
+210.00 EGP
+Move to cart Remove
+
+04-12-2026T16:04:25 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T16:04:25 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S5/Wishlist/S5-KAT-17" time="7.578" classname="Test Cases/S5/Wishlist/S5-KAT-17" status="PASSED" tag="S5, Wishlist, EP">
+         <system-out><![CDATA[04-12-2026T16:04:25 - [TEST_CASE][PASSED] - Test Cases/S5/Wishlist/S5-KAT-17: Test Cases/S5/Wishlist/S5-KAT-17
+
+04-12-2026T16:04:25 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T16:04:25 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T16:04:25 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T16:04:25 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T16:04:25 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T16:04:25 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T16:04:25 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T16:04:26 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T16:04:26 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T16:04:26 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T16:04:26 - [TEST_STEP][PASSED] - BN.loginAs("sara@booknest.test", "Sara1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T16:04:27 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T16:04:27 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:04:28 - [MESSAGE][PASSED] - Text 'sara@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T16:04:28 - [MESSAGE][PASSED] - Text 'Sara1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T16:04:29 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T16:04:29 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T16:04:29 - [TEST_STEP][PASSED] - BN.openPage("wishlist.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:04:29 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/wishlist.html' successfully
+
+04-12-2026T16:04:30 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:04:30 - [TEST_STEP][PASSED] - click(findTestObject("Wishlist/wishlist-item-wishlist-remove", ["id":"b00000000000000000000002"])): Object: 'Object Repository/Wishlist/wishlist-item-wishlist-remove' is clicked on
+
+04-12-2026T16:04:30 - [MESSAGE][PASSED] - Object: 'Object Repository/Wishlist/wishlist-item-wishlist-remove' is clicked on
+
+04-12-2026T16:04:30 - [TEST_STEP][PASSED] - BN.verifyTextContains(findTestObject("Wishlist/wishlist-count"), "1 / 20 books"): Text is correct: 1 / 20 books
+
+04-12-2026T16:04:30 - [MESSAGE][PASSED] - Text of object 'Object Repository/Wishlist/wishlist-count' is: '2 / 20 books'
+
+04-12-2026T16:04:31 - [MESSAGE][PASSED] - Text of object 'Object Repository/Wishlist/wishlist-count' is: '1 / 20 books'
+
+04-12-2026T16:04:31 - [MESSAGE][PASSED] - Text is correct: 1 / 20 books
+
+04-12-2026T16:04:31 - [TEST_STEP][PASSED] - click(findTestObject("Wishlist/wishlist-item-wishlist-remove", ["id":"b00000000000000000000004"])): Object: 'Object Repository/Wishlist/wishlist-item-wishlist-remove' is clicked on
+
+04-12-2026T16:04:31 - [MESSAGE][PASSED] - Object: 'Object Repository/Wishlist/wishlist-item-wishlist-remove' is clicked on
+
+04-12-2026T16:04:31 - [TEST_STEP][PASSED] - BN.verifyMessage("success", "Removed from wishlist"): Message is correct: Removed from wishlist
+
+04-12-2026T16:04:32 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'success'
+
+04-12-2026T16:04:32 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Removed from wishlist'
+
+04-12-2026T16:04:32 - [MESSAGE][PASSED] - Message is correct: Removed from wishlist
+
+04-12-2026T16:04:32 - [TEST_STEP][PASSED] - BN.verifyTextContains(findTestObject("Wishlist/wishlist-empty"), "Your wishlist is empty"): Text is correct: Your wishlist is empty
+
+04-12-2026T16:04:33 - [MESSAGE][PASSED] - Text of object 'Object Repository/Wishlist/wishlist-empty' is: 'Your wishlist is empty'
+
+04-12-2026T16:04:33 - [MESSAGE][PASSED] - Text is correct: Your wishlist is empty
+
+04-12-2026T16:04:33 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T16:04:33 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S5/Wishlist/S5-KAT-18" time="10.079" classname="Test Cases/S5/Wishlist/S5-KAT-18" status="PASSED" tag="S5, Wishlist, EP">
+         <system-out><![CDATA[04-12-2026T16:04:33 - [TEST_CASE][PASSED] - Test Cases/S5/Wishlist/S5-KAT-18: Test Cases/S5/Wishlist/S5-KAT-18
+
+04-12-2026T16:04:33 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T16:04:33 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T16:04:33 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T16:04:33 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T16:04:33 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T16:04:33 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T16:04:33 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T16:04:34 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T16:04:34 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T16:04:34 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T16:04:34 - [TEST_STEP][PASSED] - BN.loginAs("sara@booknest.test", "Sara1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T16:04:34 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T16:04:35 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:04:35 - [MESSAGE][PASSED] - Text 'sara@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T16:04:36 - [MESSAGE][PASSED] - Text 'Sara1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T16:04:36 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T16:04:37 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T16:04:37 - [TEST_STEP][PASSED] - BN.openPage("book.html?id=b00000000000000000000002"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:04:37 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/book.html?id=b00000000000000000000002' successfully
+
+04-12-2026T16:04:38 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:04:38 - [TEST_STEP][PASSED] - setText(findTestObject("BookDetails/cart-qty"), "1"): Text '1' is set on object 'Object Repository/BookDetails/cart-qty'
+
+04-12-2026T16:04:38 - [MESSAGE][PASSED] - Text '1' is set on object 'Object Repository/BookDetails/cart-qty'
+
+04-12-2026T16:04:38 - [TEST_STEP][PASSED] - click(findTestObject("BookDetails/add-to-cart")): Object: 'Object Repository/BookDetails/add-to-cart' is clicked on
+
+04-12-2026T16:04:39 - [MESSAGE][PASSED] - Object: 'Object Repository/BookDetails/add-to-cart' is clicked on
+
+04-12-2026T16:04:39 - [TEST_STEP][PASSED] - BN.waitForMessage(): Object 'Object Repository/Common/message-shown' is present
+
+04-12-2026T16:04:40 - [MESSAGE][PASSED] - Object 'Object Repository/Common/message-shown' is present
+
+04-12-2026T16:04:40 - [TEST_STEP][PASSED] - BN.openPage("wishlist.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:04:40 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/wishlist.html' successfully
+
+04-12-2026T16:04:40 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:04:40 - [TEST_STEP][PASSED] - click(findTestObject("Wishlist/wishlist-item-wishlist-move", ["id":"b00000000000000000000002"])): Object: 'Object Repository/Wishlist/wishlist-item-wishlist-move' is clicked on
+
+04-12-2026T16:04:41 - [MESSAGE][PASSED] - Object: 'Object Repository/Wishlist/wishlist-item-wishlist-move' is clicked on
+
+04-12-2026T16:04:41 - [TEST_STEP][PASSED] - BN.verifyMessage("success", "Moved to cart"): Message is correct: Moved to cart
+
+04-12-2026T16:04:41 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: ''
+
+04-12-2026T16:04:42 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Moved to cart'
+
+04-12-2026T16:04:42 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'success'
+
+04-12-2026T16:04:42 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Moved to cart'
+
+04-12-2026T16:04:42 - [MESSAGE][PASSED] - Message is correct: Moved to cart
+
+04-12-2026T16:04:42 - [TEST_STEP][PASSED] - BN.verifyTextContains(findTestObject("Common/nav-cart-count"), "4"): Text is correct: 4
+
+04-12-2026T16:04:43 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/nav-cart-count' is: '4'
+
+04-12-2026T16:04:43 - [MESSAGE][PASSED] - Text is correct: 4
+
+04-12-2026T16:04:43 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T16:04:43 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S5/Wishlist/S5-KAT-19" time="2.35" classname="Test Cases/S5/Wishlist/S5-KAT-19" status="PASSED" tag="S5, Wishlist, EP">
+         <system-out><![CDATA[04-12-2026T16:04:43 - [TEST_CASE][PASSED] - Test Cases/S5/Wishlist/S5-KAT-19: Test Cases/S5/Wishlist/S5-KAT-19
+
+04-12-2026T16:04:43 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T16:04:43 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T16:04:43 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T16:04:43 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T16:04:43 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T16:04:43 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T16:04:43 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T16:04:44 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T16:04:44 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T16:04:44 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T16:04:44 - [TEST_STEP][PASSED] - navigateToUrl(BN.url("wishlist.html")): Navigate to 'http://localhost:3000/wishlist.html' successfully
+
+04-12-2026T16:04:44 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/wishlist.html' successfully
+
+04-12-2026T16:04:44 - [TEST_STEP][PASSED] - BN.verifyUrlContains("login.html"): Page is correct: http://localhost:3000/login.html?next=wishlist.html
+
+04-12-2026T16:04:44 - [MESSAGE][PASSED] - Current window's url is: 'http://localhost:3000/login.html?next=wishlist.html'
+
+04-12-2026T16:04:44 - [MESSAGE][PASSED] - Current window's url is: 'http://localhost:3000/login.html?next=wishlist.html'
+
+04-12-2026T16:04:44 - [MESSAGE][PASSED] - Page is correct: http://localhost:3000/login.html?next=wishlist.html
+
+04-12-2026T16:04:44 - [TEST_STEP][PASSED] - BN.verifyMessage("error", "Please log in first"): Message is correct: Please log in first
+
+04-12-2026T16:04:45 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'error'
+
+04-12-2026T16:04:45 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Please log in first'
+
+04-12-2026T16:04:45 - [MESSAGE][PASSED] - Message is correct: Please log in first
+
+04-12-2026T16:04:45 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T16:04:45 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S5/Wishlist/S5-KAT-20" time="5.737" classname="Test Cases/S5/Wishlist/S5-KAT-20" status="PASSED" tag="S5, Wishlist, EP">
+         <system-out><![CDATA[04-12-2026T16:04:45 - [TEST_CASE][PASSED] - Test Cases/S5/Wishlist/S5-KAT-20: Test Cases/S5/Wishlist/S5-KAT-20
+
+04-12-2026T16:04:45 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T16:04:45 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T16:04:45 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T16:04:45 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T16:04:45 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T16:04:45 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T16:04:45 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T16:04:46 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T16:04:46 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T16:04:46 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T16:04:46 - [TEST_STEP][PASSED] - BN.loginAs("sara@booknest.test", "Sara1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T16:04:46 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T16:04:47 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:04:48 - [MESSAGE][PASSED] - Text 'sara@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T16:04:48 - [MESSAGE][PASSED] - Text 'Sara1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T16:04:48 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T16:04:49 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T16:04:49 - [TEST_STEP][PASSED] - BN.openPage("wishlist.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:04:49 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/wishlist.html' successfully
+
+04-12-2026T16:04:50 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T16:04:50 - [TEST_STEP][PASSED] - click(findTestObject("Wishlist/wishlist-item-wishlist-title", ["id":"b00000000000000000000004"])): Object: 'Object Repository/Wishlist/wishlist-item-wishlist-title' is clicked on
+
+04-12-2026T16:04:50 - [MESSAGE][PASSED] - Object: 'Object Repository/Wishlist/wishlist-item-wishlist-title' is clicked on
+
+04-12-2026T16:04:50 - [TEST_STEP][PASSED] - BN.verifyUrlContains("book.html"): Page is correct: http://localhost:3000/book.html?id=b00000000000000000000004
+
+04-12-2026T16:04:50 - [MESSAGE][PASSED] - Current window's url is: 'http://localhost:3000/book.html?id=b00000000000000000000004'
+
+04-12-2026T16:04:50 - [MESSAGE][PASSED] - Current window's url is: 'http://localhost:3000/book.html?id=b00000000000000000000004'
+
+04-12-2026T16:04:50 - [MESSAGE][PASSED] - Page is correct: http://localhost:3000/book.html?id=b00000000000000000000004
+
+04-12-2026T16:04:50 - [TEST_STEP][PASSED] - BN.verifyTextContains(findTestObject("BookDetails/book-title"), "Sapiens"): Text is correct: Sapiens
+
+04-12-2026T16:04:51 - [MESSAGE][PASSED] - Text of object 'Object Repository/BookDetails/book-title' is: 'Sapiens'
+
+04-12-2026T16:04:51 - [MESSAGE][PASSED] - Text is correct: Sapiens
+
+04-12-2026T16:04:51 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T16:04:51 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[04-12-2026T16:02:28 - [TEST_SUITE][PASSED] - S5 - All cases: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

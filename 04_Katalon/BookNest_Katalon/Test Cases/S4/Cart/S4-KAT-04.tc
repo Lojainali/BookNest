@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - Decimal quantity is rejected</description>
+   <name>S4-KAT-04</name>
+   <tag>S4, Cart, EP</tag>
+   <comment>Expected: error message &quot;Quantity must be a whole number between 1 and 10&quot;</comment>
+   <testCaseGuid>3a2a9aa4-05b7-4270-9dd4-e53e3a879a80</testCaseGuid>
+</TestCaseEntity>

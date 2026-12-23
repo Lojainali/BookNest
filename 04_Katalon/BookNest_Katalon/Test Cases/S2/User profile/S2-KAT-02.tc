@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>BVA - Bio of 149 characters (maximum - 1) is accepted</description>
+   <name>S2-KAT-02</name>
+   <tag>S2, User profile, BVA</tag>
+   <comment>Expected: success message &quot;Profile updated successfully&quot;; #bio-counter shows &quot;149/150&quot;</comment>
+   <testCaseGuid>b6400fb9-db07-476c-b7df-0aecb80038e1</testCaseGuid>
+</TestCaseEntity>

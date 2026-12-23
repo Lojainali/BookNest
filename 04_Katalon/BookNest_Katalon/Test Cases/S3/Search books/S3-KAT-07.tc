@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>BVA - Price range 499-501 around the 500 EGP book</description>
+   <name>S3-KAT-07</name>
+   <tag>S3, Search books, BVA</tag>
+   <comment>Expected: #result-count shows &quot;3 books found&quot;</comment>
+   <testCaseGuid>d11e7edc-bc65-47a9-954d-5656b090ed45</testCaseGuid>
+</TestCaseEntity>

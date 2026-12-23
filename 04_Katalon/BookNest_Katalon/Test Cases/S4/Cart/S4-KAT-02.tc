@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>BVA - Quantity 9 (maximum - 1) is accepted</description>
+   <name>S4-KAT-02</name>
+   <tag>S4, Cart, BVA</tag>
+   <comment>Expected: success message &quot;Cart now has 9 item(s)&quot;</comment>
+   <testCaseGuid>5a1ea408-3bbe-4d8e-9a72-22219e75e0b1</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>BVA - Subtotal 501 EGP (just above 500) gets free shipping</description>
+   <name>S4-KAT-16</name>
+   <tag>S4, Checkout, BVA</tag>
+   <comment>Expected: goes to pay.html; success message &quot;total 501.00 EGP&quot;</comment>
+   <testCaseGuid>a2f5e611-9d03-4f52-9c3d-686e1609b6d1</testCaseGuid>
+</TestCaseEntity>

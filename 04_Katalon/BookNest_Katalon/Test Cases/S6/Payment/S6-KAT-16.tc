@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>BVA - Name on card of 2 characters is rejected (minimum - 1)</description>
+   <name>S6-KAT-16</name>
+   <tag>S6, Payment, BVA</tag>
+   <comment>Expected: error message &quot;Name on card must be 3-40 characters&quot;</comment>
+   <testCaseGuid>4d3fc9d9-8ffa-45e6-b2b3-103e37544fe3</testCaseGuid>
+</TestCaseEntity>

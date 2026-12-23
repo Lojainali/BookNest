@@ -1,0 +1,522 @@
+[0.018s][warning][cds] Archived non-system classes are disabled because the java.system.class.loader property is specified (value = "groovy.lang.GroovyClassLoader"). To use archived non-system classes, this property must not be set
+2026-12-04 16:02:27.759 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: D:\Tools\Katalon\Katalon_Studio_Windows_64-11.7.0\configuration\org.eclipse.osgi\166\0\.cp\resources\logback\logback-execution.xml
+2026-12-04 16:02:27.762 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized
+2026-12-04 16:02:28.477 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/S5 - All cases
+2026-12-04 16:02:28.551 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Eslam Mohamed Mahmoud Abdelghany Mohamed
+2026-12-04 16:02:28.552 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = BookNest_Katalon
+2026-12-04 16:02:28.554 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = Khaled - DESKTOP-61MCMK3
+2026-12-04 16:02:28.554 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2026-12-04 16:02:28.555 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 10.138.204.25
+2026-12-04 16:02:28.556 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 11.7.0
+2026-12-04 16:02:28.665 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 16:02:28.666 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S5/Reviews/S5-KAT-01
+2026-12-04 16:02:29.031 DEBUG testcase.S5-KAT-01                       - 1: BN.resetData()
+2026-12-04 16:02:29.265 DEBUG testcase.S5-KAT-01                       - 2: openBrowser("")
+2026-12-04 16:02:29.559 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 16:02:29.565 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+2026-12-04 16:02:29.565 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+2026-12-04 16:02:29.566 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+2026-12-04 16:02:29.582 WARN  c.k.k.core.webui.driver.DriverFactory    - The "Wait for network requests to finish" option is deprecated and can slow down execution. Smart Wait already waits for the target element to be ready.
+2026-12-04 16:02:29.589 INFO  c.k.k.c.w.d.chrome.ChromeDriverBuilder   - Use user's configured Chrome binary option: D:/Tools/chrome-win64/chrome.exe
+2026-12-04 16:02:29.610 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 16:02:31.450 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 06a4cd2230df800c366360ddbc1d2fec
+2026-12-04 16:02:31.451 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.107
+2026-12-04 16:02:31.452 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 16:02:31.453 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 16:02:31.460 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 16:02:31.502 DEBUG testcase.S5-KAT-01                       - 3: maximizeWindow()
+2026-12-04 16:02:31.564 DEBUG testcase.S5-KAT-01                       - 4: BN.loginAs("sara@booknest.test", "Sara1234")
+2026-12-04 16:02:34.017 DEBUG testcase.S5-KAT-01                       - 5: BN.openPage("book.html?id=b00000000000000000000002")
+2026-12-04 16:02:34.959 DEBUG testcase.S5-KAT-01                       - 6: setText(findTestObject("BookDetails/review-rating"), "2")
+2026-12-04 16:02:35.579 DEBUG testcase.S5-KAT-01                       - 7: setText(findTestObject("BookDetails/review-comment"), "Not bad overall.")
+2026-12-04 16:02:36.196 DEBUG testcase.S5-KAT-01                       - 8: click(findTestObject("BookDetails/review-submit"))
+2026-12-04 16:02:36.505 DEBUG testcase.S5-KAT-01                       - 9: BN.verifyMessage("success", "Review added successfully")
+2026-12-04 16:02:38.240 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Message is correct: Review added successfully
+2026-12-04 16:02:38.243 DEBUG testcase.S5-KAT-01                       - 10: BN.verifyTextContains(findTestObject("BookDetails/avg-rating"), "2")
+2026-12-04 16:02:38.497 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Text is correct: 2
+2026-12-04 16:02:38.500 DEBUG testcase.S5-KAT-01                       - 11: closeBrowser()
+2026-12-04 16:02:38.778 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S5/Reviews/S5-KAT-01
+2026-12-04 16:02:38.782 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 16:02:38.782 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S5/Reviews/S5-KAT-02
+2026-12-04 16:02:38.842 DEBUG testcase.S5-KAT-02                       - 1: BN.resetData()
+2026-12-04 16:02:39.004 DEBUG testcase.S5-KAT-02                       - 2: openBrowser("")
+2026-12-04 16:02:39.007 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 16:02:39.007 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+2026-12-04 16:02:39.008 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+2026-12-04 16:02:39.008 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+2026-12-04 16:02:39.010 INFO  c.k.k.c.w.d.chrome.ChromeDriverBuilder   - Use user's configured Chrome binary option: D:/Tools/chrome-win64/chrome.exe
+2026-12-04 16:02:39.011 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 16:02:39.896 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = d1b12e31d72fe02aa41e872f6a00039f
+2026-12-04 16:02:39.896 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.107
+2026-12-04 16:02:39.897 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 16:02:39.897 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 16:02:39.897 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 16:02:39.917 DEBUG testcase.S5-KAT-02                       - 3: maximizeWindow()
+2026-12-04 16:02:39.963 DEBUG testcase.S5-KAT-02                       - 4: BN.loginAs("sara@booknest.test", "Sara1234")
+2026-12-04 16:02:42.389 DEBUG testcase.S5-KAT-02                       - 5: BN.openPage("book.html?id=b00000000000000000000002")
+2026-12-04 16:02:43.321 DEBUG testcase.S5-KAT-02                       - 6: setText(findTestObject("BookDetails/review-rating"), "4.5")
+2026-12-04 16:02:43.927 DEBUG testcase.S5-KAT-02                       - 7: setText(findTestObject("BookDetails/review-comment"), "Almost perfect.")
+2026-12-04 16:02:44.525 DEBUG testcase.S5-KAT-02                       - 8: click(findTestObject("BookDetails/review-submit"))
+2026-12-04 16:02:44.835 DEBUG testcase.S5-KAT-02                       - 9: BN.verifyMessage("error", "Rating must be a whole number between 1 and 5")
+2026-12-04 16:02:45.545 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Message is correct: Rating must be a whole number between 1 and 5
+2026-12-04 16:02:45.546 DEBUG testcase.S5-KAT-02                       - 10: closeBrowser()
+2026-12-04 16:02:45.827 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S5/Reviews/S5-KAT-02
+2026-12-04 16:02:45.830 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 16:02:45.830 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S5/Reviews/S5-KAT-03
+2026-12-04 16:02:45.888 DEBUG testcase.S5-KAT-03                       - 1: BN.resetData()
+2026-12-04 16:02:46.060 DEBUG testcase.S5-KAT-03                       - 2: openBrowser("")
+2026-12-04 16:02:46.061 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 16:02:46.062 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+2026-12-04 16:02:46.062 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+2026-12-04 16:02:46.063 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+2026-12-04 16:02:46.064 INFO  c.k.k.c.w.d.chrome.ChromeDriverBuilder   - Use user's configured Chrome binary option: D:/Tools/chrome-win64/chrome.exe
+2026-12-04 16:02:46.064 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 16:02:46.946 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = afb08d5da5fd819e06c9a0ea126e7954
+2026-12-04 16:02:46.947 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.107
+2026-12-04 16:02:46.947 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 16:02:46.948 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 16:02:46.948 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 16:02:46.975 DEBUG testcase.S5-KAT-03                       - 3: maximizeWindow()
+2026-12-04 16:02:47.035 DEBUG testcase.S5-KAT-03                       - 4: BN.loginAs("sara@booknest.test", "Sara1234")
+2026-12-04 16:02:50.176 DEBUG testcase.S5-KAT-03                       - 5: BN.openPage("book.html?id=b00000000000000000000002")
+2026-12-04 16:02:50.878 DEBUG testcase.S5-KAT-03                       - 6: setText(findTestObject("BookDetails/review-rating"), "five")
+2026-12-04 16:02:51.478 DEBUG testcase.S5-KAT-03                       - 7: setText(findTestObject("BookDetails/review-comment"), "Five stars from me.")
+2026-12-04 16:02:52.091 DEBUG testcase.S5-KAT-03                       - 8: click(findTestObject("BookDetails/review-submit"))
+2026-12-04 16:02:52.398 DEBUG testcase.S5-KAT-03                       - 9: BN.verifyMessage("error", "Rating must be a whole number between 1 and 5")
+2026-12-04 16:02:53.122 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Message is correct: Rating must be a whole number between 1 and 5
+2026-12-04 16:02:53.123 DEBUG testcase.S5-KAT-03                       - 10: closeBrowser()
+2026-12-04 16:02:53.404 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S5/Reviews/S5-KAT-03
+2026-12-04 16:02:53.406 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 16:02:53.406 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S5/Reviews/S5-KAT-04
+2026-12-04 16:02:53.470 DEBUG testcase.S5-KAT-04                       - 1: BN.resetData()
+2026-12-04 16:02:53.631 DEBUG testcase.S5-KAT-04                       - 2: openBrowser("")
+2026-12-04 16:02:53.633 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 16:02:53.634 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+2026-12-04 16:02:53.634 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+2026-12-04 16:02:53.634 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+2026-12-04 16:02:53.635 INFO  c.k.k.c.w.d.chrome.ChromeDriverBuilder   - Use user's configured Chrome binary option: D:/Tools/chrome-win64/chrome.exe
+2026-12-04 16:02:53.635 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 16:02:54.510 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = de6bd0f7114ff4aaacd5bc58e6d0f32c
+2026-12-04 16:02:54.510 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.107
+2026-12-04 16:02:54.510 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 16:02:54.511 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 16:02:54.511 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 16:02:54.529 DEBUG testcase.S5-KAT-04                       - 3: maximizeWindow()
+2026-12-04 16:02:54.575 DEBUG testcase.S5-KAT-04                       - 4: BN.loginAs("sara@booknest.test", "Sara1234")
+2026-12-04 16:02:56.998 DEBUG testcase.S5-KAT-04                       - 5: BN.openPage("book.html?id=b00000000000000000000002")
+2026-12-04 16:02:57.926 DEBUG testcase.S5-KAT-04                       - 6: setText(findTestObject("BookDetails/review-rating"), "4")
+2026-12-04 16:02:58.530 DEBUG testcase.S5-KAT-04                       - 7: setText(findTestObject("BookDetails/review-comment"), "c" * 200)
+2026-12-04 16:02:59.253 DEBUG testcase.S5-KAT-04                       - 8: click(findTestObject("BookDetails/review-submit"))
+2026-12-04 16:02:59.550 DEBUG testcase.S5-KAT-04                       - 9: BN.verifyMessage("success", "Review added successfully")
+2026-12-04 16:03:01.194 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Message is correct: Review added successfully
+2026-12-04 16:03:01.195 DEBUG testcase.S5-KAT-04                       - 10: closeBrowser()
+2026-12-04 16:03:01.482 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S5/Reviews/S5-KAT-04
+2026-12-04 16:03:01.485 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 16:03:01.485 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S5/Reviews/S5-KAT-05
+2026-12-04 16:03:01.534 DEBUG testcase.S5-KAT-05                       - 1: BN.resetData()
+2026-12-04 16:03:01.698 DEBUG testcase.S5-KAT-05                       - 2: openBrowser("")
+2026-12-04 16:03:01.699 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 16:03:01.700 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+2026-12-04 16:03:01.700 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+2026-12-04 16:03:01.700 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+2026-12-04 16:03:01.702 INFO  c.k.k.c.w.d.chrome.ChromeDriverBuilder   - Use user's configured Chrome binary option: D:/Tools/chrome-win64/chrome.exe
+2026-12-04 16:03:01.702 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 16:03:02.533 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 945b03bf06c95987918de1354f90c982
+2026-12-04 16:03:02.534 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.107
+2026-12-04 16:03:02.534 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 16:03:02.534 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 16:03:02.535 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 16:03:02.549 DEBUG testcase.S5-KAT-05                       - 3: maximizeWindow()
+2026-12-04 16:03:02.596 DEBUG testcase.S5-KAT-05                       - 4: BN.loginAs("sara@booknest.test", "Sara1234")
+2026-12-04 16:03:05.668 DEBUG testcase.S5-KAT-05                       - 5: BN.openPage("book.html?id=b00000000000000000000002")
+2026-12-04 16:03:06.379 DEBUG testcase.S5-KAT-05                       - 6: setText(findTestObject("BookDetails/review-rating"), "3")
+2026-12-04 16:03:06.972 DEBUG testcase.S5-KAT-05                       - 7: setText(findTestObject("BookDetails/review-comment"), "Superb")
+2026-12-04 16:03:07.625 DEBUG testcase.S5-KAT-05                       - 8: click(findTestObject("BookDetails/review-submit"))
+2026-12-04 16:03:07.942 DEBUG testcase.S5-KAT-05                       - 9: BN.verifyMessage("success", "Review added successfully")
+2026-12-04 16:03:09.582 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Message is correct: Review added successfully
+2026-12-04 16:03:09.583 DEBUG testcase.S5-KAT-05                       - 10: closeBrowser()
+2026-12-04 16:03:09.855 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S5/Reviews/S5-KAT-05
+2026-12-04 16:03:09.858 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 16:03:09.858 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S5/Reviews/S5-KAT-06
+2026-12-04 16:03:09.903 DEBUG testcase.S5-KAT-06                       - 1: BN.resetData()
+2026-12-04 16:03:10.062 DEBUG testcase.S5-KAT-06                       - 2: openBrowser("")
+2026-12-04 16:03:10.063 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 16:03:10.063 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+2026-12-04 16:03:10.064 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+2026-12-04 16:03:10.064 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+2026-12-04 16:03:10.065 INFO  c.k.k.c.w.d.chrome.ChromeDriverBuilder   - Use user's configured Chrome binary option: D:/Tools/chrome-win64/chrome.exe
+2026-12-04 16:03:10.066 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 16:03:10.934 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 63256a7737fd8196e9a178a56ab4f482
+2026-12-04 16:03:10.935 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.107
+2026-12-04 16:03:10.935 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 16:03:10.936 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 16:03:10.936 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 16:03:10.950 DEBUG testcase.S5-KAT-06                       - 3: maximizeWindow()
+2026-12-04 16:03:10.984 DEBUG testcase.S5-KAT-06                       - 4: BN.loginAs("sara@booknest.test", "Sara1234")
+2026-12-04 16:03:14.070 DEBUG testcase.S5-KAT-06                       - 5: BN.openPage("book.html?id=b00000000000000000000002")
+2026-12-04 16:03:14.773 DEBUG testcase.S5-KAT-06                       - 6: setText(findTestObject("BookDetails/review-rating"), "3")
+2026-12-04 16:03:15.369 DEBUG testcase.S5-KAT-06                       - 7: setText(findTestObject("BookDetails/review-comment"), "        ")
+2026-12-04 16:03:15.988 DEBUG testcase.S5-KAT-06                       - 8: click(findTestObject("BookDetails/review-submit"))
+2026-12-04 16:03:16.296 DEBUG testcase.S5-KAT-06                       - 9: BN.verifyMessage("error", "Comment must be 5-200 characters")
+2026-12-04 16:03:16.998 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Message is correct: Comment must be 5-200 characters
+2026-12-04 16:03:16.999 DEBUG testcase.S5-KAT-06                       - 10: closeBrowser()
+2026-12-04 16:03:17.283 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S5/Reviews/S5-KAT-06
+2026-12-04 16:03:17.286 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 16:03:17.286 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S5/Reviews/S5-KAT-07
+2026-12-04 16:03:17.333 DEBUG testcase.S5-KAT-07                       - 1: BN.resetData()
+2026-12-04 16:03:17.493 DEBUG testcase.S5-KAT-07                       - 2: openBrowser("")
+2026-12-04 16:03:17.494 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 16:03:17.495 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+2026-12-04 16:03:17.495 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+2026-12-04 16:03:17.495 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+2026-12-04 16:03:17.497 INFO  c.k.k.c.w.d.chrome.ChromeDriverBuilder   - Use user's configured Chrome binary option: D:/Tools/chrome-win64/chrome.exe
+2026-12-04 16:03:17.497 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 16:03:18.340 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 1bbfb462dd182279011170a73e6f01e8
+2026-12-04 16:03:18.340 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.107
+2026-12-04 16:03:18.340 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 16:03:18.340 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 16:03:18.341 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 16:03:18.354 DEBUG testcase.S5-KAT-07                       - 3: maximizeWindow()
+2026-12-04 16:03:18.384 DEBUG testcase.S5-KAT-07                       - 4: BN.loginAs("sara@booknest.test", "Sara1234")
+2026-12-04 16:03:20.785 DEBUG testcase.S5-KAT-07                       - 5: BN.openPage("book.html?id=b00000000000000000000001")
+2026-12-04 16:03:21.728 DEBUG testcase.S5-KAT-07                       - 6: click(findTestObject("BookDetails/my_review_edit"))
+2026-12-04 16:03:22.035 DEBUG testcase.S5-KAT-07                       - 7: setText(findTestObject("BookDetails/review-rating"), "3")
+2026-12-04 16:03:22.846 DEBUG testcase.S5-KAT-07                       - 8: setText(findTestObject("BookDetails/review-comment"), "Good but long.")
+2026-12-04 16:03:23.475 DEBUG testcase.S5-KAT-07                       - 9: click(findTestObject("BookDetails/review-submit"))
+2026-12-04 16:03:23.776 DEBUG testcase.S5-KAT-07                       - 10: BN.verifyMessage("success", "Review updated successfully")
+2026-12-04 16:03:25.427 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Message is correct: Review updated successfully
+2026-12-04 16:03:25.429 DEBUG testcase.S5-KAT-07                       - 11: BN.verifyTextContains(findTestObject("BookDetails/avg-rating"), "3.5")
+2026-12-04 16:03:25.667 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Text is correct: 3.5
+2026-12-04 16:03:25.667 DEBUG testcase.S5-KAT-07                       - 12: closeBrowser()
+2026-12-04 16:03:25.938 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S5/Reviews/S5-KAT-07
+2026-12-04 16:03:25.940 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 16:03:25.940 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S5/Reviews/S5-KAT-08
+2026-12-04 16:03:25.988 DEBUG testcase.S5-KAT-08                       - 1: BN.resetData()
+2026-12-04 16:03:26.151 DEBUG testcase.S5-KAT-08                       - 2: openBrowser("")
+2026-12-04 16:03:26.152 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 16:03:26.153 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+2026-12-04 16:03:26.153 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+2026-12-04 16:03:26.153 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+2026-12-04 16:03:26.153 INFO  c.k.k.c.w.d.chrome.ChromeDriverBuilder   - Use user's configured Chrome binary option: D:/Tools/chrome-win64/chrome.exe
+2026-12-04 16:03:26.154 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 16:03:26.989 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 1416e8cbcd99c989aff92762b915786a
+2026-12-04 16:03:26.990 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.107
+2026-12-04 16:03:26.990 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 16:03:26.991 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 16:03:26.991 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 16:03:27.001 DEBUG testcase.S5-KAT-08                       - 3: maximizeWindow()
+2026-12-04 16:03:27.042 DEBUG testcase.S5-KAT-08                       - 4: BN.loginAs("sara@booknest.test", "Sara1234")
+2026-12-04 16:03:30.104 DEBUG testcase.S5-KAT-08                       - 5: BN.openPage("book.html?id=b00000000000000000000001")
+2026-12-04 16:03:30.814 DEBUG testcase.S5-KAT-08                       - 6: click(findTestObject("BookDetails/my_review_delete"))
+2026-12-04 16:03:31.119 DEBUG testcase.S5-KAT-08                       - 7: BN.verifyMessage("success", "Review deleted successfully")
+2026-12-04 16:03:32.761 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Message is correct: Review deleted successfully
+2026-12-04 16:03:32.762 DEBUG testcase.S5-KAT-08                       - 8: BN.verifyTextContains(findTestObject("BookDetails/review-count"), "1")
+2026-12-04 16:03:32.997 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Text is correct: 1
+2026-12-04 16:03:32.998 DEBUG testcase.S5-KAT-08                       - 9: closeBrowser()
+2026-12-04 16:03:33.267 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S5/Reviews/S5-KAT-08
+2026-12-04 16:03:33.270 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 16:03:33.270 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S5/Reviews/S5-KAT-09
+2026-12-04 16:03:33.313 DEBUG testcase.S5-KAT-09                       - 1: BN.resetData()
+2026-12-04 16:03:33.476 DEBUG testcase.S5-KAT-09                       - 2: openBrowser("")
+2026-12-04 16:03:33.478 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 16:03:33.478 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+2026-12-04 16:03:33.478 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+2026-12-04 16:03:33.478 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+2026-12-04 16:03:33.479 INFO  c.k.k.c.w.d.chrome.ChromeDriverBuilder   - Use user's configured Chrome binary option: D:/Tools/chrome-win64/chrome.exe
+2026-12-04 16:03:33.479 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 16:03:34.354 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 13ab0acd7a427fe2d872330d0119e79e
+2026-12-04 16:03:34.355 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.107
+2026-12-04 16:03:34.355 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 16:03:34.355 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 16:03:34.355 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 16:03:34.370 DEBUG testcase.S5-KAT-09                       - 3: maximizeWindow()
+2026-12-04 16:03:34.420 DEBUG testcase.S5-KAT-09                       - 4: BN.loginAs("sara@booknest.test", "Sara1234")
+2026-12-04 16:03:36.786 DEBUG testcase.S5-KAT-09                       - 5: BN.openPage("book.html?id=b00000000000000000000003")
+2026-12-04 16:03:37.717 DEBUG testcase.S5-KAT-09                       - 6: BN.verifyTextContains(findTestObject("BookDetails/review-count"), "1")
+2026-12-04 16:03:37.966 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Text is correct: 1
+2026-12-04 16:03:37.967 DEBUG testcase.S5-KAT-09                       - 7: BN.verifyCount(".review-edit", 0)
+2026-12-04 16:03:40.076 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Unable to find the element located by 'By.cssSelector: .review-edit'. Please recheck the objects properties to make sure the desired element is located. 
+2026-12-04 16:03:40.082 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ .review-edit found 0 time(s)
+2026-12-04 16:03:40.084 DEBUG testcase.S5-KAT-09                       - 8: BN.verifyCount(".review-delete", 0)
+2026-12-04 16:03:42.160 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Unable to find the element located by 'By.cssSelector: .review-delete'. Please recheck the objects properties to make sure the desired element is located. 
+2026-12-04 16:03:42.160 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ .review-delete found 0 time(s)
+2026-12-04 16:03:42.161 DEBUG testcase.S5-KAT-09                       - 9: closeBrowser()
+2026-12-04 16:03:42.440 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S5/Reviews/S5-KAT-09
+2026-12-04 16:03:42.442 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 16:03:42.442 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S5/Reviews/S5-KAT-10
+2026-12-04 16:03:42.483 DEBUG testcase.S5-KAT-10                       - 1: BN.resetData()
+2026-12-04 16:03:42.649 DEBUG testcase.S5-KAT-10                       - 2: openBrowser("")
+2026-12-04 16:03:42.650 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 16:03:42.650 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+2026-12-04 16:03:42.650 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+2026-12-04 16:03:42.650 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+2026-12-04 16:03:42.651 INFO  c.k.k.c.w.d.chrome.ChromeDriverBuilder   - Use user's configured Chrome binary option: D:/Tools/chrome-win64/chrome.exe
+2026-12-04 16:03:42.651 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 16:03:43.499 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 814cf9ac15eb65e0905adfade16ea3e4
+2026-12-04 16:03:43.499 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.107
+2026-12-04 16:03:43.499 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 16:03:43.499 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 16:03:43.501 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 16:03:43.511 DEBUG testcase.S5-KAT-10                       - 3: maximizeWindow()
+2026-12-04 16:03:43.552 DEBUG testcase.S5-KAT-10                       - 4: BN.openPage("book.html?id=b00000000000000000000001")
+2026-12-04 16:03:44.331 DEBUG testcase.S5-KAT-10                       - 5: BN.verifyTextContains(findTestObject("BookDetails/avg-rating"), "4.5")
+2026-12-04 16:03:44.573 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Text is correct: 4.5
+2026-12-04 16:03:44.574 DEBUG testcase.S5-KAT-10                       - 6: BN.verifyTextContains(findTestObject("BookDetails/review-count"), "2")
+2026-12-04 16:03:44.815 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Text is correct: 2
+2026-12-04 16:03:44.816 DEBUG testcase.S5-KAT-10                       - 7: closeBrowser()
+2026-12-04 16:03:45.036 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S5/Reviews/S5-KAT-10
+2026-12-04 16:03:45.038 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 16:03:45.038 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S5/Wishlist/S5-KAT-11
+2026-12-04 16:03:45.080 DEBUG testcase.S5-KAT-11                       - 1: BN.resetData()
+2026-12-04 16:03:45.240 DEBUG testcase.S5-KAT-11                       - 2: openBrowser("")
+2026-12-04 16:03:45.241 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 16:03:45.241 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+2026-12-04 16:03:45.241 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+2026-12-04 16:03:45.241 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+2026-12-04 16:03:45.242 INFO  c.k.k.c.w.d.chrome.ChromeDriverBuilder   - Use user's configured Chrome binary option: D:/Tools/chrome-win64/chrome.exe
+2026-12-04 16:03:45.242 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 16:03:46.186 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 5c428ca40d32e52d0900c4eece9c8fa5
+2026-12-04 16:03:46.186 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.107
+2026-12-04 16:03:46.186 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 16:03:46.186 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 16:03:46.186 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 16:03:46.198 DEBUG testcase.S5-KAT-11                       - 3: maximizeWindow()
+2026-12-04 16:03:46.247 DEBUG testcase.S5-KAT-11                       - 4: BN.loginAs("wish19@booknest.test", "Wish1234")
+2026-12-04 16:03:49.357 DEBUG testcase.S5-KAT-11                       - 5: BN.openPage("wishlist.html")
+2026-12-04 16:03:50.080 DEBUG testcase.S5-KAT-11                       - 6: BN.verifyTextContains(findTestObject("Wishlist/wishlist-count"), "19 / 20 books")
+2026-12-04 16:03:50.325 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Text is correct: 19 / 20 books
+2026-12-04 16:03:50.326 DEBUG testcase.S5-KAT-11                       - 7: BN.verifyCount("[data-testid='wishlist-item']", 19)
+2026-12-04 16:03:50.555 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ [data-testid='wishlist-item'] found 19 time(s)
+2026-12-04 16:03:50.557 DEBUG testcase.S5-KAT-11                       - 8: closeBrowser()
+2026-12-04 16:03:50.801 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S5/Wishlist/S5-KAT-11
+2026-12-04 16:03:50.803 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 16:03:50.803 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S5/Wishlist/S5-KAT-12
+2026-12-04 16:03:50.844 DEBUG testcase.S5-KAT-12                       - 1: BN.resetData()
+2026-12-04 16:03:51.010 DEBUG testcase.S5-KAT-12                       - 2: openBrowser("")
+2026-12-04 16:03:51.011 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 16:03:51.011 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+2026-12-04 16:03:51.012 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+2026-12-04 16:03:51.012 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+2026-12-04 16:03:51.012 INFO  c.k.k.c.w.d.chrome.ChromeDriverBuilder   - Use user's configured Chrome binary option: D:/Tools/chrome-win64/chrome.exe
+2026-12-04 16:03:51.013 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 16:03:51.878 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = fec83380b005a435dbc7dba86f323ec4
+2026-12-04 16:03:51.878 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.107
+2026-12-04 16:03:51.878 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 16:03:51.879 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 16:03:51.879 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 16:03:51.893 DEBUG testcase.S5-KAT-12                       - 3: maximizeWindow()
+2026-12-04 16:03:51.942 DEBUG testcase.S5-KAT-12                       - 4: BN.loginAs("wish20@booknest.test", "Wish1234")
+2026-12-04 16:03:54.989 DEBUG testcase.S5-KAT-12                       - 5: BN.openPage("wishlist.html")
+2026-12-04 16:03:55.699 DEBUG testcase.S5-KAT-12                       - 6: BN.verifyTextContains(findTestObject("Wishlist/wishlist-count"), "20 / 20 books")
+2026-12-04 16:03:55.950 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Text is correct: 20 / 20 books
+2026-12-04 16:03:55.951 DEBUG testcase.S5-KAT-12                       - 7: closeBrowser()
+2026-12-04 16:03:56.171 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S5/Wishlist/S5-KAT-12
+2026-12-04 16:03:56.173 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 16:03:56.173 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S5/Wishlist/S5-KAT-13
+2026-12-04 16:03:56.226 DEBUG testcase.S5-KAT-13                       - 1: BN.resetData()
+2026-12-04 16:03:56.389 DEBUG testcase.S5-KAT-13                       - 2: openBrowser("")
+2026-12-04 16:03:56.391 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 16:03:56.391 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+2026-12-04 16:03:56.392 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+2026-12-04 16:03:56.392 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+2026-12-04 16:03:56.393 INFO  c.k.k.c.w.d.chrome.ChromeDriverBuilder   - Use user's configured Chrome binary option: D:/Tools/chrome-win64/chrome.exe
+2026-12-04 16:03:56.393 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 16:03:57.235 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 78d8c1c8bdc2d9b56dbf1eb10cd4eead
+2026-12-04 16:03:57.235 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.107
+2026-12-04 16:03:57.236 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 16:03:57.236 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 16:03:57.236 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 16:03:57.248 DEBUG testcase.S5-KAT-13                       - 3: maximizeWindow()
+2026-12-04 16:03:57.284 DEBUG testcase.S5-KAT-13                       - 4: BN.loginAs("wish20@booknest.test", "Wish1234")
+2026-12-04 16:04:00.379 DEBUG testcase.S5-KAT-13                       - 5: BN.openPage("wishlist.html")
+2026-12-04 16:04:01.082 DEBUG testcase.S5-KAT-13                       - 6: click(findTestObject("Wishlist/wishlist-item-wishlist-remove", ["id":"b00000000000000000000001"]))
+2026-12-04 16:04:01.401 DEBUG testcase.S5-KAT-13                       - 7: BN.verifyMessage("success", "Removed from wishlist")
+2026-12-04 16:04:03.062 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Message is correct: Removed from wishlist
+2026-12-04 16:04:03.063 DEBUG testcase.S5-KAT-13                       - 8: BN.verifyTextContains(findTestObject("Wishlist/wishlist-count"), "19 / 20 books")
+2026-12-04 16:04:03.301 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Text is correct: 19 / 20 books
+2026-12-04 16:04:03.302 DEBUG testcase.S5-KAT-13                       - 9: closeBrowser()
+2026-12-04 16:04:03.573 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S5/Wishlist/S5-KAT-13
+2026-12-04 16:04:03.575 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 16:04:03.575 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S5/Wishlist/S5-KAT-14
+2026-12-04 16:04:03.615 DEBUG testcase.S5-KAT-14                       - 1: BN.resetData()
+2026-12-04 16:04:03.771 DEBUG testcase.S5-KAT-14                       - 2: openBrowser("")
+2026-12-04 16:04:03.772 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 16:04:03.772 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+2026-12-04 16:04:03.773 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+2026-12-04 16:04:03.774 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+2026-12-04 16:04:03.774 INFO  c.k.k.c.w.d.chrome.ChromeDriverBuilder   - Use user's configured Chrome binary option: D:/Tools/chrome-win64/chrome.exe
+2026-12-04 16:04:03.775 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 16:04:04.684 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = fee46446fc5b654a13ac4fb9bef6d2ae
+2026-12-04 16:04:04.684 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.107
+2026-12-04 16:04:04.684 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 16:04:04.684 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 16:04:04.685 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 16:04:04.696 DEBUG testcase.S5-KAT-14                       - 3: maximizeWindow()
+2026-12-04 16:04:04.736 DEBUG testcase.S5-KAT-14                       - 4: BN.loginAs("wish20@booknest.test", "Wish1234")
+2026-12-04 16:04:07.767 DEBUG testcase.S5-KAT-14                       - 5: BN.openPage("book.html?id=b00000000000000000000001")
+2026-12-04 16:04:08.474 DEBUG testcase.S5-KAT-14                       - 6: click(findTestObject("BookDetails/add-to-wishlist"))
+2026-12-04 16:04:08.782 DEBUG testcase.S5-KAT-14                       - 7: BN.verifyMessage("error", "Book is already in your wishlist")
+2026-12-04 16:04:09.475 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Message is correct: Book is already in your wishlist
+2026-12-04 16:04:09.476 DEBUG testcase.S5-KAT-14                       - 8: closeBrowser()
+2026-12-04 16:04:09.713 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S5/Wishlist/S5-KAT-14
+2026-12-04 16:04:09.715 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 16:04:09.715 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S5/Wishlist/S5-KAT-15
+2026-12-04 16:04:09.756 DEBUG testcase.S5-KAT-15                       - 1: BN.resetData()
+2026-12-04 16:04:09.922 DEBUG testcase.S5-KAT-15                       - 2: openBrowser("")
+2026-12-04 16:04:09.922 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 16:04:09.923 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+2026-12-04 16:04:09.923 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+2026-12-04 16:04:09.923 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+2026-12-04 16:04:09.924 INFO  c.k.k.c.w.d.chrome.ChromeDriverBuilder   - Use user's configured Chrome binary option: D:/Tools/chrome-win64/chrome.exe
+2026-12-04 16:04:09.924 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 16:04:10.859 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = c53cc1c140141335837bdf569855b179
+2026-12-04 16:04:10.859 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.107
+2026-12-04 16:04:10.859 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 16:04:10.859 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 16:04:10.859 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 16:04:10.874 DEBUG testcase.S5-KAT-15                       - 3: maximizeWindow()
+2026-12-04 16:04:10.919 DEBUG testcase.S5-KAT-15                       - 4: BN.loginAs("wish20@booknest.test", "Wish1234")
+2026-12-04 16:04:14.041 DEBUG testcase.S5-KAT-15                       - 5: BN.openPage("wishlist.html")
+2026-12-04 16:04:14.748 DEBUG testcase.S5-KAT-15                       - 6: click(findTestObject("Wishlist/wishlist-item-wishlist-remove", ["id":"b00000000000000000000001"]))
+2026-12-04 16:04:15.047 DEBUG testcase.S5-KAT-15                       - 7: BN.waitForMessage()
+2026-12-04 16:04:15.956 DEBUG testcase.S5-KAT-15                       - 8: BN.openPage("book.html?id=b00000000000000000000021")
+2026-12-04 16:04:16.667 DEBUG testcase.S5-KAT-15                       - 9: click(findTestObject("BookDetails/add-to-wishlist"))
+2026-12-04 16:04:16.975 DEBUG testcase.S5-KAT-15                       - 10: BN.verifyMessage("success", "Added to wishlist (20/20)")
+2026-12-04 16:04:18.512 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Message is correct: Added to wishlist (20/20)
+2026-12-04 16:04:18.513 DEBUG testcase.S5-KAT-15                       - 11: closeBrowser()
+2026-12-04 16:04:18.784 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S5/Wishlist/S5-KAT-15
+2026-12-04 16:04:18.786 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 16:04:18.786 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S5/Wishlist/S5-KAT-16
+2026-12-04 16:04:18.825 DEBUG testcase.S5-KAT-16                       - 1: BN.resetData()
+2026-12-04 16:04:18.988 DEBUG testcase.S5-KAT-16                       - 2: openBrowser("")
+2026-12-04 16:04:18.989 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 16:04:18.989 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+2026-12-04 16:04:18.989 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+2026-12-04 16:04:18.989 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+2026-12-04 16:04:18.990 INFO  c.k.k.c.w.d.chrome.ChromeDriverBuilder   - Use user's configured Chrome binary option: D:/Tools/chrome-win64/chrome.exe
+2026-12-04 16:04:18.991 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 16:04:19.861 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 36f912308a104af4d88a982cd4fe2268
+2026-12-04 16:04:19.861 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.107
+2026-12-04 16:04:19.862 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 16:04:19.862 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 16:04:19.862 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 16:04:19.880 DEBUG testcase.S5-KAT-16                       - 3: maximizeWindow()
+2026-12-04 16:04:19.913 DEBUG testcase.S5-KAT-16                       - 4: BN.loginAs("sara@booknest.test", "Sara1234")
+2026-12-04 16:04:22.280 DEBUG testcase.S5-KAT-16                       - 5: BN.openPage("book.html?id=b00000000000000000000007")
+2026-12-04 16:04:23.196 DEBUG testcase.S5-KAT-16                       - 6: click(findTestObject("BookDetails/add-to-wishlist"))
+2026-12-04 16:04:23.503 DEBUG testcase.S5-KAT-16                       - 7: BN.waitForMessage()
+2026-12-04 16:04:24.306 DEBUG testcase.S5-KAT-16                       - 8: BN.openPage("wishlist.html")
+2026-12-04 16:04:25.006 DEBUG testcase.S5-KAT-16                       - 9: BN.verifyTextContains(findTestObject("Wishlist/wishlist-count"), "3 / 20 books")
+2026-12-04 16:04:25.253 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Text is correct: 3 / 20 books
+2026-12-04 16:04:25.254 DEBUG testcase.S5-KAT-16                       - 10: BN.verifyTextContains(findTestObject("Wishlist/wishlist-items"), "A Brief History of Time")
+2026-12-04 16:04:25.505 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Text is correct: The Pragmatic Programmer\n420.00 EGP\nMove to cart Remove\nSapiens\n260.00 EGP\nMove to cart Remove\nA Brief History of Time\n210.00 EGP\nMove to cart Remove
+2026-12-04 16:04:25.506 DEBUG testcase.S5-KAT-16                       - 11: closeBrowser()
+2026-12-04 16:04:25.743 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S5/Wishlist/S5-KAT-16
+2026-12-04 16:04:25.745 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 16:04:25.745 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S5/Wishlist/S5-KAT-17
+2026-12-04 16:04:25.788 DEBUG testcase.S5-KAT-17                       - 1: BN.resetData()
+2026-12-04 16:04:25.952 DEBUG testcase.S5-KAT-17                       - 2: openBrowser("")
+2026-12-04 16:04:25.953 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 16:04:25.953 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+2026-12-04 16:04:25.954 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+2026-12-04 16:04:25.954 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+2026-12-04 16:04:25.954 INFO  c.k.k.c.w.d.chrome.ChromeDriverBuilder   - Use user's configured Chrome binary option: D:/Tools/chrome-win64/chrome.exe
+2026-12-04 16:04:25.955 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 16:04:26.919 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 0fc604fd76679746222a2d06ba90e091
+2026-12-04 16:04:26.920 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.107
+2026-12-04 16:04:26.920 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 16:04:26.920 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 16:04:26.920 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 16:04:26.941 DEBUG testcase.S5-KAT-17                       - 3: maximizeWindow()
+2026-12-04 16:04:26.981 DEBUG testcase.S5-KAT-17                       - 4: BN.loginAs("sara@booknest.test", "Sara1234")
+2026-12-04 16:04:29.382 DEBUG testcase.S5-KAT-17                       - 5: BN.openPage("wishlist.html")
+2026-12-04 16:04:30.308 DEBUG testcase.S5-KAT-17                       - 6: click(findTestObject("Wishlist/wishlist-item-wishlist-remove", ["id":"b00000000000000000000002"]))
+2026-12-04 16:04:30.617 DEBUG testcase.S5-KAT-17                       - 7: BN.verifyTextContains(findTestObject("Wishlist/wishlist-count"), "1 / 20 books")
+2026-12-04 16:04:31.578 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Text is correct: 1 / 20 books
+2026-12-04 16:04:31.578 DEBUG testcase.S5-KAT-17                       - 8: click(findTestObject("Wishlist/wishlist-item-wishlist-remove", ["id":"b00000000000000000000004"]))
+2026-12-04 16:04:31.909 DEBUG testcase.S5-KAT-17                       - 9: BN.verifyMessage("success", "Removed from wishlist")
+2026-12-04 16:04:32.844 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Message is correct: Removed from wishlist
+2026-12-04 16:04:32.845 DEBUG testcase.S5-KAT-17                       - 10: BN.verifyTextContains(findTestObject("Wishlist/wishlist-empty"), "Your wishlist is empty")
+2026-12-04 16:04:33.083 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Text is correct: Your wishlist is empty
+2026-12-04 16:04:33.083 DEBUG testcase.S5-KAT-17                       - 11: closeBrowser()
+2026-12-04 16:04:33.323 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S5/Wishlist/S5-KAT-17
+2026-12-04 16:04:33.326 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 16:04:33.326 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S5/Wishlist/S5-KAT-18
+2026-12-04 16:04:33.365 DEBUG testcase.S5-KAT-18                       - 1: BN.resetData()
+2026-12-04 16:04:33.529 DEBUG testcase.S5-KAT-18                       - 2: openBrowser("")
+2026-12-04 16:04:33.530 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 16:04:33.530 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+2026-12-04 16:04:33.530 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+2026-12-04 16:04:33.531 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+2026-12-04 16:04:33.531 INFO  c.k.k.c.w.d.chrome.ChromeDriverBuilder   - Use user's configured Chrome binary option: D:/Tools/chrome-win64/chrome.exe
+2026-12-04 16:04:33.531 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 16:04:34.383 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = faccf4f0b714af1c0fc30de6d1c962a8
+2026-12-04 16:04:34.383 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.107
+2026-12-04 16:04:34.383 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 16:04:34.383 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 16:04:34.383 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 16:04:34.397 DEBUG testcase.S5-KAT-18                       - 3: maximizeWindow()
+2026-12-04 16:04:34.442 DEBUG testcase.S5-KAT-18                       - 4: BN.loginAs("sara@booknest.test", "Sara1234")
+2026-12-04 16:04:37.503 DEBUG testcase.S5-KAT-18                       - 5: BN.openPage("book.html?id=b00000000000000000000002")
+2026-12-04 16:04:38.209 DEBUG testcase.S5-KAT-18                       - 6: setText(findTestObject("BookDetails/cart-qty"), "1")
+2026-12-04 16:04:38.803 DEBUG testcase.S5-KAT-18                       - 7: click(findTestObject("BookDetails/add-to-cart"))
+2026-12-04 16:04:39.101 DEBUG testcase.S5-KAT-18                       - 8: BN.waitForMessage()
+2026-12-04 16:04:40.138 DEBUG testcase.S5-KAT-18                       - 9: BN.openPage("wishlist.html")
+2026-12-04 16:04:40.850 DEBUG testcase.S5-KAT-18                       - 10: click(findTestObject("Wishlist/wishlist-item-wishlist-move", ["id":"b00000000000000000000002"]))
+2026-12-04 16:04:41.150 DEBUG testcase.S5-KAT-18                       - 11: BN.verifyMessage("success", "Moved to cart")
+2026-12-04 16:04:42.909 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Message is correct: Moved to cart
+2026-12-04 16:04:42.910 DEBUG testcase.S5-KAT-18                       - 12: BN.verifyTextContains(findTestObject("Common/nav-cart-count"), "4")
+2026-12-04 16:04:43.148 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Text is correct: 4
+2026-12-04 16:04:43.148 DEBUG testcase.S5-KAT-18                       - 13: closeBrowser()
+2026-12-04 16:04:43.405 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S5/Wishlist/S5-KAT-18
+2026-12-04 16:04:43.407 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 16:04:43.407 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S5/Wishlist/S5-KAT-19
+2026-12-04 16:04:43.441 DEBUG testcase.S5-KAT-19                       - 1: BN.resetData()
+2026-12-04 16:04:43.602 DEBUG testcase.S5-KAT-19                       - 2: openBrowser("")
+2026-12-04 16:04:43.603 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 16:04:43.603 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+2026-12-04 16:04:43.603 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+2026-12-04 16:04:43.603 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+2026-12-04 16:04:43.604 INFO  c.k.k.c.w.d.chrome.ChromeDriverBuilder   - Use user's configured Chrome binary option: D:/Tools/chrome-win64/chrome.exe
+2026-12-04 16:04:43.604 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 16:04:44.472 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = a3cc66c953db73336766568ef26a78a4
+2026-12-04 16:04:44.472 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.107
+2026-12-04 16:04:44.472 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 16:04:44.472 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 16:04:44.472 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 16:04:44.483 DEBUG testcase.S5-KAT-19                       - 3: maximizeWindow()
+2026-12-04 16:04:44.531 DEBUG testcase.S5-KAT-19                       - 4: navigateToUrl(BN.url("wishlist.html"))
+2026-12-04 16:04:44.724 DEBUG testcase.S5-KAT-19                       - 5: BN.verifyUrlContains("login.html")
+2026-12-04 16:04:44.760 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Page is correct: http://localhost:3000/login.html?next=wishlist.html
+2026-12-04 16:04:44.761 DEBUG testcase.S5-KAT-19                       - 6: BN.verifyMessage("error", "Please log in first")
+2026-12-04 16:04:45.490 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Message is correct: Please log in first
+2026-12-04 16:04:45.491 DEBUG testcase.S5-KAT-19                       - 7: closeBrowser()
+2026-12-04 16:04:45.756 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S5/Wishlist/S5-KAT-19
+2026-12-04 16:04:45.759 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 16:04:45.759 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/S5/Wishlist/S5-KAT-20
+2026-12-04 16:04:45.819 DEBUG testcase.S5-KAT-20                       - 1: BN.resetData()
+2026-12-04 16:04:45.981 DEBUG testcase.S5-KAT-20                       - 2: openBrowser("")
+2026-12-04 16:04:45.982 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 16:04:45.983 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+2026-12-04 16:04:45.983 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+2026-12-04 16:04:45.983 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+2026-12-04 16:04:45.984 INFO  c.k.k.c.w.d.chrome.ChromeDriverBuilder   - Use user's configured Chrome binary option: D:/Tools/chrome-win64/chrome.exe
+2026-12-04 16:04:45.984 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 16:04:46.819 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 7967f645e75608bbd90cb8faf7fa42f1
+2026-12-04 16:04:46.821 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.107
+2026-12-04 16:04:46.821 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 16:04:46.821 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 16:04:46.821 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 16:04:46.835 DEBUG testcase.S5-KAT-20                       - 3: maximizeWindow()
+2026-12-04 16:04:46.866 DEBUG testcase.S5-KAT-20                       - 4: BN.loginAs("sara@booknest.test", "Sara1234")
+2026-12-04 16:04:49.269 DEBUG testcase.S5-KAT-20                       - 5: BN.openPage("wishlist.html")
+2026-12-04 16:04:50.209 DEBUG testcase.S5-KAT-20                       - 6: click(findTestObject("Wishlist/wishlist-item-wishlist-title", ["id":"b00000000000000000000004"]))
+2026-12-04 16:04:50.556 DEBUG testcase.S5-KAT-20                       - 7: BN.verifyUrlContains("book.html")
+2026-12-04 16:04:50.569 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Page is correct: http://localhost:3000/book.html?id=b00000000000000000000004
+2026-12-04 16:04:50.570 DEBUG testcase.S5-KAT-20                       - 8: BN.verifyTextContains(findTestObject("BookDetails/book-title"), "Sapiens")
+2026-12-04 16:04:51.245 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ Text is correct: Sapiens
+2026-12-04 16:04:51.245 DEBUG testcase.S5-KAT-20                       - 9: closeBrowser()
+2026-12-04 16:04:51.496 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/S5/Wishlist/S5-KAT-20
+2026-12-04 16:04:51.522 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2026-12-04 16:04:51.523 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/S5 - All cases
+2026-12-04 16:04:51.523 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

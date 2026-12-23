@@ -1,0 +1,1528 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="S3 - All cases" time="149.36" tests="20" passed="20" failures="0" errors="0" incompleted="0" skipped="0">
+   <testsuite name="S3 - All cases" tests="20" passed="20" failures="0" errors="0" incompleted="0" skipped="0" time="149.36" timestamp="2026-12-04T13:55:02.180Z" hostname="Khaled - DESKTOP-61MCMK3" id="Test Suites/S3 - All cases" status="PASSED">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="D:\\UserFolders\\Documents\\BookNest_Katalon\\Reports\\20261204_155458\\S3 - All cases\\20261204_155458"/>
+         <property name="logFiles" value="D:\\UserFolders\\Documents\\BookNest_Katalon\\Reports\\20261204_155458\\S3 - All cases\\20261204_155458\\console0.log, D:\\UserFolders\\Documents\\BookNest_Katalon\\Reports\\20261204_155458\\S3 - All cases\\20261204_155458\\execution0.log"/>
+         <property name="attachments" value=""/>
+         <property name="executionBindingVariables" value="[]"/>
+         <property name="hostName" value="Khaled - DESKTOP-61MCMK3"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="11.7.0"/>
+         <property name="browser" value="Chrome 158.0.8127.107"/>
+         <property name="userFullName" value="Eslam Mohamed Mahmoud Abdelghany Mohamed"/>
+         <property name="hostAddress" value="10.138.204.25"/>
+         <property name="sessionId" value="72ca41294131ce72082ab7fbb60f1722"/>
+         <property name="projectName" value="BookNest_Katalon"/>
+         <property name="seleniumVersion" value="4.46.0"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 11"/>
+      </properties>
+      <testcase name="Test Cases/S3/Search books/S3-KAT-01" time="6.601" classname="Test Cases/S3/Search books/S3-KAT-01" status="PASSED" tag="S3, Search books, BVA">
+         <system-out><![CDATA[04-12-2026T15:55:02 - [TEST_CASE][PASSED] - Test Cases/S3/Search books/S3-KAT-01: Test Cases/S3/Search books/S3-KAT-01
+
+04-12-2026T15:55:02 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T15:55:02 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T15:55:03 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T15:55:03 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T15:55:03 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T15:55:03 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T15:55:03 - [MESSAGE][WARNING] - The "Wait for network requests to finish" option is deprecated and can slow down execution. Smart Wait already waits for the target element to be ready.
+
+04-12-2026T15:55:03 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T15:55:05 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T15:55:05 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T15:55:05 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T15:55:05 - [TEST_STEP][PASSED] - BN.openPage("index.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:55:05 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/index.html' successfully
+
+04-12-2026T15:55:05 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:55:05 - [TEST_STEP][PASSED] - setText(findTestObject("Search/search-text"), "Cod"): Text 'Cod' is set on object 'Object Repository/Search/search-text'
+
+04-12-2026T15:55:06 - [MESSAGE][PASSED] - Text 'Cod' is set on object 'Object Repository/Search/search-text'
+
+04-12-2026T15:55:06 - [TEST_STEP][PASSED] - setText(findTestObject("Search/search-min"), ""): Text '' is set on object 'Object Repository/Search/search-min'
+
+04-12-2026T15:55:07 - [MESSAGE][PASSED] - Text '' is set on object 'Object Repository/Search/search-min'
+
+04-12-2026T15:55:07 - [TEST_STEP][PASSED] - setText(findTestObject("Search/search-max"), ""): Text '' is set on object 'Object Repository/Search/search-max'
+
+04-12-2026T15:55:07 - [MESSAGE][PASSED] - Text '' is set on object 'Object Repository/Search/search-max'
+
+04-12-2026T15:55:07 - [TEST_STEP][PASSED] - click(findTestObject("Search/search-submit")): Object: 'Object Repository/Search/search-submit' is clicked on
+
+04-12-2026T15:55:08 - [MESSAGE][PASSED] - Object: 'Object Repository/Search/search-submit' is clicked on
+
+04-12-2026T15:55:08 - [TEST_STEP][PASSED] - BN.verifyTextContains(findTestObject("Search/result-count"), "2 books found"): Text is correct: 2 books found
+
+04-12-2026T15:55:08 - [MESSAGE][PASSED] - Text of object 'Object Repository/Search/result-count' is: '2 books found'
+
+04-12-2026T15:55:08 - [MESSAGE][PASSED] - Text is correct: 2 books found
+
+04-12-2026T15:55:08 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T15:55:08 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S3/Search books/S3-KAT-02" time="4.796" classname="Test Cases/S3/Search books/S3-KAT-02" status="PASSED" tag="S3, Search books, BVA">
+         <system-out><![CDATA[04-12-2026T15:55:08 - [TEST_CASE][PASSED] - Test Cases/S3/Search books/S3-KAT-02: Test Cases/S3/Search books/S3-KAT-02
+
+04-12-2026T15:55:08 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T15:55:09 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T15:55:09 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T15:55:09 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T15:55:09 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T15:55:09 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T15:55:09 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T15:55:10 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T15:55:10 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T15:55:10 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T15:55:10 - [TEST_STEP][PASSED] - BN.openPage("index.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:55:10 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/index.html' successfully
+
+04-12-2026T15:55:10 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:55:10 - [TEST_STEP][PASSED] - setText(findTestObject("Search/search-text"), "z" * 49): Text 'zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz' is set on object 'Object Repository/Search/search-text'
+
+04-12-2026T15:55:11 - [MESSAGE][PASSED] - Text 'zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz' is set on object 'Object Repository/Search/search-text'
+
+04-12-2026T15:55:11 - [TEST_STEP][PASSED] - setText(findTestObject("Search/search-min"), ""): Text '' is set on object 'Object Repository/Search/search-min'
+
+04-12-2026T15:55:12 - [MESSAGE][PASSED] - Text '' is set on object 'Object Repository/Search/search-min'
+
+04-12-2026T15:55:12 - [TEST_STEP][PASSED] - setText(findTestObject("Search/search-max"), ""): Text '' is set on object 'Object Repository/Search/search-max'
+
+04-12-2026T15:55:12 - [MESSAGE][PASSED] - Text '' is set on object 'Object Repository/Search/search-max'
+
+04-12-2026T15:55:12 - [TEST_STEP][PASSED] - click(findTestObject("Search/search-submit")): Object: 'Object Repository/Search/search-submit' is clicked on
+
+04-12-2026T15:55:12 - [MESSAGE][PASSED] - Object: 'Object Repository/Search/search-submit' is clicked on
+
+04-12-2026T15:55:12 - [TEST_STEP][PASSED] - BN.verifyTextContains(findTestObject("Search/result-count"), "No books found"): Text is correct: No books found
+
+04-12-2026T15:55:13 - [MESSAGE][PASSED] - Text of object 'Object Repository/Search/result-count' is: 'No books found'
+
+04-12-2026T15:55:13 - [MESSAGE][PASSED] - Text is correct: No books found
+
+04-12-2026T15:55:13 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T15:55:13 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S3/Search books/S3-KAT-03" time="5.386" classname="Test Cases/S3/Search books/S3-KAT-03" status="PASSED" tag="S3, Search books, EP">
+         <system-out><![CDATA[04-12-2026T15:55:13 - [TEST_CASE][PASSED] - Test Cases/S3/Search books/S3-KAT-03: Test Cases/S3/Search books/S3-KAT-03
+
+04-12-2026T15:55:13 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T15:55:13 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T15:55:13 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T15:55:13 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T15:55:13 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T15:55:13 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T15:55:13 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T15:55:14 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T15:55:14 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T15:55:14 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T15:55:14 - [TEST_STEP][PASSED] - BN.openPage("index.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:55:15 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/index.html' successfully
+
+04-12-2026T15:55:15 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:55:15 - [TEST_STEP][PASSED] - setText(findTestObject("Search/search-text"), ""): Text '' is set on object 'Object Repository/Search/search-text'
+
+04-12-2026T15:55:16 - [MESSAGE][PASSED] - Text '' is set on object 'Object Repository/Search/search-text'
+
+04-12-2026T15:55:16 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Search/search-category"), "Science", false): All options with value 'Science' are selected in object 'Object Repository/Search/search-category' 
+
+04-12-2026T15:55:16 - [MESSAGE][PASSED] - All options with value 'Science' are selected in object 'Object Repository/Search/search-category' 
+
+04-12-2026T15:55:16 - [TEST_STEP][PASSED] - setText(findTestObject("Search/search-min"), ""): Text '' is set on object 'Object Repository/Search/search-min'
+
+04-12-2026T15:55:17 - [MESSAGE][PASSED] - Text '' is set on object 'Object Repository/Search/search-min'
+
+04-12-2026T15:55:17 - [TEST_STEP][PASSED] - setText(findTestObject("Search/search-max"), ""): Text '' is set on object 'Object Repository/Search/search-max'
+
+04-12-2026T15:55:17 - [MESSAGE][PASSED] - Text '' is set on object 'Object Repository/Search/search-max'
+
+04-12-2026T15:55:17 - [TEST_STEP][PASSED] - click(findTestObject("Search/search-submit")): Object: 'Object Repository/Search/search-submit' is clicked on
+
+04-12-2026T15:55:18 - [MESSAGE][PASSED] - Object: 'Object Repository/Search/search-submit' is clicked on
+
+04-12-2026T15:55:18 - [TEST_STEP][PASSED] - BN.verifyTextContains(findTestObject("Search/result-count"), "3 books found"): Text is correct: 3 books found
+
+04-12-2026T15:55:18 - [MESSAGE][PASSED] - Text of object 'Object Repository/Search/result-count' is: '3 books found'
+
+04-12-2026T15:55:18 - [MESSAGE][PASSED] - Text is correct: 3 books found
+
+04-12-2026T15:55:18 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T15:55:19 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S3/Search books/S3-KAT-04" time="5.173" classname="Test Cases/S3/Search books/S3-KAT-04" status="PASSED" tag="S3, Search books, EP">
+         <system-out><![CDATA[04-12-2026T15:55:19 - [TEST_CASE][PASSED] - Test Cases/S3/Search books/S3-KAT-04: Test Cases/S3/Search books/S3-KAT-04
+
+04-12-2026T15:55:19 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T15:55:19 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T15:55:19 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T15:55:19 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T15:55:19 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T15:55:19 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T15:55:19 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T15:55:20 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T15:55:20 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T15:55:20 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T15:55:20 - [TEST_STEP][PASSED] - BN.openPage("index.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:55:20 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/index.html' successfully
+
+04-12-2026T15:55:20 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:55:20 - [TEST_STEP][PASSED] - setText(findTestObject("Search/search-text"), "code"): Text 'code' is set on object 'Object Repository/Search/search-text'
+
+04-12-2026T15:55:21 - [MESSAGE][PASSED] - Text 'code' is set on object 'Object Repository/Search/search-text'
+
+04-12-2026T15:55:21 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Search/search-category"), "Programming", false): All options with value 'Programming' are selected in object 'Object Repository/Search/search-category' 
+
+04-12-2026T15:55:22 - [MESSAGE][PASSED] - All options with value 'Programming' are selected in object 'Object Repository/Search/search-category' 
+
+04-12-2026T15:55:22 - [TEST_STEP][PASSED] - setText(findTestObject("Search/search-min"), ""): Text '' is set on object 'Object Repository/Search/search-min'
+
+04-12-2026T15:55:22 - [MESSAGE][PASSED] - Text '' is set on object 'Object Repository/Search/search-min'
+
+04-12-2026T15:55:22 - [TEST_STEP][PASSED] - setText(findTestObject("Search/search-max"), ""): Text '' is set on object 'Object Repository/Search/search-max'
+
+04-12-2026T15:55:23 - [MESSAGE][PASSED] - Text '' is set on object 'Object Repository/Search/search-max'
+
+04-12-2026T15:55:23 - [TEST_STEP][PASSED] - click(findTestObject("Search/search-submit")): Object: 'Object Repository/Search/search-submit' is clicked on
+
+04-12-2026T15:55:23 - [MESSAGE][PASSED] - Object: 'Object Repository/Search/search-submit' is clicked on
+
+04-12-2026T15:55:23 - [TEST_STEP][PASSED] - BN.verifyTextContains(findTestObject("Search/result-count"), "2 books found"): Text is correct: 2 books found
+
+04-12-2026T15:55:24 - [MESSAGE][PASSED] - Text of object 'Object Repository/Search/result-count' is: '2 books found'
+
+04-12-2026T15:55:24 - [MESSAGE][PASSED] - Text is correct: 2 books found
+
+04-12-2026T15:55:24 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T15:55:24 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S3/Search books/S3-KAT-05" time="4.791" classname="Test Cases/S3/Search books/S3-KAT-05" status="PASSED" tag="S3, Search books, BVA">
+         <system-out><![CDATA[04-12-2026T15:55:24 - [TEST_CASE][PASSED] - Test Cases/S3/Search books/S3-KAT-05: Test Cases/S3/Search books/S3-KAT-05
+
+04-12-2026T15:55:24 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T15:55:24 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T15:55:24 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T15:55:24 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T15:55:24 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T15:55:24 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T15:55:24 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T15:55:25 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T15:55:25 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T15:55:25 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T15:55:25 - [TEST_STEP][PASSED] - BN.openPage("index.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:55:25 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/index.html' successfully
+
+04-12-2026T15:55:26 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:55:26 - [TEST_STEP][PASSED] - setText(findTestObject("Search/search-text"), ""): Text '' is set on object 'Object Repository/Search/search-text'
+
+04-12-2026T15:55:26 - [MESSAGE][PASSED] - Text '' is set on object 'Object Repository/Search/search-text'
+
+04-12-2026T15:55:26 - [TEST_STEP][PASSED] - setText(findTestObject("Search/search-min"), "0"): Text '0' is set on object 'Object Repository/Search/search-min'
+
+04-12-2026T15:55:27 - [MESSAGE][PASSED] - Text '0' is set on object 'Object Repository/Search/search-min'
+
+04-12-2026T15:55:27 - [TEST_STEP][PASSED] - setText(findTestObject("Search/search-max"), ""): Text '' is set on object 'Object Repository/Search/search-max'
+
+04-12-2026T15:55:27 - [MESSAGE][PASSED] - Text '' is set on object 'Object Repository/Search/search-max'
+
+04-12-2026T15:55:27 - [TEST_STEP][PASSED] - click(findTestObject("Search/search-submit")): Object: 'Object Repository/Search/search-submit' is clicked on
+
+04-12-2026T15:55:28 - [MESSAGE][PASSED] - Object: 'Object Repository/Search/search-submit' is clicked on
+
+04-12-2026T15:55:28 - [TEST_STEP][PASSED] - BN.verifyTextContains(findTestObject("Search/result-count"), "24 books found"): Text is correct: 24 books found
+
+04-12-2026T15:55:28 - [MESSAGE][PASSED] - Text of object 'Object Repository/Search/result-count' is: '24 books found'
+
+04-12-2026T15:55:28 - [MESSAGE][PASSED] - Text is correct: 24 books found
+
+04-12-2026T15:55:28 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T15:55:29 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S3/Search books/S3-KAT-06" time="4.74" classname="Test Cases/S3/Search books/S3-KAT-06" status="PASSED" tag="S3, Search books, BVA">
+         <system-out><![CDATA[04-12-2026T15:55:29 - [TEST_CASE][PASSED] - Test Cases/S3/Search books/S3-KAT-06: Test Cases/S3/Search books/S3-KAT-06
+
+04-12-2026T15:55:29 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T15:55:29 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T15:55:29 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T15:55:29 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T15:55:29 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T15:55:29 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T15:55:29 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T15:55:30 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T15:55:30 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T15:55:30 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T15:55:30 - [TEST_STEP][PASSED] - BN.openPage("index.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:55:30 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/index.html' successfully
+
+04-12-2026T15:55:30 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:55:30 - [TEST_STEP][PASSED] - setText(findTestObject("Search/search-text"), ""): Text '' is set on object 'Object Repository/Search/search-text'
+
+04-12-2026T15:55:31 - [MESSAGE][PASSED] - Text '' is set on object 'Object Repository/Search/search-text'
+
+04-12-2026T15:55:31 - [TEST_STEP][PASSED] - setText(findTestObject("Search/search-min"), "1000"): Text '1000' is set on object 'Object Repository/Search/search-min'
+
+04-12-2026T15:55:32 - [MESSAGE][PASSED] - Text '1000' is set on object 'Object Repository/Search/search-min'
+
+04-12-2026T15:55:32 - [TEST_STEP][PASSED] - setText(findTestObject("Search/search-max"), ""): Text '' is set on object 'Object Repository/Search/search-max'
+
+04-12-2026T15:55:32 - [MESSAGE][PASSED] - Text '' is set on object 'Object Repository/Search/search-max'
+
+04-12-2026T15:55:32 - [TEST_STEP][PASSED] - click(findTestObject("Search/search-submit")): Object: 'Object Repository/Search/search-submit' is clicked on
+
+04-12-2026T15:55:32 - [MESSAGE][PASSED] - Object: 'Object Repository/Search/search-submit' is clicked on
+
+04-12-2026T15:55:32 - [TEST_STEP][PASSED] - BN.verifyTextContains(findTestObject("Search/result-count"), "1 book found"): Text is correct: 1 book found
+
+04-12-2026T15:55:33 - [MESSAGE][PASSED] - Text of object 'Object Repository/Search/result-count' is: '1 book found'
+
+04-12-2026T15:55:33 - [MESSAGE][PASSED] - Text is correct: 1 book found
+
+04-12-2026T15:55:33 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T15:55:33 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S3/Search books/S3-KAT-07" time="4.697" classname="Test Cases/S3/Search books/S3-KAT-07" status="PASSED" tag="S3, Search books, BVA">
+         <system-out><![CDATA[04-12-2026T15:55:33 - [TEST_CASE][PASSED] - Test Cases/S3/Search books/S3-KAT-07: Test Cases/S3/Search books/S3-KAT-07
+
+04-12-2026T15:55:33 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T15:55:34 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T15:55:34 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T15:55:34 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T15:55:34 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T15:55:34 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T15:55:34 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T15:55:34 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T15:55:34 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T15:55:34 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T15:55:34 - [TEST_STEP][PASSED] - BN.openPage("index.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:55:35 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/index.html' successfully
+
+04-12-2026T15:55:35 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:55:35 - [TEST_STEP][PASSED] - setText(findTestObject("Search/search-text"), ""): Text '' is set on object 'Object Repository/Search/search-text'
+
+04-12-2026T15:55:36 - [MESSAGE][PASSED] - Text '' is set on object 'Object Repository/Search/search-text'
+
+04-12-2026T15:55:36 - [TEST_STEP][PASSED] - setText(findTestObject("Search/search-min"), "499"): Text '499' is set on object 'Object Repository/Search/search-min'
+
+04-12-2026T15:55:36 - [MESSAGE][PASSED] - Text '499' is set on object 'Object Repository/Search/search-min'
+
+04-12-2026T15:55:36 - [TEST_STEP][PASSED] - setText(findTestObject("Search/search-max"), "501"): Text '501' is set on object 'Object Repository/Search/search-max'
+
+04-12-2026T15:55:37 - [MESSAGE][PASSED] - Text '501' is set on object 'Object Repository/Search/search-max'
+
+04-12-2026T15:55:37 - [TEST_STEP][PASSED] - click(findTestObject("Search/search-submit")): Object: 'Object Repository/Search/search-submit' is clicked on
+
+04-12-2026T15:55:37 - [MESSAGE][PASSED] - Object: 'Object Repository/Search/search-submit' is clicked on
+
+04-12-2026T15:55:37 - [TEST_STEP][PASSED] - BN.verifyTextContains(findTestObject("Search/result-count"), "3 books found"): Text is correct: 3 books found
+
+04-12-2026T15:55:38 - [MESSAGE][PASSED] - Text of object 'Object Repository/Search/result-count' is: '3 books found'
+
+04-12-2026T15:55:38 - [MESSAGE][PASSED] - Text is correct: 3 books found
+
+04-12-2026T15:55:38 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T15:55:38 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S3/Search books/S3-KAT-08" time="4.904" classname="Test Cases/S3/Search books/S3-KAT-08" status="PASSED" tag="S3, Search books, EP">
+         <system-out><![CDATA[04-12-2026T15:55:38 - [TEST_CASE][PASSED] - Test Cases/S3/Search books/S3-KAT-08: Test Cases/S3/Search books/S3-KAT-08
+
+04-12-2026T15:55:38 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T15:55:38 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T15:55:38 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T15:55:38 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T15:55:38 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T15:55:38 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T15:55:38 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T15:55:39 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T15:55:39 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T15:55:39 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T15:55:39 - [TEST_STEP][PASSED] - BN.openPage("index.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:55:39 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/index.html' successfully
+
+04-12-2026T15:55:40 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:55:40 - [TEST_STEP][PASSED] - setText(findTestObject("Search/search-text"), ""): Text '' is set on object 'Object Repository/Search/search-text'
+
+04-12-2026T15:55:40 - [MESSAGE][PASSED] - Text '' is set on object 'Object Repository/Search/search-text'
+
+04-12-2026T15:55:40 - [TEST_STEP][PASSED] - setText(findTestObject("Search/search-min"), "abc"): Text 'abc' is set on object 'Object Repository/Search/search-min'
+
+04-12-2026T15:55:41 - [MESSAGE][PASSED] - Text 'abc' is set on object 'Object Repository/Search/search-min'
+
+04-12-2026T15:55:41 - [TEST_STEP][PASSED] - setText(findTestObject("Search/search-max"), ""): Text '' is set on object 'Object Repository/Search/search-max'
+
+04-12-2026T15:55:42 - [MESSAGE][PASSED] - Text '' is set on object 'Object Repository/Search/search-max'
+
+04-12-2026T15:55:42 - [TEST_STEP][PASSED] - click(findTestObject("Search/search-submit")): Object: 'Object Repository/Search/search-submit' is clicked on
+
+04-12-2026T15:55:42 - [MESSAGE][PASSED] - Object: 'Object Repository/Search/search-submit' is clicked on
+
+04-12-2026T15:55:42 - [TEST_STEP][PASSED] - BN.verifyMessage("error", "Minimum price must be a number between 0 and 1000"): Message is correct: Minimum price must be a number between 0 and 1000
+
+04-12-2026T15:55:42 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'error'
+
+04-12-2026T15:55:43 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Minimum price must be a number between 0 and 1000'
+
+04-12-2026T15:55:43 - [MESSAGE][PASSED] - Message is correct: Minimum price must be a number between 0 and 1000
+
+04-12-2026T15:55:43 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T15:55:43 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S3/Search books/S3-KAT-09" time="5.999" classname="Test Cases/S3/Search books/S3-KAT-09" status="PASSED" tag="S3, Search books, EP">
+         <system-out><![CDATA[04-12-2026T15:55:43 - [TEST_CASE][PASSED] - Test Cases/S3/Search books/S3-KAT-09: Test Cases/S3/Search books/S3-KAT-09
+
+04-12-2026T15:55:43 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T15:55:43 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T15:55:43 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T15:55:43 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T15:55:43 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T15:55:43 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T15:55:43 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T15:55:44 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T15:55:44 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T15:55:44 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T15:55:44 - [TEST_STEP][PASSED] - BN.openPage("index.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:55:44 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/index.html' successfully
+
+04-12-2026T15:55:45 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:55:45 - [TEST_STEP][PASSED] - setText(findTestObject("Search/search-text"), "Hobbit"): Text 'Hobbit' is set on object 'Object Repository/Search/search-text'
+
+04-12-2026T15:55:45 - [MESSAGE][PASSED] - Text 'Hobbit' is set on object 'Object Repository/Search/search-text'
+
+04-12-2026T15:55:45 - [TEST_STEP][PASSED] - setText(findTestObject("Search/search-min"), ""): Text '' is set on object 'Object Repository/Search/search-min'
+
+04-12-2026T15:55:46 - [MESSAGE][PASSED] - Text '' is set on object 'Object Repository/Search/search-min'
+
+04-12-2026T15:55:46 - [TEST_STEP][PASSED] - setText(findTestObject("Search/search-max"), ""): Text '' is set on object 'Object Repository/Search/search-max'
+
+04-12-2026T15:55:47 - [MESSAGE][PASSED] - Text '' is set on object 'Object Repository/Search/search-max'
+
+04-12-2026T15:55:47 - [TEST_STEP][PASSED] - click(findTestObject("Search/search-submit")): Object: 'Object Repository/Search/search-submit' is clicked on
+
+04-12-2026T15:55:47 - [MESSAGE][PASSED] - Object: 'Object Repository/Search/search-submit' is clicked on
+
+04-12-2026T15:55:47 - [TEST_STEP][PASSED] - BN.verifyTextContains(findTestObject("Search/result-count"), "1 book found"): Text is correct: 1 book found
+
+04-12-2026T15:55:48 - [MESSAGE][PASSED] - Text of object 'Object Repository/Search/result-count' is: '1 book found'
+
+04-12-2026T15:55:48 - [MESSAGE][PASSED] - Text is correct: 1 book found
+
+04-12-2026T15:55:48 - [TEST_STEP][PASSED] - click(findTestObject("Search/first_result_title")): Object: 'Object Repository/Search/first_result_title' is clicked on
+
+04-12-2026T15:55:48 - [MESSAGE][PASSED] - Object: 'Object Repository/Search/first_result_title' is clicked on
+
+04-12-2026T15:55:48 - [TEST_STEP][PASSED] - BN.verifyUrlContains("book.html"): Page is correct: http://localhost:3000/book.html?id=b00000000000000000000015
+
+04-12-2026T15:55:48 - [MESSAGE][PASSED] - Current window's url is: 'http://localhost:3000/book.html?id=b00000000000000000000015'
+
+04-12-2026T15:55:48 - [MESSAGE][PASSED] - Current window's url is: 'http://localhost:3000/book.html?id=b00000000000000000000015'
+
+04-12-2026T15:55:48 - [MESSAGE][PASSED] - Page is correct: http://localhost:3000/book.html?id=b00000000000000000000015
+
+04-12-2026T15:55:48 - [TEST_STEP][PASSED] - BN.verifyTextContains(findTestObject("BookDetails/book-title"), "The Hobbit"): Text is correct: The Hobbit
+
+04-12-2026T15:55:48 - [MESSAGE][PASSED] - Text of object 'Object Repository/BookDetails/book-title' is: 'The Hobbit'
+
+04-12-2026T15:55:48 - [MESSAGE][PASSED] - Text is correct: The Hobbit
+
+04-12-2026T15:55:48 - [TEST_STEP][PASSED] - BN.verifyTextContains(findTestObject("BookDetails/book-author"), "J.R.R. Tolkien"): Text is correct: J.R.R. Tolkien
+
+04-12-2026T15:55:49 - [MESSAGE][PASSED] - Text of object 'Object Repository/BookDetails/book-author' is: 'J.R.R. Tolkien'
+
+04-12-2026T15:55:49 - [MESSAGE][PASSED] - Text is correct: J.R.R. Tolkien
+
+04-12-2026T15:55:49 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T15:55:49 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S3/Search books/S3-KAT-10" time="4.759" classname="Test Cases/S3/Search books/S3-KAT-10" status="PASSED" tag="S3, Search books, EP">
+         <system-out><![CDATA[04-12-2026T15:55:49 - [TEST_CASE][PASSED] - Test Cases/S3/Search books/S3-KAT-10: Test Cases/S3/Search books/S3-KAT-10
+
+04-12-2026T15:55:49 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T15:55:49 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T15:55:49 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T15:55:49 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T15:55:49 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T15:55:49 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T15:55:49 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T15:55:50 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T15:55:50 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T15:55:50 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T15:55:50 - [TEST_STEP][PASSED] - BN.openPage("index.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:55:50 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/index.html' successfully
+
+04-12-2026T15:55:51 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:55:51 - [TEST_STEP][PASSED] - setText(findTestObject("Search/search-text"), "C++"): Text 'C++' is set on object 'Object Repository/Search/search-text'
+
+04-12-2026T15:55:51 - [MESSAGE][PASSED] - Text 'C++' is set on object 'Object Repository/Search/search-text'
+
+04-12-2026T15:55:51 - [TEST_STEP][PASSED] - setText(findTestObject("Search/search-min"), ""): Text '' is set on object 'Object Repository/Search/search-min'
+
+04-12-2026T15:55:52 - [MESSAGE][PASSED] - Text '' is set on object 'Object Repository/Search/search-min'
+
+04-12-2026T15:55:52 - [TEST_STEP][PASSED] - setText(findTestObject("Search/search-max"), ""): Text '' is set on object 'Object Repository/Search/search-max'
+
+04-12-2026T15:55:53 - [MESSAGE][PASSED] - Text '' is set on object 'Object Repository/Search/search-max'
+
+04-12-2026T15:55:53 - [TEST_STEP][PASSED] - click(findTestObject("Search/search-submit")): Object: 'Object Repository/Search/search-submit' is clicked on
+
+04-12-2026T15:55:53 - [MESSAGE][PASSED] - Object: 'Object Repository/Search/search-submit' is clicked on
+
+04-12-2026T15:55:53 - [TEST_STEP][PASSED] - BN.verifyTextContains(findTestObject("Search/result-count"), "No books found"): Text is correct: No books found
+
+04-12-2026T15:55:53 - [MESSAGE][PASSED] - Text of object 'Object Repository/Search/result-count' is: 'No books found'
+
+04-12-2026T15:55:53 - [MESSAGE][PASSED] - Text is correct: No books found
+
+04-12-2026T15:55:53 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T15:55:54 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S3/Book management/S3-KAT-11" time="10.271" classname="Test Cases/S3/Book management/S3-KAT-11" status="PASSED" tag="S3, Book management (admin), BVA">
+         <system-out><![CDATA[04-12-2026T15:55:54 - [TEST_CASE][PASSED] - Test Cases/S3/Book management/S3-KAT-11: Test Cases/S3/Book management/S3-KAT-11
+
+04-12-2026T15:55:54 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T15:55:54 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T15:55:54 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T15:55:54 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T15:55:54 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T15:55:54 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T15:55:54 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T15:55:55 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T15:55:55 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T15:55:55 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T15:55:55 - [TEST_STEP][PASSED] - BN.loginAs("admin@booknest.test", "Admin1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:55:55 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T15:55:55 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:55:56 - [MESSAGE][PASSED] - Text 'admin@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T15:55:57 - [MESSAGE][PASSED] - Text 'Admin1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T15:55:57 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T15:55:57 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:55:57 - [TEST_STEP][PASSED] - BN.openPage("admin.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:55:57 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/admin.html' successfully
+
+04-12-2026T15:55:58 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:55:58 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-title"), "Domain-Driven Design"): Text 'Domain-Driven Design' is set on object 'Object Repository/Admin/admin-title'
+
+04-12-2026T15:55:59 - [MESSAGE][PASSED] - Text 'Domain-Driven Design' is set on object 'Object Repository/Admin/admin-title'
+
+04-12-2026T15:55:59 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-author"), "Eric Evans"): Text 'Eric Evans' is set on object 'Object Repository/Admin/admin-author'
+
+04-12-2026T15:55:59 - [MESSAGE][PASSED] - Text 'Eric Evans' is set on object 'Object Repository/Admin/admin-author'
+
+04-12-2026T15:55:59 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Admin/admin-category"), "Programming", false): All options with value 'Programming' are selected in object 'Object Repository/Admin/admin-category' 
+
+04-12-2026T15:56:00 - [MESSAGE][PASSED] - All options with value 'Programming' are selected in object 'Object Repository/Admin/admin-category' 
+
+04-12-2026T15:56:00 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-price"), "480"): Text '480' is set on object 'Object Repository/Admin/admin-price'
+
+04-12-2026T15:56:00 - [MESSAGE][PASSED] - Text '480' is set on object 'Object Repository/Admin/admin-price'
+
+04-12-2026T15:56:00 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-stock"), "0"): Text '0' is set on object 'Object Repository/Admin/admin-stock'
+
+04-12-2026T15:56:01 - [MESSAGE][PASSED] - Text '0' is set on object 'Object Repository/Admin/admin-stock'
+
+04-12-2026T15:56:01 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-description"), ""): Text '' is set on object 'Object Repository/Admin/admin-description'
+
+04-12-2026T15:56:02 - [MESSAGE][PASSED] - Text '' is set on object 'Object Repository/Admin/admin-description'
+
+04-12-2026T15:56:02 - [TEST_STEP][PASSED] - click(findTestObject("Admin/admin-submit")): Object: 'Object Repository/Admin/admin-submit' is clicked on
+
+04-12-2026T15:56:02 - [MESSAGE][PASSED] - Object: 'Object Repository/Admin/admin-submit' is clicked on
+
+04-12-2026T15:56:02 - [TEST_STEP][PASSED] - BN.verifyMessage("success", "Book added successfully"): Message is correct: Book added successfully
+
+04-12-2026T15:56:02 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: ''
+
+04-12-2026T15:56:03 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Book added successfully'
+
+04-12-2026T15:56:03 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'success'
+
+04-12-2026T15:56:04 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Book added successfully'
+
+04-12-2026T15:56:04 - [MESSAGE][PASSED] - Message is correct: Book added successfully
+
+04-12-2026T15:56:04 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T15:56:04 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S3/Book management/S3-KAT-12" time="10.041" classname="Test Cases/S3/Book management/S3-KAT-12" status="PASSED" tag="S3, Book management (admin), BVA">
+         <system-out><![CDATA[04-12-2026T15:56:04 - [TEST_CASE][PASSED] - Test Cases/S3/Book management/S3-KAT-12: Test Cases/S3/Book management/S3-KAT-12
+
+04-12-2026T15:56:04 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T15:56:04 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T15:56:04 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T15:56:04 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T15:56:04 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T15:56:04 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T15:56:04 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T15:56:05 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T15:56:05 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T15:56:05 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T15:56:05 - [TEST_STEP][PASSED] - BN.loginAs("admin@booknest.test", "Admin1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:56:05 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T15:56:06 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:56:06 - [MESSAGE][PASSED] - Text 'admin@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T15:56:07 - [MESSAGE][PASSED] - Text 'Admin1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T15:56:07 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T15:56:08 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:56:08 - [TEST_STEP][PASSED] - BN.openPage("admin.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:56:08 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/admin.html' successfully
+
+04-12-2026T15:56:09 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:56:09 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-title"), "Domain-Driven Design"): Text 'Domain-Driven Design' is set on object 'Object Repository/Admin/admin-title'
+
+04-12-2026T15:56:10 - [MESSAGE][PASSED] - Text 'Domain-Driven Design' is set on object 'Object Repository/Admin/admin-title'
+
+04-12-2026T15:56:10 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-author"), "Eric Evans"): Text 'Eric Evans' is set on object 'Object Repository/Admin/admin-author'
+
+04-12-2026T15:56:10 - [MESSAGE][PASSED] - Text 'Eric Evans' is set on object 'Object Repository/Admin/admin-author'
+
+04-12-2026T15:56:10 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Admin/admin-category"), "Programming", false): All options with value 'Programming' are selected in object 'Object Repository/Admin/admin-category' 
+
+04-12-2026T15:56:11 - [MESSAGE][PASSED] - All options with value 'Programming' are selected in object 'Object Repository/Admin/admin-category' 
+
+04-12-2026T15:56:11 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-price"), "480"): Text '480' is set on object 'Object Repository/Admin/admin-price'
+
+04-12-2026T15:56:11 - [MESSAGE][PASSED] - Text '480' is set on object 'Object Repository/Admin/admin-price'
+
+04-12-2026T15:56:11 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-stock"), "-1"): Text '-1' is set on object 'Object Repository/Admin/admin-stock'
+
+04-12-2026T15:56:12 - [MESSAGE][PASSED] - Text '-1' is set on object 'Object Repository/Admin/admin-stock'
+
+04-12-2026T15:56:12 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-description"), ""): Text '' is set on object 'Object Repository/Admin/admin-description'
+
+04-12-2026T15:56:13 - [MESSAGE][PASSED] - Text '' is set on object 'Object Repository/Admin/admin-description'
+
+04-12-2026T15:56:13 - [TEST_STEP][PASSED] - click(findTestObject("Admin/admin-submit")): Object: 'Object Repository/Admin/admin-submit' is clicked on
+
+04-12-2026T15:56:13 - [MESSAGE][PASSED] - Object: 'Object Repository/Admin/admin-submit' is clicked on
+
+04-12-2026T15:56:13 - [TEST_STEP][PASSED] - BN.verifyMessage("error", "Stock must be a whole number between 0 and 500"): Message is correct: Stock must be a whole number between 0 and 500
+
+04-12-2026T15:56:14 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'error'
+
+04-12-2026T15:56:14 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Stock must be a whole number between 0 and 500'
+
+04-12-2026T15:56:14 - [MESSAGE][PASSED] - Message is correct: Stock must be a whole number between 0 and 500
+
+04-12-2026T15:56:14 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T15:56:14 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S3/Book management/S3-KAT-13" time="10.779" classname="Test Cases/S3/Book management/S3-KAT-13" status="PASSED" tag="S3, Book management (admin), BVA">
+         <system-out><![CDATA[04-12-2026T15:56:14 - [TEST_CASE][PASSED] - Test Cases/S3/Book management/S3-KAT-13: Test Cases/S3/Book management/S3-KAT-13
+
+04-12-2026T15:56:14 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T15:56:14 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T15:56:14 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T15:56:14 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T15:56:14 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T15:56:14 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T15:56:14 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T15:56:15 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T15:56:15 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T15:56:15 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T15:56:15 - [TEST_STEP][PASSED] - BN.loginAs("admin@booknest.test", "Admin1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:56:15 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T15:56:16 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:56:16 - [MESSAGE][PASSED] - Text 'admin@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T15:56:17 - [MESSAGE][PASSED] - Text 'Admin1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T15:56:17 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T15:56:18 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:56:18 - [TEST_STEP][PASSED] - BN.openPage("admin.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:56:18 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/admin.html' successfully
+
+04-12-2026T15:56:19 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:56:19 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-title"), "Domain-Driven Design"): Text 'Domain-Driven Design' is set on object 'Object Repository/Admin/admin-title'
+
+04-12-2026T15:56:20 - [MESSAGE][PASSED] - Text 'Domain-Driven Design' is set on object 'Object Repository/Admin/admin-title'
+
+04-12-2026T15:56:20 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-author"), "Eric Evans"): Text 'Eric Evans' is set on object 'Object Repository/Admin/admin-author'
+
+04-12-2026T15:56:20 - [MESSAGE][PASSED] - Text 'Eric Evans' is set on object 'Object Repository/Admin/admin-author'
+
+04-12-2026T15:56:20 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Admin/admin-category"), "Programming", false): All options with value 'Programming' are selected in object 'Object Repository/Admin/admin-category' 
+
+04-12-2026T15:56:21 - [MESSAGE][PASSED] - All options with value 'Programming' are selected in object 'Object Repository/Admin/admin-category' 
+
+04-12-2026T15:56:21 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-price"), "480"): Text '480' is set on object 'Object Repository/Admin/admin-price'
+
+04-12-2026T15:56:21 - [MESSAGE][PASSED] - Text '480' is set on object 'Object Repository/Admin/admin-price'
+
+04-12-2026T15:56:21 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-stock"), "500"): Text '500' is set on object 'Object Repository/Admin/admin-stock'
+
+04-12-2026T15:56:22 - [MESSAGE][PASSED] - Text '500' is set on object 'Object Repository/Admin/admin-stock'
+
+04-12-2026T15:56:22 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-description"), ""): Text '' is set on object 'Object Repository/Admin/admin-description'
+
+04-12-2026T15:56:22 - [MESSAGE][PASSED] - Text '' is set on object 'Object Repository/Admin/admin-description'
+
+04-12-2026T15:56:22 - [TEST_STEP][PASSED] - click(findTestObject("Admin/admin-submit")): Object: 'Object Repository/Admin/admin-submit' is clicked on
+
+04-12-2026T15:56:23 - [MESSAGE][PASSED] - Object: 'Object Repository/Admin/admin-submit' is clicked on
+
+04-12-2026T15:56:23 - [TEST_STEP][PASSED] - BN.verifyMessage("success", "Book added successfully"): Message is correct: Book added successfully
+
+04-12-2026T15:56:23 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: ''
+
+04-12-2026T15:56:24 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Book added successfully'
+
+04-12-2026T15:56:24 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'success'
+
+04-12-2026T15:56:25 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Book added successfully'
+
+04-12-2026T15:56:25 - [MESSAGE][PASSED] - Message is correct: Book added successfully
+
+04-12-2026T15:56:25 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T15:56:25 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S3/Book management/S3-KAT-14" time="9.355" classname="Test Cases/S3/Book management/S3-KAT-14" status="PASSED" tag="S3, Book management (admin), EP">
+         <system-out><![CDATA[04-12-2026T15:56:25 - [TEST_CASE][PASSED] - Test Cases/S3/Book management/S3-KAT-14: Test Cases/S3/Book management/S3-KAT-14
+
+04-12-2026T15:56:25 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T15:56:25 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T15:56:25 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T15:56:25 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T15:56:25 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T15:56:25 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T15:56:25 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T15:56:26 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T15:56:26 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T15:56:26 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T15:56:26 - [TEST_STEP][PASSED] - BN.loginAs("admin@booknest.test", "Admin1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:56:26 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T15:56:27 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:56:27 - [MESSAGE][PASSED] - Text 'admin@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T15:56:28 - [MESSAGE][PASSED] - Text 'Admin1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T15:56:28 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T15:56:28 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:56:28 - [TEST_STEP][PASSED] - BN.openPage("admin.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:56:28 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/admin.html' successfully
+
+04-12-2026T15:56:29 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:56:29 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-title"), "Domain-Driven Design"): Text 'Domain-Driven Design' is set on object 'Object Repository/Admin/admin-title'
+
+04-12-2026T15:56:30 - [MESSAGE][PASSED] - Text 'Domain-Driven Design' is set on object 'Object Repository/Admin/admin-title'
+
+04-12-2026T15:56:30 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-author"), "Eric Evans"): Text 'Eric Evans' is set on object 'Object Repository/Admin/admin-author'
+
+04-12-2026T15:56:30 - [MESSAGE][PASSED] - Text 'Eric Evans' is set on object 'Object Repository/Admin/admin-author'
+
+04-12-2026T15:56:30 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Admin/admin-category"), "Programming", false): All options with value 'Programming' are selected in object 'Object Repository/Admin/admin-category' 
+
+04-12-2026T15:56:31 - [MESSAGE][PASSED] - All options with value 'Programming' are selected in object 'Object Repository/Admin/admin-category' 
+
+04-12-2026T15:56:31 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-price"), "480"): Text '480' is set on object 'Object Repository/Admin/admin-price'
+
+04-12-2026T15:56:32 - [MESSAGE][PASSED] - Text '480' is set on object 'Object Repository/Admin/admin-price'
+
+04-12-2026T15:56:32 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-stock"), "2.5"): Text '2.5' is set on object 'Object Repository/Admin/admin-stock'
+
+04-12-2026T15:56:32 - [MESSAGE][PASSED] - Text '2.5' is set on object 'Object Repository/Admin/admin-stock'
+
+04-12-2026T15:56:32 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-description"), ""): Text '' is set on object 'Object Repository/Admin/admin-description'
+
+04-12-2026T15:56:33 - [MESSAGE][PASSED] - Text '' is set on object 'Object Repository/Admin/admin-description'
+
+04-12-2026T15:56:33 - [TEST_STEP][PASSED] - click(findTestObject("Admin/admin-submit")): Object: 'Object Repository/Admin/admin-submit' is clicked on
+
+04-12-2026T15:56:33 - [MESSAGE][PASSED] - Object: 'Object Repository/Admin/admin-submit' is clicked on
+
+04-12-2026T15:56:33 - [TEST_STEP][PASSED] - BN.verifyMessage("error", "Stock must be a whole number between 0 and 500"): Message is correct: Stock must be a whole number between 0 and 500
+
+04-12-2026T15:56:34 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'error'
+
+04-12-2026T15:56:34 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Stock must be a whole number between 0 and 500'
+
+04-12-2026T15:56:34 - [MESSAGE][PASSED] - Message is correct: Stock must be a whole number between 0 and 500
+
+04-12-2026T15:56:34 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T15:56:34 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S3/Book management/S3-KAT-15" time="10.871" classname="Test Cases/S3/Book management/S3-KAT-15" status="PASSED" tag="S3, Book management (admin), BVA">
+         <system-out><![CDATA[04-12-2026T15:56:34 - [TEST_CASE][PASSED] - Test Cases/S3/Book management/S3-KAT-15: Test Cases/S3/Book management/S3-KAT-15
+
+04-12-2026T15:56:34 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T15:56:34 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T15:56:34 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T15:56:34 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T15:56:34 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T15:56:34 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T15:56:34 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T15:56:35 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T15:56:35 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T15:56:35 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T15:56:35 - [TEST_STEP][PASSED] - BN.loginAs("admin@booknest.test", "Admin1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:56:35 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T15:56:36 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:56:37 - [MESSAGE][PASSED] - Text 'admin@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T15:56:37 - [MESSAGE][PASSED] - Text 'Admin1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T15:56:37 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T15:56:38 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:56:38 - [TEST_STEP][PASSED] - BN.openPage("admin.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:56:38 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/admin.html' successfully
+
+04-12-2026T15:56:39 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:56:39 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-title"), "T" * 100): Text 'TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT' is set on object 'Object Repository/Admin/admin-title'
+
+04-12-2026T15:56:40 - [MESSAGE][PASSED] - Text 'TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT' is set on object 'Object Repository/Admin/admin-title'
+
+04-12-2026T15:56:40 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-author"), "Eric Evans"): Text 'Eric Evans' is set on object 'Object Repository/Admin/admin-author'
+
+04-12-2026T15:56:40 - [MESSAGE][PASSED] - Text 'Eric Evans' is set on object 'Object Repository/Admin/admin-author'
+
+04-12-2026T15:56:40 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Admin/admin-category"), "Programming", false): All options with value 'Programming' are selected in object 'Object Repository/Admin/admin-category' 
+
+04-12-2026T15:56:41 - [MESSAGE][PASSED] - All options with value 'Programming' are selected in object 'Object Repository/Admin/admin-category' 
+
+04-12-2026T15:56:41 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-price"), "480"): Text '480' is set on object 'Object Repository/Admin/admin-price'
+
+04-12-2026T15:56:42 - [MESSAGE][PASSED] - Text '480' is set on object 'Object Repository/Admin/admin-price'
+
+04-12-2026T15:56:42 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-stock"), "9"): Text '9' is set on object 'Object Repository/Admin/admin-stock'
+
+04-12-2026T15:56:42 - [MESSAGE][PASSED] - Text '9' is set on object 'Object Repository/Admin/admin-stock'
+
+04-12-2026T15:56:42 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-description"), ""): Text '' is set on object 'Object Repository/Admin/admin-description'
+
+04-12-2026T15:56:43 - [MESSAGE][PASSED] - Text '' is set on object 'Object Repository/Admin/admin-description'
+
+04-12-2026T15:56:43 - [TEST_STEP][PASSED] - click(findTestObject("Admin/admin-submit")): Object: 'Object Repository/Admin/admin-submit' is clicked on
+
+04-12-2026T15:56:43 - [MESSAGE][PASSED] - Object: 'Object Repository/Admin/admin-submit' is clicked on
+
+04-12-2026T15:56:43 - [TEST_STEP][PASSED] - BN.verifyMessage("success", "Book added successfully"): Message is correct: Book added successfully
+
+04-12-2026T15:56:43 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: ''
+
+04-12-2026T15:56:44 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Book added successfully'
+
+04-12-2026T15:56:45 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'success'
+
+04-12-2026T15:56:45 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Book added successfully'
+
+04-12-2026T15:56:45 - [MESSAGE][PASSED] - Message is correct: Book added successfully
+
+04-12-2026T15:56:45 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T15:56:45 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S3/Book management/S3-KAT-16" time="9.898" classname="Test Cases/S3/Book management/S3-KAT-16" status="PASSED" tag="S3, Book management (admin), BVA">
+         <system-out><![CDATA[04-12-2026T15:56:45 - [TEST_CASE][PASSED] - Test Cases/S3/Book management/S3-KAT-16: Test Cases/S3/Book management/S3-KAT-16
+
+04-12-2026T15:56:45 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T15:56:45 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T15:56:45 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T15:56:45 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T15:56:45 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T15:56:45 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T15:56:45 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T15:56:46 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T15:56:46 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T15:56:46 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T15:56:46 - [TEST_STEP][PASSED] - BN.loginAs("admin@booknest.test", "Admin1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:56:46 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T15:56:47 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:56:47 - [MESSAGE][PASSED] - Text 'admin@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T15:56:48 - [MESSAGE][PASSED] - Text 'Admin1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T15:56:48 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T15:56:49 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:56:49 - [TEST_STEP][PASSED] - BN.openPage("admin.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:56:49 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/admin.html' successfully
+
+04-12-2026T15:56:50 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:56:50 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-title"), "T" * 101): Text 'TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT' is set on object 'Object Repository/Admin/admin-title'
+
+04-12-2026T15:56:51 - [MESSAGE][PASSED] - Text 'TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT' is set on object 'Object Repository/Admin/admin-title'
+
+04-12-2026T15:56:51 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-author"), "Eric Evans"): Text 'Eric Evans' is set on object 'Object Repository/Admin/admin-author'
+
+04-12-2026T15:56:51 - [MESSAGE][PASSED] - Text 'Eric Evans' is set on object 'Object Repository/Admin/admin-author'
+
+04-12-2026T15:56:51 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Admin/admin-category"), "Programming", false): All options with value 'Programming' are selected in object 'Object Repository/Admin/admin-category' 
+
+04-12-2026T15:56:52 - [MESSAGE][PASSED] - All options with value 'Programming' are selected in object 'Object Repository/Admin/admin-category' 
+
+04-12-2026T15:56:52 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-price"), "480"): Text '480' is set on object 'Object Repository/Admin/admin-price'
+
+04-12-2026T15:56:52 - [MESSAGE][PASSED] - Text '480' is set on object 'Object Repository/Admin/admin-price'
+
+04-12-2026T15:56:52 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-stock"), "9"): Text '9' is set on object 'Object Repository/Admin/admin-stock'
+
+04-12-2026T15:56:53 - [MESSAGE][PASSED] - Text '9' is set on object 'Object Repository/Admin/admin-stock'
+
+04-12-2026T15:56:53 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-description"), ""): Text '' is set on object 'Object Repository/Admin/admin-description'
+
+04-12-2026T15:56:53 - [MESSAGE][PASSED] - Text '' is set on object 'Object Repository/Admin/admin-description'
+
+04-12-2026T15:56:53 - [TEST_STEP][PASSED] - click(findTestObject("Admin/admin-submit")): Object: 'Object Repository/Admin/admin-submit' is clicked on
+
+04-12-2026T15:56:54 - [MESSAGE][PASSED] - Object: 'Object Repository/Admin/admin-submit' is clicked on
+
+04-12-2026T15:56:54 - [TEST_STEP][PASSED] - BN.verifyMessage("error", "Title must be 3-100 characters"): Message is correct: Title must be 3-100 characters
+
+04-12-2026T15:56:54 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'error'
+
+04-12-2026T15:56:55 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Title must be 3-100 characters'
+
+04-12-2026T15:56:55 - [MESSAGE][PASSED] - Message is correct: Title must be 3-100 characters
+
+04-12-2026T15:56:55 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T15:56:55 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S3/Book management/S3-KAT-17" time="9.826" classname="Test Cases/S3/Book management/S3-KAT-17" status="PASSED" tag="S3, Book management (admin), BVA">
+         <system-out><![CDATA[04-12-2026T15:56:55 - [TEST_CASE][PASSED] - Test Cases/S3/Book management/S3-KAT-17: Test Cases/S3/Book management/S3-KAT-17
+
+04-12-2026T15:56:55 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T15:56:55 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T15:56:55 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T15:56:55 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T15:56:55 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T15:56:55 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T15:56:55 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T15:56:56 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T15:56:56 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T15:56:56 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T15:56:56 - [TEST_STEP][PASSED] - BN.loginAs("admin@booknest.test", "Admin1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:56:56 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T15:56:57 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:56:57 - [MESSAGE][PASSED] - Text 'admin@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T15:56:58 - [MESSAGE][PASSED] - Text 'Admin1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T15:56:58 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T15:56:59 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:56:59 - [TEST_STEP][PASSED] - BN.openPage("admin.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:56:59 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/admin.html' successfully
+
+04-12-2026T15:57:00 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:57:00 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-title"), "Domain-Driven Design"): Text 'Domain-Driven Design' is set on object 'Object Repository/Admin/admin-title'
+
+04-12-2026T15:57:00 - [MESSAGE][PASSED] - Text 'Domain-Driven Design' is set on object 'Object Repository/Admin/admin-title'
+
+04-12-2026T15:57:00 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-author"), "Al"): Text 'Al' is set on object 'Object Repository/Admin/admin-author'
+
+04-12-2026T15:57:01 - [MESSAGE][PASSED] - Text 'Al' is set on object 'Object Repository/Admin/admin-author'
+
+04-12-2026T15:57:01 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Admin/admin-category"), "Programming", false): All options with value 'Programming' are selected in object 'Object Repository/Admin/admin-category' 
+
+04-12-2026T15:57:02 - [MESSAGE][PASSED] - All options with value 'Programming' are selected in object 'Object Repository/Admin/admin-category' 
+
+04-12-2026T15:57:02 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-price"), "480"): Text '480' is set on object 'Object Repository/Admin/admin-price'
+
+04-12-2026T15:57:02 - [MESSAGE][PASSED] - Text '480' is set on object 'Object Repository/Admin/admin-price'
+
+04-12-2026T15:57:02 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-stock"), "9"): Text '9' is set on object 'Object Repository/Admin/admin-stock'
+
+04-12-2026T15:57:03 - [MESSAGE][PASSED] - Text '9' is set on object 'Object Repository/Admin/admin-stock'
+
+04-12-2026T15:57:03 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-description"), ""): Text '' is set on object 'Object Repository/Admin/admin-description'
+
+04-12-2026T15:57:03 - [MESSAGE][PASSED] - Text '' is set on object 'Object Repository/Admin/admin-description'
+
+04-12-2026T15:57:03 - [TEST_STEP][PASSED] - click(findTestObject("Admin/admin-submit")): Object: 'Object Repository/Admin/admin-submit' is clicked on
+
+04-12-2026T15:57:04 - [MESSAGE][PASSED] - Object: 'Object Repository/Admin/admin-submit' is clicked on
+
+04-12-2026T15:57:04 - [TEST_STEP][PASSED] - BN.verifyMessage("error", "Author must be 3-50 characters"): Message is correct: Author must be 3-50 characters
+
+04-12-2026T15:57:04 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'error'
+
+04-12-2026T15:57:05 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Author must be 3-50 characters'
+
+04-12-2026T15:57:05 - [MESSAGE][PASSED] - Message is correct: Author must be 3-50 characters
+
+04-12-2026T15:57:05 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T15:57:05 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S3/Book management/S3-KAT-18" time="9.773" classname="Test Cases/S3/Book management/S3-KAT-18" status="PASSED" tag="S3, Book management (admin), EP">
+         <system-out><![CDATA[04-12-2026T15:57:05 - [TEST_CASE][PASSED] - Test Cases/S3/Book management/S3-KAT-18: Test Cases/S3/Book management/S3-KAT-18
+
+04-12-2026T15:57:05 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T15:57:05 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T15:57:05 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T15:57:05 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T15:57:05 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T15:57:05 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T15:57:05 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T15:57:06 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T15:57:06 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T15:57:06 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T15:57:06 - [TEST_STEP][PASSED] - BN.loginAs("admin@booknest.test", "Admin1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:57:06 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T15:57:06 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:57:07 - [MESSAGE][PASSED] - Text 'admin@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T15:57:08 - [MESSAGE][PASSED] - Text 'Admin1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T15:57:08 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T15:57:09 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:57:09 - [TEST_STEP][PASSED] - BN.openPage("admin.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:57:09 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/admin.html' successfully
+
+04-12-2026T15:57:10 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:57:10 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-title"), "Domain-Driven Design"): Text 'Domain-Driven Design' is set on object 'Object Repository/Admin/admin-title'
+
+04-12-2026T15:57:10 - [MESSAGE][PASSED] - Text 'Domain-Driven Design' is set on object 'Object Repository/Admin/admin-title'
+
+04-12-2026T15:57:10 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-author"), "Eric Evans"): Text 'Eric Evans' is set on object 'Object Repository/Admin/admin-author'
+
+04-12-2026T15:57:11 - [MESSAGE][PASSED] - Text 'Eric Evans' is set on object 'Object Repository/Admin/admin-author'
+
+04-12-2026T15:57:11 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Admin/admin-category"), "", false): All options with value '' are selected in object 'Object Repository/Admin/admin-category' 
+
+04-12-2026T15:57:11 - [MESSAGE][PASSED] - All options with value '' are selected in object 'Object Repository/Admin/admin-category' 
+
+04-12-2026T15:57:11 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-price"), "480"): Text '480' is set on object 'Object Repository/Admin/admin-price'
+
+04-12-2026T15:57:12 - [MESSAGE][PASSED] - Text '480' is set on object 'Object Repository/Admin/admin-price'
+
+04-12-2026T15:57:12 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-stock"), "9"): Text '9' is set on object 'Object Repository/Admin/admin-stock'
+
+04-12-2026T15:57:12 - [MESSAGE][PASSED] - Text '9' is set on object 'Object Repository/Admin/admin-stock'
+
+04-12-2026T15:57:12 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-description"), ""): Text '' is set on object 'Object Repository/Admin/admin-description'
+
+04-12-2026T15:57:13 - [MESSAGE][PASSED] - Text '' is set on object 'Object Repository/Admin/admin-description'
+
+04-12-2026T15:57:13 - [TEST_STEP][PASSED] - click(findTestObject("Admin/admin-submit")): Object: 'Object Repository/Admin/admin-submit' is clicked on
+
+04-12-2026T15:57:13 - [MESSAGE][PASSED] - Object: 'Object Repository/Admin/admin-submit' is clicked on
+
+04-12-2026T15:57:13 - [TEST_STEP][PASSED] - BN.verifyMessage("error", "Please choose a valid category"): Message is correct: Please choose a valid category
+
+04-12-2026T15:57:14 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'error'
+
+04-12-2026T15:57:14 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Please choose a valid category'
+
+04-12-2026T15:57:14 - [MESSAGE][PASSED] - Message is correct: Please choose a valid category
+
+04-12-2026T15:57:14 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T15:57:15 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S3/Book management/S3-KAT-19" time="5.622" classname="Test Cases/S3/Book management/S3-KAT-19" status="PASSED" tag="S3, Book management (admin), EP">
+         <system-out><![CDATA[04-12-2026T15:57:15 - [TEST_CASE][PASSED] - Test Cases/S3/Book management/S3-KAT-19: Test Cases/S3/Book management/S3-KAT-19
+
+04-12-2026T15:57:15 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T15:57:15 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T15:57:15 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T15:57:15 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T15:57:15 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T15:57:15 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T15:57:15 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T15:57:16 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T15:57:16 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T15:57:16 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T15:57:16 - [TEST_STEP][PASSED] - BN.loginAs("sara@booknest.test", "Sara1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:57:16 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T15:57:16 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:57:17 - [MESSAGE][PASSED] - Text 'sara@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T15:57:17 - [MESSAGE][PASSED] - Text 'Sara1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T15:57:18 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T15:57:19 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:57:19 - [TEST_STEP][PASSED] - BN.openPage("admin.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:57:19 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/admin.html' successfully
+
+04-12-2026T15:57:19 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:57:19 - [TEST_STEP][PASSED] - BN.verifyMessage("error", "Admins only"): Message is correct: Admins only
+
+04-12-2026T15:57:20 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'error'
+
+04-12-2026T15:57:20 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Admins only'
+
+04-12-2026T15:57:20 - [MESSAGE][PASSED] - Message is correct: Admins only
+
+04-12-2026T15:57:20 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T15:57:20 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/S3/Book management/S3-KAT-20" time="10.887" classname="Test Cases/S3/Book management/S3-KAT-20" status="PASSED" tag="S3, Book management (admin), EP">
+         <system-out><![CDATA[04-12-2026T15:57:20 - [TEST_CASE][PASSED] - Test Cases/S3/Book management/S3-KAT-20: Test Cases/S3/Book management/S3-KAT-20
+
+04-12-2026T15:57:20 - [TEST_STEP][PASSED] - BN.resetData(): null
+
+04-12-2026T15:57:20 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T15:57:20 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T15:57:20 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=SafeBrowsing,PasswordLeakToggleMove]']
+
+04-12-2026T15:57:20 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+04-12-2026T15:57:20 - [MESSAGE][INFO] - User set preference: ['binary', 'D:/Tools/chrome-win64/chrome.exe']
+
+04-12-2026T15:57:20 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T15:57:21 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T15:57:21 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+04-12-2026T15:57:21 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T15:57:21 - [TEST_STEP][PASSED] - BN.loginAs("admin@booknest.test", "Admin1234"): Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:57:21 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/login.html' successfully
+
+04-12-2026T15:57:22 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:57:22 - [MESSAGE][PASSED] - Text 'admin@booknest.test' is set on object 'Object Repository/Login/login-email'
+
+04-12-2026T15:57:23 - [MESSAGE][PASSED] - Text 'Admin1234' is set on object 'Object Repository/Login/login-password'
+
+04-12-2026T15:57:23 - [MESSAGE][PASSED] - Object: 'Object Repository/Login/login-submit' is clicked on
+
+04-12-2026T15:57:24 - [MESSAGE][PASSED] - Object 'Object Repository/Common/nav-logout' is present
+
+04-12-2026T15:57:24 - [TEST_STEP][PASSED] - BN.openPage("admin.html"): Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:57:24 - [MESSAGE][PASSED] - Navigate to 'http://localhost:3000/admin.html' successfully
+
+04-12-2026T15:57:25 - [MESSAGE][PASSED] - Object 'Object Repository/Common/page-ready' is present
+
+04-12-2026T15:57:25 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-title"), "Domain-Driven Design"): Text 'Domain-Driven Design' is set on object 'Object Repository/Admin/admin-title'
+
+04-12-2026T15:57:26 - [MESSAGE][PASSED] - Text 'Domain-Driven Design' is set on object 'Object Repository/Admin/admin-title'
+
+04-12-2026T15:57:26 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-author"), "Eric Evans"): Text 'Eric Evans' is set on object 'Object Repository/Admin/admin-author'
+
+04-12-2026T15:57:26 - [MESSAGE][PASSED] - Text 'Eric Evans' is set on object 'Object Repository/Admin/admin-author'
+
+04-12-2026T15:57:26 - [TEST_STEP][PASSED] - selectOptionByValue(findTestObject("Admin/admin-category"), "Programming", false): All options with value 'Programming' are selected in object 'Object Repository/Admin/admin-category' 
+
+04-12-2026T15:57:27 - [MESSAGE][PASSED] - All options with value 'Programming' are selected in object 'Object Repository/Admin/admin-category' 
+
+04-12-2026T15:57:27 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-price"), "99.99"): Text '99.99' is set on object 'Object Repository/Admin/admin-price'
+
+04-12-2026T15:57:27 - [MESSAGE][PASSED] - Text '99.99' is set on object 'Object Repository/Admin/admin-price'
+
+04-12-2026T15:57:27 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-stock"), "9"): Text '9' is set on object 'Object Repository/Admin/admin-stock'
+
+04-12-2026T15:57:28 - [MESSAGE][PASSED] - Text '9' is set on object 'Object Repository/Admin/admin-stock'
+
+04-12-2026T15:57:28 - [TEST_STEP][PASSED] - setText(findTestObject("Admin/admin-description"), ""): Text '' is set on object 'Object Repository/Admin/admin-description'
+
+04-12-2026T15:57:28 - [MESSAGE][PASSED] - Text '' is set on object 'Object Repository/Admin/admin-description'
+
+04-12-2026T15:57:28 - [TEST_STEP][PASSED] - click(findTestObject("Admin/admin-submit")): Object: 'Object Repository/Admin/admin-submit' is clicked on
+
+04-12-2026T15:57:29 - [MESSAGE][PASSED] - Object: 'Object Repository/Admin/admin-submit' is clicked on
+
+04-12-2026T15:57:29 - [TEST_STEP][PASSED] - BN.verifyMessage("success", "Book added successfully"): Message is correct: Book added successfully
+
+04-12-2026T15:57:29 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: ''
+
+04-12-2026T15:57:30 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Book added successfully'
+
+04-12-2026T15:57:30 - [MESSAGE][PASSED] - Attribute 'data-status' of object 'Object Repository/Common/message' is: 'success'
+
+04-12-2026T15:57:31 - [MESSAGE][PASSED] - Text of object 'Object Repository/Common/message' is: 'Book added successfully'
+
+04-12-2026T15:57:31 - [MESSAGE][PASSED] - Message is correct: Book added successfully
+
+04-12-2026T15:57:31 - [TEST_STEP][PASSED] - BN.verifyTextContains(findTestObject("Admin/admin-books"), "99.99 EGP"): Text is correct: 1984 George Orwell Fiction 95.00 EGP 0 Edit Delete
+A Brief History of Time Stephen Hawking Science 210.00 EGP 12 Edit Delete
+Atomic Habits James Clear Self-Help 180.00 EGP 40 Edit Delete
+Clean Code Robert C. Martin Programming 350.00 EGP 25 Edit Delete
+Code Complete Steve McConnell Programming 500.00 EGP 6 Edit Delete
+Cosmos Carl Sagan Science 230.00 EGP 9 Edit Delete
+Deep Work Cal Newport Self-Help 160.00 EGP 20 Edit Delete
+Design Patterns Erich Gamma Programming 499.00 EGP 7 Edit Delete
+Domain-Driven Design Eric Evans Programming 99.99 EGP 9 Edit Delete
+Eloquent JavaScript Marijn Haverbeke Programming 300.00 EGP 9 Edit Delete
+Guns, Germs, and Steel Jared Diamond History 280.00 EGP 6 Edit Delete
+Introduction to Algorithms Thomas H. Cormen Programming 999.00 EGP 5 Edit Delete
+Pride and Prejudice Jane Austen Fiction 90.00 EGP 25 Edit Delete
+Refactoring Martin Fowler Programming 501.00 EGP 8 Edit Delete
+Rich Dad Poor Dad Robert Kiyosaki Self-Help 140.00 EGP 22 Edit Delete
+Sapiens Yuval Noah Harari History 260.00 EGP 15 Edit Delete
+The Alchemist Paulo Coelho Fiction 120.00 EGP 3 Edit Delete
+The Complete Atlas of the World DK Publishing History 1000.00 EGP 2 Edit Delete
+The Great Gatsby F. Scott Fitzgerald Fiction 110.00 EGP 18 Edit Delete
+The Hobbit J.R.R. Tolkien Fiction 150.00 EGP 30 Edit Delete
+The Little Prince Antoine de Saint-Exupery Fiction 85.00 EGP 30 Edit Delete
+The Pragmatic Programmer David Thomas Programming 420.00 EGP 10 Edit Delete
+The Selfish Gene Richard Dawkins Science 240.00 EGP 11 Edit Delete
+The Silk Roads Peter Frankopan History 270.00 EGP 10 Edit Delete
+Thinking, Fast and Slow Daniel Kahneman Self-Help 250.00 EGP 14 Edit Delete
+
+04-12-2026T15:57:31 - [MESSAGE][PASSED] - Text of object 'Object Repository/Admin/admin-books' is: '1984 George Orwell Fiction 95.00 EGP 0 Edit Delete
+A Brief History of Time Stephen Hawking Science 210.00 EGP 12 Edit Delete
+Atomic Habits James Clear Self-Help 180.00 EGP 40 Edit Delete
+Clean Code Robert C. Martin Programming 350.00 EGP 25 Edit Delete
+Code Complete Steve McConnell Programming 500.00 EGP 6 Edit Delete
+Cosmos Carl Sagan Science 230.00 EGP 9 Edit Delete
+Deep Work Cal Newport Self-Help 160.00 EGP 20 Edit Delete
+Design Patterns Erich Gamma Programming 499.00 EGP 7 Edit Delete
+Domain-Driven Design Eric Evans Programming 99.99 EGP 9 Edit Delete
+Eloquent JavaScript Marijn Haverbeke Programming 300.00 EGP 9 Edit Delete
+Guns, Germs, and Steel Jared Diamond History 280.00 EGP 6 Edit Delete
+Introduction to Algorithms Thomas H. Cormen Programming 999.00 EGP 5 Edit Delete
+Pride and Prejudice Jane Austen Fiction 90.00 EGP 25 Edit Delete
+Refactoring Martin Fowler Programming 501.00 EGP 8 Edit Delete
+Rich Dad Poor Dad Robert Kiyosaki Self-Help 140.00 EGP 22 Edit Delete
+Sapiens Yuval Noah Harari History 260.00 EGP 15 Edit Delete
+The Alchemist Paulo Coelho Fiction 120.00 EGP 3 Edit Delete
+The Complete Atlas of the World DK Publishing History 1000.00 EGP 2 Edit Delete
+The Great Gatsby F. Scott Fitzgerald Fiction 110.00 EGP 18 Edit Delete
+The Hobbit J.R.R. Tolkien Fiction 150.00 EGP 30 Edit Delete
+The Little Prince Antoine de Saint-Exupery Fiction 85.00 EGP 30 Edit Delete
+The Pragmatic Programmer David Thomas Programming 420.00 EGP 10 Edit Delete
+The Selfish Gene Richard Dawkins Science 240.00 EGP 11 Edit Delete
+The Silk Roads Peter Frankopan History 270.00 EGP 10 Edit Delete
+Thinking, Fast and Slow Daniel Kahneman Self-Help 250.00 EGP 14 Edit Delete'
+
+04-12-2026T15:57:31 - [MESSAGE][PASSED] - Text is correct: 1984 George Orwell Fiction 95.00 EGP 0 Edit Delete
+A Brief History of Time Stephen Hawking Science 210.00 EGP 12 Edit Delete
+Atomic Habits James Clear Self-Help 180.00 EGP 40 Edit Delete
+Clean Code Robert C. Martin Programming 350.00 EGP 25 Edit Delete
+Code Complete Steve McConnell Programming 500.00 EGP 6 Edit Delete
+Cosmos Carl Sagan Science 230.00 EGP 9 Edit Delete
+Deep Work Cal Newport Self-Help 160.00 EGP 20 Edit Delete
+Design Patterns Erich Gamma Programming 499.00 EGP 7 Edit Delete
+Domain-Driven Design Eric Evans Programming 99.99 EGP 9 Edit Delete
+Eloquent JavaScript Marijn Haverbeke Programming 300.00 EGP 9 Edit Delete
+Guns, Germs, and Steel Jared Diamond History 280.00 EGP 6 Edit Delete
+Introduction to Algorithms Thomas H. Cormen Programming 999.00 EGP 5 Edit Delete
+Pride and Prejudice Jane Austen Fiction 90.00 EGP 25 Edit Delete
+Refactoring Martin Fowler Programming 501.00 EGP 8 Edit Delete
+Rich Dad Poor Dad Robert Kiyosaki Self-Help 140.00 EGP 22 Edit Delete
+Sapiens Yuval Noah Harari History 260.00 EGP 15 Edit Delete
+The Alchemist Paulo Coelho Fiction 120.00 EGP 3 Edit Delete
+The Complete Atlas of the World DK Publishing History 1000.00 EGP 2 Edit Delete
+The Great Gatsby F. Scott Fitzgerald Fiction 110.00 EGP 18 Edit Delete
+The Hobbit J.R.R. Tolkien Fiction 150.00 EGP 30 Edit Delete
+The Little Prince Antoine de Saint-Exupery Fiction 85.00 EGP 30 Edit Delete
+The Pragmatic Programmer David Thomas Programming 420.00 EGP 10 Edit Delete
+The Selfish Gene Richard Dawkins Science 240.00 EGP 11 Edit Delete
+The Silk Roads Peter Frankopan History 270.00 EGP 10 Edit Delete
+Thinking, Fast and Slow Daniel Kahneman Self-Help 250.00 EGP 14 Edit Delete
+
+04-12-2026T15:57:31 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+04-12-2026T15:57:31 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[04-12-2026T15:55:02 - [TEST_SUITE][PASSED] - S3 - All cases: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

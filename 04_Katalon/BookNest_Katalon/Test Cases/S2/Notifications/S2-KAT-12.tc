@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>BVA - Limit 49 (maximum - 1) shows 49 notifications</description>
+   <name>S2-KAT-12</name>
+   <tag>S2, Notifications, BVA</tag>
+   <comment>Expected: #notif-shown shows &quot;Showing 49 of 55&quot;</comment>
+   <testCaseGuid>2e522e55-24e7-4059-8b42-ac2815c2acee</testCaseGuid>
+</TestCaseEntity>

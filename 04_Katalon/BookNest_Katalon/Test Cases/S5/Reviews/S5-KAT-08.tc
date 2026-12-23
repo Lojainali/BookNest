@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - Delete my own review</description>
+   <name>S5-KAT-08</name>
+   <tag>S5, Reviews, EP</tag>
+   <comment>Expected: success message &quot;Review deleted successfully&quot;; #review-count shows &quot;1&quot;</comment>
+   <testCaseGuid>170405fe-e58f-4e05-926c-ee78bf2ff055</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book management - BookNest</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav id="navbar"></nav>
+  <main class="container">
+    <h1>Book management</h1>
+    <div id="message" class="message" hidden></div>
+
+    <div id="admin-section" hidden>
+      <div class="card">
+        <h2 id="admin-form-title">Add a new book</h2>
+        <form id="admin-form" novalidate>
+          <div class="row">
+            <div>
+              <label for="admin-title">Title</label>
+              <input id="admin-title" name="title" type="text">
+              <div class="hint">3-100 characters</div>
+            </div>
+            <div>
+              <label for="admin-author">Author</label>
+              <input id="admin-author" name="author" type="text">
+              <div class="hint">3-50 characters</div>
+            </div>
+          </div>
+          <div class="row">
+            <div>
+              <label for="admin-category">Category</label>
+              <select id="admin-category" name="category">
+                <option value="">Choose a category</option>
+              </select>
+            </div>
+            <div>
+              <label for="admin-price">Price (EGP)</label>
+              <input id="admin-price" name="price" type="text" inputmode="decimal">
+              <div class="hint">1-1000</div>
+            </div>
+            <div>
+              <label for="admin-stock">Stock</label>
+              <input id="admin-stock" name="stock" type="text" inputmode="numeric">
+              <div class="hint">0-500</div>
+            </div>
+          </div>
+          <label for="admin-description">Description</label>
+          <textarea id="admin-description" name="description"></textarea>
+          <div class="hint">At most 500 characters</div>
+
+          <button id="admin-submit" type="submit">Add book</button>
+          <button id="admin-cancel" type="button" class="secondary" hidden>Cancel edit</button>
+        </form>
+      </div>
+
+      <div class="card">
+        <h2>All books (<span id="admin-count">0</span>)</h2>
+        <table>
+          <thead>
+            <tr><th>Title</th><th>Author</th><th>Category</th><th>Price</th><th>Stock</th><th></th></tr>
+          </thead>
+          <tbody id="admin-books"></tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+  <script src="js/common.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

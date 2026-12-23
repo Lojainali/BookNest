@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - Email without a domain ending (&quot;.com&quot;) is rejected</description>
+   <name>S1-KAT-19</name>
+   <tag>S1, Signup, EP</tag>
+   <comment>Expected: error message &quot;Please enter a valid email&quot;</comment>
+   <testCaseGuid>b7cf5604-5ca1-4273-964c-9cc5c5b29c40</testCaseGuid>
+</TestCaseEntity>

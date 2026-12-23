@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>EP - Clicking a wishlist title opens the book page</description>
+   <name>S5-KAT-20</name>
+   <tag>S5, Wishlist, EP</tag>
+   <comment>Expected: goes to book.html; #book-title shows &quot;Sapiens&quot;</comment>
+   <testCaseGuid>33425a1a-5098-409a-93ed-b04e202d3c65</testCaseGuid>
+</TestCaseEntity>
